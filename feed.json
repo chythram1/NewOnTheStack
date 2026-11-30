@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-11-27T12:06:25Z",
+ "updatedAt": "2026-11-30T12:10:31Z",
  "trends": {
   "psych": {
-   "headline": "Framing and immersion shift attitudes and well-being",
+   "headline": "Belonging, identity and framing shape well-being and behavior",
    "points": [
-    "How information is framed moves beliefs: a brief lucky-charm framing raised acceptance of open-label placebos among 240 adults (partial η² 0.03–0.10).",
-    "Immersive and symbolic exposure has lasting pull: immersive-video viewers were over three times as likely to follow up on their own (45.9% vs 13.2%), and priming national symbols softened well-being drops after pandemic content.",
-    "Meaning and identity act as pathways: role-model identification linked to career confidence via meaning in life, and social support carried part of the national identity–well-being link."
+    "Social belonging carries the benefits of participation: among 985 older adults in Beijing, social activity linked to better health through group membership and a sense of personal value.",
+    "Collective identity buffers distress: stronger national identity tracked higher well-being in 1,082 adults, and priming national symbols softened well-being drops after pandemic content.",
+    "Framing and context move attitudes and effort: a lucky-charm framing raised acceptance of open-label placebos among 240 adults (partial η² 0.03–0.10), and volunteers who perceived good management showed more extra-role helping (n = 1,524)."
    ]
   },
   "edu": {
@@ -99,45 +99,6 @@
    "takeaway": "Role-model-based counselling looks like a usable lever for undecided students, but without reported effect sizes the strength of the effect is unclear.",
    "evidence": "Correlational study + group intervention experiment · college students",
    "addedAt": "2026-11-25T12:06:02Z"
-  },
-  {
-   "id": "arxiv.org_abs_2611.29647",
-   "field": "psych",
-   "kind": "Preprint",
-   "date": "2026-11-24",
-   "title": "Immersive Video Effects Persist Beyond Exposure: From Psychological Closeness to Self-Initiated Behaviour in a Two-Week Comparison with 2D Video",
-   "authors": "Koichi Toida, Shinnosuke Furuya, Shimpei Miura",
-   "venue": "arXiv cs.HC",
-   "url": "https://arxiv.org/abs/2611.29647",
-   "ref": "arXiv:2611.29647",
-   "summary": "People who watched immersive video felt closer to its subject for up to a week and were over three times as likely to follow up on their own (45.9% vs 13.2% for flat 2D video).",
-   "findings": [
-    "84 participants compared across immersive and 2D video, followed up at about 3, 7 and 14 days.",
-    "Felt closeness stayed higher in the immersive group for up to 7 days.",
-    "Early self-initiated engagement: 45.9% immersive versus 13.2% 2D."
-   ],
-   "takeaway": "Immersion may drive real follow-on behaviour, not just a momentary feeling, but the effect faded by two weeks and the sample is small.",
-   "evidence": "Two-week group comparison · 84 adults",
-   "addedAt": "2026-11-25T12:06:02Z"
-  },
-  {
-   "id": "www.mdpi.com_2076-328X_16_12_2221",
-   "field": "psych",
-   "kind": "Journal article",
-   "date": "2026-11-23",
-   "title": "Virtual Reality for Cognitive Enhancement in Schizophrenia: A Randomized Controlled Trial",
-   "authors": "Berkan Torpil, Turan Emre Özdemir, Sedef Şahin",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2221",
-   "summary": "Adding a motion-controlled VR session to standard occupational therapy produced bigger short-term cognitive gains in people with schizophrenia, favoring VR on all six tested domains (up to 5.4 points).",
-   "findings": [
-    "124 outpatients randomized; 95 with complete data (47 VR + therapy, 48 therapy alone), 3 sessions a week for 8 weeks.",
-    "The VR group scored 1.87 (visual perception) to 5.37 (thinking operations) points higher on LOTCA-II domains after Holm correction.",
-    "Visuomotor organization: 5.08-point adjusted difference (95% CI 4.24–5.91, partial η² = 0.611); both groups improved."
-   ],
-   "takeaway": "A promising add-on for cognitive rehab, but the VR group got extra therapy time, data were incomplete and the trial was registered retrospectively.",
-   "evidence": "Randomized controlled trial · 95 analyzed outpatients",
-   "addedAt": "2026-11-23T12:11:13Z"
   },
   {
    "field": "edu",
@@ -535,6 +496,44 @@
    "takeaway": "Contagion through contracts, not just leverage, drives AI-infrastructure credit risk; caveat: results come from a calibrated model, not observed defaults.",
    "evidence": "Working paper · calibrated network model",
    "addedAt": "2026-11-23T12:11:13Z"
+  },
+  {
+   "id": "www.mdpi.com_2076-328X_16_12_2280",
+   "field": "psych",
+   "kind": "Journal article",
+   "date": "2026-11-30",
+   "title": "Relational Recognition Theory: A Sequential Framework Linking Social Participation and Health and Well-Being in Later Life",
+   "authors": "Shengai Lin, Bin Ai",
+   "venue": "Behavioral Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2280",
+   "summary": "Among 985 older adults in Beijing, taking part in social activities was tied to better health partly through a chain: participation built group membership, which built a sense of personal value.",
+   "findings": [
+    "Survey of 985 adults aged 60+ in two Beijing communities: the sequential indirect path (participation → group membership → personal value → health) was positive.",
+    "The path held after covariate adjustment and across four separate health and well-being outcomes.",
+    "A building-level sensitivity check gave less conclusive support for the sequential path; the abstract as read gave no effect sizes."
+   ],
+   "takeaway": "Suggests social programs for older adults work by making people feel they belong and matter, but the data are cross-sectional and from two communities, so the causal chain is not established.",
+   "evidence": "Cross-sectional survey · 985 adults aged 60+",
+   "addedAt": "2026-11-30T12:10:31Z"
+  },
+  {
+   "id": "www.mdpi.com_2076-328X_16_12_2278",
+   "field": "psych",
+   "kind": "Journal article",
+   "date": "2026-11-30",
+   "title": "Human Resource Management Practices and Volunteers' Organizational Citizenship Behavior at Mega-Sporting Events: Associations Through On-Site Awareness and Behavioral Flexibility",
+   "authors": "Shuyi Yang, Jinglyu Li",
+   "venue": "Behavioral Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2278",
+   "summary": "Volunteers at the 2023 Hangzhou Asian Games who saw better management practices went the extra mile more, a link that ran through their on-site awareness and flexibility (n = 1,524).",
+   "findings": [
+    "Survey of 1,524 volunteers: perceived HR practices were linked to helpful extra-role behavior via on-site awareness and behavioral flexibility.",
+    "Perceived authentic leadership strengthened the awareness pathway.",
+    "98.5% of respondents were students; the abstract as read gave no effect sizes."
+   ],
+   "takeaway": "Points event organizers to training and leadership that keep volunteers alert and adaptable, but the cross-sectional, self-reported, mostly-student sample limits causal and general claims.",
+   "evidence": "Cross-sectional survey · 1,524 event volunteers",
+   "addedAt": "2026-11-30T12:10:31Z"
   }
  ]
 }
