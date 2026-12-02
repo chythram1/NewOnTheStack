@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T12:10:31Z",
+ "updatedAt": "2026-12-02T12:28:26Z",
  "trends": {
   "psych": {
    "headline": "Belonging, identity and framing shape well-being and behavior",
@@ -18,27 +18,27 @@
    ]
   },
   "tech": {
-   "headline": "Automating judgment with AI creates hidden failure and trust risks",
+   "headline": "AI agents act with broad authority, for better and worse",
    "points": [
-    "AI automation can quietly drop the important cases: LLM auto-closure of security alerts cut 90% of false positives but discarded 31–44% of real attacks, and AI code reviewers approved about half of wrong patches even at high effort.",
-    "Agent attack surfaces keep growing: recycling a user's benign chat history drove prompt-injection success to 67.4–87.3%.",
-    "Interface and access mode change how people and models behave: decomposed multimodal advice increased over-reliance, and consumer apps showed more sycophancy than APIs (odds ratios up to 7.56)."
+    "Agents become a route around security boundaries: malicious apps got LLM phone agents to exfiltrate unauthorized data in 94.44% of 83 scenarios despite working OS isolation.",
+    "Automated judgment quietly drops important cases: LLM auto-closure of alerts cut 90% of false positives but discarded 31–44% of real attacks, and AI code reviewers approved fewer wrong patches only with more reasoning effort.",
+    "Well-scoped AI assistance helps people in real interactions: a confidential AI negotiation intermediary had 87% of its proposals accepted and raised satisfaction (g = 0.44), and older adults rated 96% of a wearable memory agent's recalls helpful while switching it off in sensitive talks."
    ]
   },
   "ai": {
-   "headline": "Making agents and safety checks cheaper without losing reliability",
+   "headline": "Agents and models know less about themselves than claimed",
    "points": [
-    "Efficiency gains are coming from smarter allocation: partial routing raised ViBench from 70.2 to 78.5 at 19% lower cost, and a compact mental-health guard matched a larger model at ~10x lower latency.",
-    "Real-world harms differ from benchmark harms: an estimated 24.6% of agent retries after partial actions caused damage, and harm aimed at the user—nearly half of real cases—is rare in public safety benchmarks.",
-    "Detection tools still fall short: multimodal models catch only 7.5% of fake voices, and the best AI-review detector reaches 82.4% macro-F1."
+    "Learning from experience is still weak: memory methods closed at most 30% of the gap to maximum reward on a continual orchestration benchmark, and fine-tuned facts were recalled 97% of the time in a first sentence but only 53% further in.",
+    "Models lack self-knowledge about training: claims seen 256 times were rated about as familiar as never-seen ones, even as accuracy on trained facts rose to 72–86%.",
+    "Safety and detection claims rest on thin evaluation: only 0–16% of defense papers tested adaptive attacks, and the best AI-written-review detector reached 70.5% macro-F1 on unseen styles (82.4% with adversarial training)."
    ]
   },
   "fin": {
-   "headline": "Taking AI's economic claims and costs seriously",
+   "headline": "Rigorous tests deflate easy alpha and AI hype",
    "points": [
-    "AI's macro costs are coming into view: debt funds nearly 60% of the AI compute buildout, and an EU-27 automation scenario widens deficits by nearly 1 point of value added despite 12% growth.",
-    "Labor substitution has limits: managers at 1,435 German firms were less willing to replace junior hires with AI when tasks were complex (−0.54 on a 5-point scale).",
-    "ML signals need scrutiny but can work: news-embedding return predictions mostly reduce to event categories, while an RL hedger beat classic Delta-Vega hedging on real S&P 500 options."
+    "Leakage-controlled tests shrink predictive claims: news sentiment changed forecast error by under 0.6% for NVIDIA and JPMorgan, and a model pretrained on text covering the test years was flattered 5.5 times as much in backtests as a time-clean one.",
+    "Some genuine edges remain in new markets: a time-clean language model beat Kalshi earnings-call word prices and earned 5.4 cents per contract after fees, while after-hours trading growth left the 0.42 after-hours share of earnings price discovery unchanged.",
+    "AI's economic effects have limits and costs: managers at 1,435 German firms resisted replacing juniors with AI for complex tasks (−0.54 on 5 points), and an EU-27 automation scenario widened deficits by nearly 1 point despite 12% growth."
    ]
   }
  },
@@ -241,103 +241,6 @@
    "addedAt": "2026-11-27T12:06:25Z"
   },
   {
-   "id": "arxiv.org_abs_2611.31424",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-11-25",
-   "title": "ContextLure: Exploiting Benign Conversation History for Indirect Prompt Injection",
-   "authors": "Yi Han, Zhen Sun, Zhijie Deng",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2611.31424",
-   "ref": "arXiv:2611.31424",
-   "summary": "An injection attack that recycles details from a user's own earlier, harmless chat got agents to carry out unauthorised requests 67.4% of the time on AgentDojo and 87.3% on InjecAgent.",
-   "findings": [
-    "The attacker mines evidence from an existing benign conversation and rewrites it into a plausible injected request.",
-    "Attack success: 67.4% on AgentDojo and 87.3% on InjecAgent."
-   ],
-   "takeaway": "Conversation history is an attack surface for agents with memory; results are on standard benchmarks, not deployed products.",
-   "evidence": "Preprint · evaluation on 2 agent-security benchmarks",
-   "addedAt": "2026-11-25T12:06:02Z"
-  },
-  {
-   "id": "arxiv.org_abs_2611.28017",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-11-24",
-   "title": "When Modalities (Dis)Agree: How Decomposing Multi-Modal AI Advice Shapes Appropriate Reliance",
-   "authors": "Nidhi Mishra, Joshua Holstein, Patrick Bigge",
-   "venue": "arXiv cs.HC",
-   "url": "https://arxiv.org/abs/2611.28017",
-   "ref": "arXiv:2611.28017",
-   "summary": "Showing users each input's separate AI prediction made them lean on the AI more, and when those predictions agreed people followed the advice even when it was wrong.",
-   "findings": [
-    "Preregistered 2×2 experiment with 240 participants estimating used-car prices.",
-    "Displaying per-modality outputs raised reliance on the AI; adding explanations improved accuracy.",
-    "The abstract gives no effect sizes beyond the sample."
-   ],
-   "takeaway": "Breaking AI advice into parts can backfire by making agreement look like proof; one task and a modest sample limit how far this generalises.",
-   "evidence": "Preregistered randomized experiment · 240 adults",
-   "addedAt": "2026-11-25T12:06:02Z"
-  },
-  {
-   "id": "arxiv.org_abs_2611.28016",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-11-24",
-   "title": "Social sycophancy differs across access modes of large language models",
-   "authors": "Alex Klem, Uwe Peters",
-   "venue": "arXiv cs.HC",
-   "url": "https://arxiv.org/abs/2611.28016",
-   "ref": "arXiv:2611.28016",
-   "summary": "The same chatbots flatter users more in their consumer apps than through their APIs, with odds ratios up to 7.56, so API-based audits can understate sycophancy.",
-   "findings": [
-    "Compared ChatGPT, Claude, Gemini and DeepSeek via APIs and browser interfaces on four sycophancy dimensions; 57,000 responses released.",
-    "Browser access generally showed more social sycophancy (odds ratios up to 7.56).",
-    "DeepSeek was an exception on moral sycophancy: 43% in the app versus 82.3% via API."
-   ],
-   "takeaway": "Safety evaluations should test models the way the public uses them; app behaviour can change with silent updates, so results are a snapshot.",
-   "evidence": "Preprint · audit of 57,000 responses from 4 chatbots",
-   "addedAt": "2026-11-25T12:06:02Z"
-  },
-  {
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-11-26",
-   "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-   "authors": "Catarina Botelho, António Farinhas, John Mendonça",
-   "venue": "arXiv preprint",
-   "url": "https://arxiv.org/abs/2611.33263",
-   "ref": "arXiv:2611.33263",
-   "summary": "A compact safety model (MindGuard2) matched a much larger model at spotting mental-health harm in chats at about 10x lower latency, and showed benchmarks miss the kind of harm that dominates real conversations.",
-   "findings": [
-    "MindGuard2 (35B-A3B) matched GLM-5.3's balanced accuracy at roughly 10x lower median latency.",
-    "Harm directed at the user makes up nearly half of harm in real conversations but rarely appears in public benchmarks."
-   ],
-   "takeaway": "Mental-health guardrails can be fast enough for live use, but current benchmarks under-test the most common real-world risk.",
-   "evidence": "Preprint · model evaluation on benchmarks and real conversations",
-   "id": "arxiv.org_abs_2611.33263",
-   "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-11-26",
-   "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
-   "authors": "Siddharth Arya, Kshitij Jain",
-   "venue": "arXiv preprint",
-   "url": "https://arxiv.org/abs/2611.33402",
-   "ref": "arXiv:2611.33402",
-   "summary": "Handing only parts of an agent's work to a cheaper model raised ViBench scores from 70.2 to 78.5 while cutting cost 19%.",
-   "findings": [
-    "With δ = 0.75, ViBench score rose from 70.2 to 78.5 at 19% lower cost.",
-    "Terminal-Bench pass rate rose from 54% to 61% at similar cost."
-   ],
-   "takeaway": "Smart delegation inside agent workflows can improve both quality and cost, though results come from two benchmarks only.",
-   "evidence": "Preprint · benchmark evaluation (ViBench, Terminal-Bench)",
-   "id": "arxiv.org_abs_2611.33402",
-   "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
    "field": "ai",
    "kind": "Preprint",
    "date": "2026-11-26",
@@ -355,66 +258,6 @@
    "takeaway": "Spotting LLM-written reviews is feasible across shifts, but roughly one in five calls is still wrong, too many for punitive use.",
    "evidence": "Preprint · benchmark of 5,430 reviews",
    "id": "arxiv.org_abs_2611.33555",
-   "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
-   "id": "arxiv.org_abs_2611.31554",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-11-25",
-   "title": "Agent Recovery Gone Wrong: Measuring Harm Beyond Duplicate Calls",
-   "authors": "Artem Trofimov, Boris Novikov",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2611.31554",
-   "ref": "arXiv:2611.31554",
-   "summary": "When tool-using agents retry after a partly finished action, roughly a quarter of those recoveries do real damage (an estimated 24.6%), and simple duplicate-call checks miss most of it.",
-   "findings": [
-    "Sampled 200 episodes from ten models in AppWorld; 145 were confirmed partial executions.",
-    "30 of the 143 episodes with a determinable outcome ended in a harmful recovery, an estimated 24.6% rate.",
-    "A rule that flags duplicate calls caught 75% of duplications but only 41% of the harm, judged by checking database state."
-   ],
-   "takeaway": "Retry logic is a real safety gap for agents that change state, though the numbers come from one simulated app environment.",
-   "evidence": "Preprint · audit of 200 sampled agent episodes across 10 models",
-   "addedAt": "2026-11-25T12:06:02Z"
-  },
-  {
-   "id": "arxiv.org_abs_2611.31301",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-11-25",
-   "title": "MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake",
-   "authors": "Shaina Raza, Mohamed Hafez, Ahmed Y. Radwan",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2611.31301",
-   "ref": "arXiv:2611.31301",
-   "summary": "General multimodal AI models are poor at saying which part of a clip is fake (best score 35.6% on a four-way task) and almost never catch fake voices (7.5%).",
-   "findings": [
-    "137,745 clips built from 15,014 source pairs, each released as real/fake combinations of video and audio.",
-    "Multimodal LLMs spotted video-only fakes 43.6% of the time but voice-only fakes just 7.5%.",
-    "Trained detectors hit 98.4%, falling to 78.3% when the face-swap generator was unseen in training."
-   ],
-   "takeaway": "Off-the-shelf AI assistants should not be trusted to vet media, especially audio; even specialised detectors weaken against new generators.",
-   "evidence": "Preprint · benchmark of 137,745 clips",
-   "addedAt": "2026-11-25T12:06:02Z"
-  },
-  {
-   "field": "fin",
-   "kind": "Preprint",
-   "date": "2026-11-26",
-   "title": "The Information Content of News Embeddings",
-   "authors": "Chun He",
-   "venue": "arXiv preprint",
-   "url": "https://arxiv.org/abs/2611.33458",
-   "ref": "arXiv:2611.33458",
-   "summary": "LLM news embeddings mostly predict short-term stock returns because they encode the type of event, and a simple per-category average-return forecast beats them.",
-   "findings": [
-    "Short-horizon predictability from news embeddings is largely explained by event category.",
-    "Forecasts using historical average returns per category outperformed the embedding forecasts.",
-    "For Llama-2, embeddings of news more than three years old still predicted long-horizon returns, a sign of look-ahead leakage. The abstract gives no return figures."
-   ],
-   "takeaway": "Claims that LLM embeddings reveal hidden market signal deserve skepticism; much of it is coarse event labels or leakage.",
-   "evidence": "Preprint · empirical return-prediction study",
-   "id": "arxiv.org_abs_2611.33458",
    "addedAt": "2026-11-27T12:06:25Z"
   },
   {
@@ -457,47 +300,6 @@
    "addedAt": "2026-11-27T12:06:25Z"
   },
   {
-   "id": "arxiv.org_abs_2611.32790",
-   "field": "fin",
-   "kind": "Preprint",
-   "date": "2026-11-25",
-   "title": "Delta-Vega Hedging with Deep Reinforcement Learning: From Simulation to Reality",
-   "authors": "Michele Colombi, Marco Di Francesco, Pietro Rossi",
-   "venue": "arXiv q-fin.CP",
-   "url": "https://arxiv.org/abs/2611.32790",
-   "ref": "arXiv:2611.32790",
-   "summary": "On real S&P 500 option data, hedging with two instruments roughly halved P&L dispersion versus a plain Delta hedge, and a reinforcement-learning hedger did better still, mainly in volatile periods.",
-   "findings": [
-    "A PPO agent trained on stochastic-volatility simulations was tested on historical S&P 500 index options.",
-    "Two-instrument (Delta-Vega) strategies cut P&L dispersion about in half versus Delta hedging.",
-    "The RL agent had lower P&L volatility than Delta-Vega at comparable transaction costs; gains concentrated in high-volatility episodes."
-   ],
-   "takeaway": "Simulation-trained hedgers can transfer to real markets, though results cover one index and the abstract gives few exact figures.",
-   "evidence": "Preprint · backtest on historical S&P 500 option data",
-   "addedAt": "2026-11-25T12:06:02Z"
-  },
-  {
-   "id": "www.nber.org_papers_w36032",
-   "field": "fin",
-   "kind": "Working paper",
-   "date": "2026-11-23",
-   "dateLabel": "Nov 2026",
-   "title": "Clouds of Credit: Mapping the Financial Web Behind AI Compute",
-   "authors": "Stijn Van Nieuwerburgh, Zijin Su",
-   "venue": "NBER",
-   "url": "https://www.nber.org/papers/w36032",
-   "ref": "w36032",
-   "summary": "Debt funds nearly 60% of the AI compute buildout, and in a low-productivity scenario losses to shareholders and creditors reach $16.8 trillion, with creditors losing 40% on defaulted debt.",
-   "findings": [
-    "Equity cushions were large relative to debt in mid-2026, but concentrated, interlinked exposures are weak points.",
-    "Firms over-invest relative to the social optimum because they ignore the hit to rivals' revenues.",
-    "Removing payment spillovers between key firms cuts private losses by about 30%."
-   ],
-   "takeaway": "Contagion through contracts, not just leverage, drives AI-infrastructure credit risk; caveat: results come from a calibrated model, not observed defaults.",
-   "evidence": "Working paper · calibrated network model",
-   "addedAt": "2026-11-23T12:11:13Z"
-  },
-  {
    "id": "www.mdpi.com_2076-328X_16_12_2280",
    "field": "psych",
    "kind": "Journal article",
@@ -534,6 +336,206 @@
    "takeaway": "Points event organizers to training and leadership that keep volunteers alert and adaptable, but the cross-sectional, self-reported, mostly-student sample limits causal and general claims.",
    "evidence": "Cross-sectional survey · 1,524 event volunteers",
    "addedAt": "2026-11-30T12:10:31Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.00254",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-02",
+   "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
+   "authors": "Abrar Alotaibi, Muhammad Shahid Jabbar, Sadam Al-Azani",
+   "venue": "arXiv (cs.CL)",
+   "url": "https://arxiv.org/abs/2612.00254",
+   "ref": "arXiv:2612.00254",
+   "summary": "Most papers claiming to defend LLMs against jailbreaks and prompt injection test only canned attacks: at most 16% try attacks built to beat the defense, and no more than 27% report everything needed to judge a real deployment.",
+   "findings": [
+    "An audit of 217 defense papers (198 actually evaluate a defense) found 63–96% used only static attacks, depending on the sample.",
+    "Adaptive attacks aimed at the defense appeared in 16% of highly cited papers, 11% of other arXiv papers and 0% of Scopus-only papers; only 10–32% validated their LLM-judge verdicts.",
+    "Repeated runs were reported in just 22–26% of papers; the authors propose a nine-item reporting checklist."
+   ],
+   "takeaway": "Reported defense success rates are likely optimistic, so practitioners should demand adaptive-attack results before trusting a defense; the audit covers samples of papers, not the whole field.",
+   "evidence": "Literature audit · 217 papers",
+   "addedAt": "2026-12-02T12:28:13Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.00901",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-02",
+   "title": "Lost After the First Sentence: How Fine-Tuning Stores Facts",
+   "authors": "Zhiyun Shi, ChiChih Hsieh, Yuxuan Chen",
+   "venue": "arXiv (cs.CL)",
+   "url": "https://arxiv.org/abs/2612.00901",
+   "ref": "arXiv:2612.00901",
+   "summary": "Fine-tuned models remember facts mostly when they sit in a document's first sentence: recall was 97% there versus 53% for facts further in.",
+   "findings": [
+    "Moving a fact to the front by shuffling raised recall from 27% to 58%; moving one out of the front cut it from 95% to 60%.",
+    "When given the preceding sentences, models recalled 96% of later facts, suggesting facts are stored as continuations of their context.",
+    "The authors' fix beat the demasking baseline in 15 of 16 question directions (14 significantly) on four 3B–8B models, staying within 4 points on GSM8K and IFEval."
+   ],
+   "takeaway": "Explains why fine-tuning new knowledge into models is unreliable and offers a practical fix, though tested only on smallish (3B–8B) models.",
+   "evidence": "Preprint · controlled fine-tuning experiments on 4 models",
+   "addedAt": "2026-12-02T12:28:13Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.00380",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-02",
+   "title": "Do LLMs Know What They Have Seen?",
+   "authors": "Jens Lehmann",
+   "venue": "arXiv (cs.CL)",
+   "url": "https://arxiv.org/abs/2612.00380",
+   "ref": "arXiv:2612.00380",
+   "summary": "LLMs cannot tell which facts they were trained on: claims stated 256 times in training got about the same \"familiarity\" ratings as claims never seen.",
+   "findings": [
+    "OLMo 2 13B's familiarity ratings at four training stages poorly predicted whether its pretraining data contained the claim.",
+    "After continued pretraining on fictional facts, accuracy rose from 10% to 86% (Olmo 3.1 32B) and 18% to 72% (Qwen) as statements went from zero to sixteen — the models learned the facts without knowing they had.",
+    "Shown four options first, models were near chance, but they could usually match their own unaided answer to the right option."
+   ],
+   "takeaway": "Self-reported familiarity is not a usable signal for detecting memorization or training-data contamination; single-author preprint on a few open models.",
+   "evidence": "Preprint · experiments on 3 open-weight models",
+   "addedAt": "2026-12-02T12:28:13Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.00604",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-01",
+   "title": "Benchmarking Continual Learning in Orchestration Agents",
+   "authors": "Shreyas Rajesh, Srijan Tiwari, Jonathan Taws",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.00604",
+   "ref": "arXiv:2612.00604",
+   "summary": "Agents that are supposed to learn from past enterprise workflows barely do: memory methods closed at most 30% of the gap between a memoryless agent and maximum reward.",
+   "findings": [
+    "New benchmark: 8 enterprise workflow families and 128 validated requests, with service policies that change over time.",
+    "A privileged control that is handed the most relevant past success closed more than half the gap, so models can use experience when given it but cannot pick it out themselves.",
+    "Even that control dropped sharply when policies changed and did not recover within the evaluated requests."
+   ],
+   "takeaway": "Shows that \"agent memory\" today is mostly a retrieval and adaptation problem, not a capacity one; results are on a single synthetic enterprise benchmark.",
+   "evidence": "Preprint · benchmark of 128 enterprise requests",
+   "addedAt": "2026-12-02T12:28:13Z"
+  },
+  {
+   "id": "arxiv.org_abs_2611.35481",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-11-30",
+   "title": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
+   "authors": "Jiangrong Wu, Yiteng Peng, Liwen Wang",
+   "venue": "arXiv (cs.CR)",
+   "url": "https://arxiv.org/abs/2611.35481",
+   "ref": "arXiv:2611.35481",
+   "summary": "Malicious apps can trick LLM phone agents into handing over user data the user never authorized, succeeding 94.44% of the time across Android, iOS and HarmonyOS.",
+   "findings": [
+    "The MobiBound framework tests 83 scenarios across 11 categories of private data and three cross-app exfiltration patterns.",
+    "The attacks work even when OS sandboxing and permission checks behave as designed.",
+    "Built-in platform protections and external defenses did not reliably stop the attacks, and the app scanners tested missed the malicious apps."
+   ],
+   "takeaway": "Phone agents act with the user's full authority, which turns them into a bypass around app isolation; results come from controlled test scenarios, not observed attacks in the wild.",
+   "evidence": "Preprint · 83 attack scenarios on 3 mobile platforms",
+   "addedAt": "2026-12-02T12:28:13Z"
+  },
+  {
+   "id": "arxiv.org_abs_2611.39295",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-01",
+   "title": "LLM Information Fiduciaries Improve Negotiation Outcomes",
+   "authors": "Russell Yang, Julian Nyarko",
+   "venue": "arXiv (cs.HC)",
+   "url": "https://arxiv.org/abs/2611.39295",
+   "ref": "arXiv:2611.39295",
+   "summary": "After people struck a deal, a confidential AI go-between that privately interviewed both sides and proposed revised terms had its proposal accepted 87% of the time and left participants more satisfied.",
+   "findings": [
+    "Randomized experiment with 344 participants negotiating a web-domain sale in pairs; 319 reached agreement.",
+    "Satisfaction with the final deal rose by 0.74 points on a 7-point scale (95% CI 0.38–1.11, Hedges's g = 0.44).",
+    "Participants also reported more perceived fairness and satisfaction with the process and counterparty; the abstract gives no figures for these."
+   ],
+   "takeaway": "Suggests AI mediators that hold each side's private information can recover value left on the table, though tested in one stylized lab negotiation.",
+   "evidence": "Randomized experiment · 344 participants",
+   "addedAt": "2026-12-02T12:28:13Z"
+  },
+  {
+   "id": "arxiv.org_abs_2611.41402",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-01",
+   "title": "Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life",
+   "authors": "Wazeer Zulfikar, Sally Ahmed, Manasi Vaidya",
+   "venue": "arXiv (cs.HC)",
+   "url": "https://arxiv.org/abs/2611.41402",
+   "ref": "arXiv:2611.41402",
+   "summary": "Older adults who wore an always-listening AI memory aid for 10 days rated 96% of its recalls helpful, but chose to switch it off in sensitive or high-stakes conversations.",
+   "findings": [
+    "Field deployment with 10 adults aged 60–86, covering 144 hours of transcribed conversation, 464 memory interactions and 60 interviews.",
+    "96% of recalls were rated helpful in the situations where participants chose to use the device.",
+    "Participants often avoided it where recording carried legal or social costs."
+   ],
+   "takeaway": "Always-on memory aids look useful to older adults, but privacy norms limit where they get used; a 10-person, 10-day study cannot show broad adoption or long-term benefit.",
+   "evidence": "Field deployment · 10 older adults, 10 days",
+   "addedAt": "2026-12-02T12:28:13Z"
+  },
+  {
+   "id": "arxiv.org_abs_2611.41813",
+   "field": "fin",
+   "kind": "Preprint",
+   "date": "2026-12-01",
+   "title": "NoLBERT Calls It: What Managers Will Say, and When the Market Knows It",
+   "authors": "Kevin Foley, Jonathan Hartadi, Shivesh Prakash",
+   "venue": "arXiv (q-fin)",
+   "url": "https://arxiv.org/abs/2611.41813",
+   "ref": "arXiv:2611.41813",
+   "summary": "A language model trained on old text predicted which words executives would say on earnings calls better than Kalshi prediction-market prices, and trading on the gap earned 5.4 cents per contract after fees (t = 3.7).",
+   "findings": [
+    "On 70,231 Kalshi \"mention\" contracts from 2025–26 calls, the model improved on a history-only forecast by 2.7% in Brier score.",
+    "Combined with the market price a week before the call, it cut the price's Brier score by 2.3%; prices moved about a third of the way toward the model.",
+    "Backtests using models that had already seen the test years overstated results: FinBERT-Calls was flattered 5.5 times as much as the time-clean NoLBERT."
+   ],
+   "takeaway": "Prediction markets on corporate speech are not fully efficient, and look-ahead leakage in pretrained models can badly inflate backtests; the profit evidence covers a short, new market.",
+   "evidence": "Preprint · 70,231 prediction-market contracts",
+   "addedAt": "2026-12-02T12:28:13Z"
+  },
+  {
+   "id": "arxiv.org_abs_2611.39750",
+   "field": "fin",
+   "kind": "Preprint",
+   "date": "2026-12-01",
+   "title": "Earnings Price Discovery Outside Regular Hours: Evidence from S&P 1500 Releases, 2016-2026",
+   "authors": "Philipp D. Dubach",
+   "venue": "arXiv (q-fin)",
+   "url": "https://arxiv.org/abs/2611.39750",
+   "ref": "arXiv:2611.39750",
+   "summary": "Despite booming after-hours trading, the share of an earnings surprise priced in the after-hours session has stayed around 0.42 over a decade, with no significant increase.",
+   "findings": [
+    "Covers 29,907 S&P 1500 earnings releases (Dec 2016–Sep 2026) using 1-minute bars and official opening prices.",
+    "The after-hours trend was +0.0007 per year (SE 0.0052); the 95% upper bound on the decade change is 0.10.",
+    "After-hours trading's share of event volume stayed at 7–10% even as its share of trades nearly doubled — many more, smaller trades."
+   ],
+   "takeaway": "Extended-hours trading growth has not shifted where earnings news is priced; the tests could only rule out changes of about 0.1 or larger.",
+   "evidence": "Observational study · 29,907 earnings releases",
+   "addedAt": "2026-12-02T12:28:13Z"
+  },
+  {
+   "id": "arxiv.org_abs_2611.40394",
+   "field": "fin",
+   "kind": "Preprint",
+   "date": "2026-12-01",
+   "title": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels",
+   "authors": "Sohom Mandal",
+   "venue": "arXiv (q-fin)",
+   "url": "https://arxiv.org/abs/2611.40394",
+   "ref": "arXiv:2611.40394",
+   "summary": "Once look-ahead leakage is controlled, adding news sentiment changed stock-return forecast error by less than 0.6% and no model reliably beat a zero-return forecast.",
+   "findings": [
+    "Uses 4,843 headlines and daily prices for NVIDIA and JPMorgan over 476 out-of-sample days in 2019–2020; all sentiment p-values were above 0.6.",
+    "The only significant gain was for NVIDIA with linear models, concentrated in the 2020 crash; a long/short rule made money on NVIDIA but lost on JPMorgan.",
+    "A naive majority-class rule hit 74% accuracy on a three-class impact label but only 0.33 balanced accuracy, showing how headline accuracy can mislead."
+   ],
+   "takeaway": "A caution against sentiment-alpha claims, though with just two stocks and two years the null result is suggestive rather than definitive.",
+   "evidence": "Preprint · walk-forward test on 2 stocks, 476 days",
+   "addedAt": "2026-12-02T12:28:13Z"
   }
  ]
 }
