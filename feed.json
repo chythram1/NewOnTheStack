@@ -1,44 +1,44 @@
 {
- "updatedAt": "2026-12-02T12:28:26Z",
+ "updatedAt": "2026-12-04T12:00:11Z",
  "trends": {
   "psych": {
-   "headline": "Belonging, identity and framing shape well-being and behavior",
+   "headline": "Social context shapes wellbeing and motivation, mostly in survey data",
    "points": [
-    "Social belonging carries the benefits of participation: among 985 older adults in Beijing, social activity linked to better health through group membership and a sense of personal value.",
-    "Collective identity buffers distress: stronger national identity tracked higher well-being in 1,082 adults, and priming national symbols softened well-being drops after pandemic content.",
-    "Framing and context move attitudes and effort: a lucky-charm framing raised acceptance of open-label placebos among 240 adults (partial η² 0.03–0.10), and volunteers who perceived good management showed more extra-role helping (n = 1,524)."
+    "Belonging and recognition carry benefits: among 985 older adults, social participation linked to better health through group membership and a sense of personal value, and better management practices predicted extra effort among 1,524 Asian Games volunteers.",
+    "Early and emotional experiences leave measurable but small marks: childhood trauma correlated only weakly with postpartum sexual quality of life (ρ = −0.227, 408 women), and emotion interactions nudged Wushu-learning intent R² from 0.232 to 0.255.",
+    "Brief framing can shift beliefs: a short lesson likening open-label placebos to lucky charms raised their perceived effectiveness with small-to-medium effects (partial η² 0.03–0.10)."
    ]
   },
   "edu": {
-   "headline": "Foundational skills pay off; AI use hinges on motivation and oversight",
+   "headline": "Learning data is being used to spot who struggles, and when",
    "points": [
-    "Early learning has large long-run returns: a 1 SD gain around age 12 meant 8–13 log points higher earnings across LMIC cohorts, and better Pakistani primary schools raised lifetime earnings.",
-    "Student motivation shapes AI reliance: among 815 students, avoidance-motivated learners showed more AI dependency and lower self-efficacy.",
-    "Classroom AI needs real-world testing: educators building chatbots left 74% of students' adversarial uses untested."
+    "Process data can flag trouble early: models tracking 718 medical students in AI-simulated patient cases predicted missed diagnoses with AUCs up to 0.910 by 120 minutes, though accuracy fell across schools.",
+    "Motivation shapes how students use AI: among 815 university students, those studying to avoid failure relied on AI more and felt less capable, and teacher-built chatbots missed 74% of the adversarial ways real students pushed them.",
+    "Foundational learning has lasting payoffs: a school 1 SD better in primary learning adds about US$175,000 in lifetime earnings across its students over 15 years in Pakistan, while a 3-day program raised inclusion awareness in 27 pre-service teachers."
    ]
   },
   "tech": {
-   "headline": "AI agents act with broad authority, for better and worse",
+   "headline": "How design and AI intermediaries steer user decisions",
    "points": [
-    "Agents become a route around security boundaries: malicious apps got LLM phone agents to exfiltrate unauthorized data in 94.44% of 83 scenarios despite working OS isolation.",
-    "Automated judgment quietly drops important cases: LLM auto-closure of alerts cut 90% of false positives but discarded 31–44% of real attacks, and AI code reviewers approved fewer wrong patches only with more reasoning effort.",
-    "Well-scoped AI assistance helps people in real interactions: a confidential AI negotiation intermediary had 87% of its proposals accepted and raised satisfaction (g = 0.44), and older adults rated 96% of a wearable memory agent's recalls helpful while switching it off in sensitive talks."
+    "Data can push designers toward ethics: dashboards measuring felt manipulation raised UX professionals' rejection of dark patterns from 30.0% to 56.2% (141 professionals).",
+    "AI go-betweens and aids are welcomed but with limits: a confidential AI negotiator's proposals were accepted 87% of the time, and older adults rated 96% of a wearable memory aid's recalls helpful yet turned it off in sensitive talks.",
+    "Neither user agency nor agent safety is guaranteed: judging evidence before AI advice raised ownership but not later accuracy (67.2% vs 70.0%, 552 adults), and malicious apps exfiltrated data through LLM phone agents 94.44% of the time."
    ]
   },
   "ai": {
-   "headline": "Agents and models know less about themselves than claimed",
+   "headline": "Agents still stumble on judgment, not just skill",
    "points": [
-    "Learning from experience is still weak: memory methods closed at most 30% of the gap to maximum reward on a continual orchestration benchmark, and fine-tuned facts were recalled 97% of the time in a first sentence but only 53% further in.",
-    "Models lack self-knowledge about training: claims seen 256 times were rated about as familiar as never-seen ones, even as accuracy on trained facts rose to 72–86%.",
-    "Safety and detection claims rest on thin evaluation: only 0–16% of defense papers tested adaptive attacks, and the best AI-written-review detector reached 70.5% macro-F1 on unseen styles (82.4% with adversarial training)."
+    "Long workplace tasks split the field: the best agent finished 69.6% of 56 simulated company workdays, but 13 of 18 frontier models stayed under 20%.",
+    "Knowing is not acting: small tool-using agents acted on results they had flagged as corrupted in 11 of 12 settings, and the best banking agent handled human-escalation decisions correctly in only 46.6% of scenario sets.",
+    "Quality and evaluation lag output: AI-written formal proofs run about 20 times longer than human ones, and at most 16% of LLM-defense papers test adaptive attacks."
    ]
   },
   "fin": {
-   "headline": "Rigorous tests deflate easy alpha and AI hype",
+   "headline": "Predictive signals often fail to pay off in markets",
    "points": [
-    "Leakage-controlled tests shrink predictive claims: news sentiment changed forecast error by under 0.6% for NVIDIA and JPMorgan, and a model pretrained on text covering the test years was flattered 5.5 times as much in backtests as a time-clean one.",
-    "Some genuine edges remain in new markets: a time-clean language model beat Kalshi earnings-call word prices and earned 5.4 cents per contract after fees, while after-hours trading growth left the 0.42 after-hours share of earnings price discovery unchanged.",
-    "AI's economic effects have limits and costs: managers at 1,435 German firms resisted replacing juniors with AI for complex tasks (−0.54 on 5 points), and an EU-27 automation scenario widened deficits by nearly 1 point despite 12% growth."
+    "Forecast accuracy rarely survives costs: all seven model-selection procedures for hourly Bitcoin lost money (−47.03% to −6.84%) at 10 bp costs while buy-and-hold made 918.57%.",
+    "Markets absorb information slowly or imperfectly: the share of earnings surprises priced after hours has stayed near 0.42 for a decade, though a language model beat Kalshi prices on earnings-call word markets for 5.4 cents per contract.",
+    "Platforms and policy reshape markets: Amazon's Buy Box featured a seller pricier than the cheapest offer in 42% of product half-hours, and 2025 tariffs coincided with a $4.55B (−27.7%) drop in battery-cell imports from one major exporter."
    ]
   }
  },
@@ -61,44 +61,6 @@
    "evidence": "Preregistered randomized online experiment · 240 adults in two countries",
    "id": "www.mdpi.com_2076-328X_16_12_2268",
    "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
-   "field": "psych",
-   "kind": "Journal article",
-   "date": "2026-11-27",
-   "title": "Chinese National Identity and Well-Being Among Chinese Adults During the COVID-19 Pandemic…",
-   "authors": "Yuchang Jin, Jielin Shen, Peixuan Zheng",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2270",
-   "summary": "Stronger national identity went with higher well-being during COVID-19, and seeing national symbols first softened the drop in well-being after pandemic content.",
-   "findings": [
-    "Survey of 1,082 adults: all six national-identity subscales were positively linked to well-being.",
-    "Social support carried part of that link consistently for three subscales, more weakly for the other three.",
-    "Experiment with 80 people: priming with national symbols and collective responses led to a smaller well-being decline after pandemic material than neutral content."
-   ],
-   "takeaway": "Collective identity may buffer distress in a crisis, but the survey is cross-sectional and the experiment small, so causal claims are limited.",
-   "evidence": "Cross-sectional survey (1,082) + mixed-design experiment (80)",
-   "id": "www.mdpi.com_2076-328X_16_12_2270",
-   "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
-   "id": "www.mdpi.com_2076-328X_16_12_2242",
-   "field": "psych",
-   "kind": "Journal article",
-   "date": "2026-11-25",
-   "title": "The Relationship Between Role Model Identification and College Students' Career Decision-Making Self-Efficacy: An Experimental Study of Careerography Therapy",
-   "authors": "Mei Tian, Xinyu Cheng, Peng Wang",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2242",
-   "summary": "Students who identified more with role models felt more confident about career decisions, partly via a stronger sense of meaning in life; a careerography group program raised all three.",
-   "findings": [
-    "Study 1: role-model identification linked to career decision self-efficacy through meaning in life (significant indirect path).",
-    "Study 2: both careerography and interactive bibliotherapy groups boosted meaning in life and decision self-efficacy; only careerography raised role-model identification.",
-    "The abstract reports no effect sizes or sample sizes."
-   ],
-   "takeaway": "Role-model-based counselling looks like a usable lever for undecided students, but without reported effect sizes the strength of the effect is unclear.",
-   "evidence": "Correlational study + group intervention experiment · college students",
-   "addedAt": "2026-11-25T12:06:02Z"
   },
   {
    "field": "edu",
@@ -161,145 +123,6 @@
    "addedAt": "2026-11-23T12:11:13Z"
   },
   {
-   "id": "www.nber.org_papers_w36029",
-   "field": "edu",
-   "kind": "Working paper",
-   "date": "2026-11-23",
-   "dateLabel": "Nov 2026",
-   "title": "Childhood Learning and Adult Earnings in Four LMIC Cohorts",
-   "authors": "Jishnu Das, Yash Dhuldhoya, Marta Favara",
-   "venue": "NBER",
-   "url": "https://www.nber.org/papers/w36029",
-   "ref": "w36029",
-   "summary": "Across cohorts in Peru, India and Pakistan, children scoring 1 SD higher on foundational tests around age 12 earned 8–13 log points more as young adults.",
-   "findings": [
-    "1 SD higher childhood scores predicted 1.1–1.5 more years of schooling and a 9.3–13.5 point higher chance of college or vocational training.",
-    "Schooling and adult test scores explained only 18% (Peru) to 50–56% (India, Pakistan) of the learning–earnings link.",
-    "Foundational learning accounted for 5–12% of the Ethiopia–India earnings gap, possibly rising to 33% over the life cycle."
-   ],
-   "takeaway": "Early literacy and numeracy look like a distinct driver of earnings, beyond years in school; caveat: descriptive, not causal, and sample sizes are not given.",
-   "evidence": "Working paper · longitudinal cohorts in 4 countries (observational)",
-   "addedAt": "2026-11-23T12:11:13Z"
-  },
-  {
-   "id": "www.mdpi.com_2076-328X_16_11_2204",
-   "field": "edu",
-   "kind": "Journal article",
-   "date": "2026-11-20",
-   "title": "Digital Parenting and Children's E-Learning Behavior: A Moderated Mediation Analysis in China",
-   "authors": "Peng Xu, Yu Hou",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/11/2204",
-   "summary": "Children whose parents guided their digital lives more engaged more in online learning, with the biggest benefit in lower-class families.",
-   "findings": [
-    "National survey data (2022 Chinese Minors' Digital Life and Online Protection Survey); held under IV, weighting and double-ML checks.",
-    "Effect ran partly through children seeing the internet as useful and through social participation.",
-    "The abstract reports no sample size or effect sizes."
-   ],
-   "takeaway": "Suggests parental digital guidance can partly offset disadvantage; caveat: observational data.",
-   "evidence": "Observational survey analysis · national sample (size not stated)",
-   "addedAt": "2026-11-20T12:10:25Z"
-  },
-  {
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-11-26",
-   "title": "How Much Effort Does an AI Code Reviewer Need?",
-   "authors": "Zax Shen, Hanling Zhang, Zixu Wang",
-   "venue": "arXiv preprint",
-   "url": "https://arxiv.org/abs/2611.33639",
-   "ref": "arXiv:2611.33639",
-   "summary": "Giving AI code reviewers more reasoning effort sharply cut how often they approved wrong patches, but for Opus medium effort was statistically as good as high at 20% lower cost.",
-   "findings": [
-    "Tested on 90 Django patches (55 wrong, 35 correct).",
-    "False-approval rates fell from low to high effort: Opus .67→.45, Sonnet .65→.49, Haiku .78→.51.",
-    "For Opus, medium vs high differed by only .018 (95% CI −.065 to .108) while costing 20% less."
-   ],
-   "takeaway": "Effort settings are a real quality knob for AI review, but even at high effort about half of wrong patches still slipped through, on a single codebase.",
-   "evidence": "Preprint · controlled evaluation on 90 patches, 3 models",
-   "id": "arxiv.org_abs_2611.33639",
-   "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-11-26",
-   "title": "Dynamic Reasoning in Next-Gen Detection and Response",
-   "authors": "Jeremy Canale",
-   "venue": "arXiv preprint",
-   "url": "https://arxiv.org/abs/2611.33470",
-   "ref": "arXiv:2611.33470",
-   "summary": "Letting an LLM auto-close security alerts removed 90% of false positives but also threw away 31–44% of real attacks.",
-   "findings": [
-    "As the monitored fleet grows, recall at a fixed analyst budget halves.",
-    "LLM auto-closure eliminated 90% of false positives while discarding 31–44% of true attacks; GRPO-trained triage suppressed up to 86% of novel attacks.",
-    "Graph-based scoring costs under $0.0003 per million events."
-   ],
-   "takeaway": "Automating alert triage with LLMs can quietly hide real intrusions, a warning for security teams chasing alert-fatigue fixes; this is a single-author preprint.",
-   "evidence": "Preprint · simulation and model evaluation",
-   "id": "arxiv.org_abs_2611.33470",
-   "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-11-26",
-   "title": "PeerReveal: Learning to Generalize in AI Peer Review Detection",
-   "authors": "Zi Li, André V. Duarte, Lei Li",
-   "venue": "arXiv preprint",
-   "url": "https://arxiv.org/abs/2611.33555",
-   "ref": "arXiv:2611.33555",
-   "summary": "A detector for AI-written peer reviews reached 70.5% macro-F1 on unseen review styles, 11.5 points above the best baseline, and 82.4% with adversarial training.",
-   "findings": [
-    "Evaluated on PeerShift, a set of 5,430 reviews built to test generalization.",
-    "70.52% pooled macro-F1, 11.48 points above the strongest baseline.",
-    "Adversarial training raised macro-F1 to 82.40%."
-   ],
-   "takeaway": "Spotting LLM-written reviews is feasible across shifts, but roughly one in five calls is still wrong, too many for punitive use.",
-   "evidence": "Preprint · benchmark of 5,430 reviews",
-   "id": "arxiv.org_abs_2611.33555",
-   "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
-   "field": "fin",
-   "kind": "Preprint",
-   "date": "2026-11-26",
-   "title": "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk",
-   "authors": "Vincent Rost, Fabian Stephany",
-   "venue": "arXiv preprint",
-   "url": "https://arxiv.org/abs/2611.34099",
-   "ref": "arXiv:2611.34099",
-   "summary": "Managers were less willing to use AI instead of hiring an entry-level worker when the job involved complex tasks, by 0.54 points on a five-point scale.",
-   "findings": [
-    "Pre-registered survey experiment with managers from 1,435 German firms.",
-    "Complex tasks cut willingness to substitute AI for a junior hire by 0.54 points (5-point scale).",
-    "Complexity raised the rated importance of human oversight by 0.15 points."
-   ],
-   "takeaway": "Junior roles built around complex work look less exposed to AI substitution, but this measures stated intentions, not actual hiring.",
-   "evidence": "Pre-registered survey experiment · managers at 1,435 firms",
-   "id": "arxiv.org_abs_2611.34099",
-   "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
-   "field": "fin",
-   "kind": "Preprint",
-   "date": "2026-11-26",
-   "title": "AI, Automation, and Fiscal Pressure",
-   "authors": "Spencer Bastani, Georg Graetz, Bernat Pla",
-   "venue": "arXiv preprint",
-   "url": "https://arxiv.org/abs/2611.34234",
-   "ref": "arXiv:2611.34234",
-   "summary": "In an EU-27 scenario where AI automates the market sector faster, the economy grows 12% yet the budget deficit widens by nearly 1 percentage point of value added.",
-   "findings": [
-    "Benchmark scenario: faster automation in the market sector than in the public sector.",
-    "Output grows about 12% while the deficit rises by nearly one percentage point of value added."
-   ],
-   "takeaway": "AI-driven growth may not pay for itself fiscally, since public services get relatively costlier; results depend on model assumptions.",
-   "evidence": "Preprint · calibrated macro model, EU-27",
-   "id": "arxiv.org_abs_2611.34234",
-   "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
    "id": "www.mdpi.com_2076-328X_16_12_2280",
    "field": "psych",
    "kind": "Journal article",
@@ -355,66 +178,6 @@
    ],
    "takeaway": "Reported defense success rates are likely optimistic, so practitioners should demand adaptive-attack results before trusting a defense; the audit covers samples of papers, not the whole field.",
    "evidence": "Literature audit · 217 papers",
-   "addedAt": "2026-12-02T12:28:13Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.00901",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-02",
-   "title": "Lost After the First Sentence: How Fine-Tuning Stores Facts",
-   "authors": "Zhiyun Shi, ChiChih Hsieh, Yuxuan Chen",
-   "venue": "arXiv (cs.CL)",
-   "url": "https://arxiv.org/abs/2612.00901",
-   "ref": "arXiv:2612.00901",
-   "summary": "Fine-tuned models remember facts mostly when they sit in a document's first sentence: recall was 97% there versus 53% for facts further in.",
-   "findings": [
-    "Moving a fact to the front by shuffling raised recall from 27% to 58%; moving one out of the front cut it from 95% to 60%.",
-    "When given the preceding sentences, models recalled 96% of later facts, suggesting facts are stored as continuations of their context.",
-    "The authors' fix beat the demasking baseline in 15 of 16 question directions (14 significantly) on four 3B–8B models, staying within 4 points on GSM8K and IFEval."
-   ],
-   "takeaway": "Explains why fine-tuning new knowledge into models is unreliable and offers a practical fix, though tested only on smallish (3B–8B) models.",
-   "evidence": "Preprint · controlled fine-tuning experiments on 4 models",
-   "addedAt": "2026-12-02T12:28:13Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.00380",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-02",
-   "title": "Do LLMs Know What They Have Seen?",
-   "authors": "Jens Lehmann",
-   "venue": "arXiv (cs.CL)",
-   "url": "https://arxiv.org/abs/2612.00380",
-   "ref": "arXiv:2612.00380",
-   "summary": "LLMs cannot tell which facts they were trained on: claims stated 256 times in training got about the same \"familiarity\" ratings as claims never seen.",
-   "findings": [
-    "OLMo 2 13B's familiarity ratings at four training stages poorly predicted whether its pretraining data contained the claim.",
-    "After continued pretraining on fictional facts, accuracy rose from 10% to 86% (Olmo 3.1 32B) and 18% to 72% (Qwen) as statements went from zero to sixteen — the models learned the facts without knowing they had.",
-    "Shown four options first, models were near chance, but they could usually match their own unaided answer to the right option."
-   ],
-   "takeaway": "Self-reported familiarity is not a usable signal for detecting memorization or training-data contamination; single-author preprint on a few open models.",
-   "evidence": "Preprint · experiments on 3 open-weight models",
-   "addedAt": "2026-12-02T12:28:13Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.00604",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-01",
-   "title": "Benchmarking Continual Learning in Orchestration Agents",
-   "authors": "Shreyas Rajesh, Srijan Tiwari, Jonathan Taws",
-   "venue": "arXiv (cs.AI)",
-   "url": "https://arxiv.org/abs/2612.00604",
-   "ref": "arXiv:2612.00604",
-   "summary": "Agents that are supposed to learn from past enterprise workflows barely do: memory methods closed at most 30% of the gap between a memoryless agent and maximum reward.",
-   "findings": [
-    "New benchmark: 8 enterprise workflow families and 128 validated requests, with service policies that change over time.",
-    "A privileged control that is handed the most relevant past success closed more than half the gap, so models can use experience when given it but cannot pick it out themselves.",
-    "Even that control dropped sharply when policies changed and did not recover within the evaluated requests."
-   ],
-   "takeaway": "Shows that \"agent memory\" today is mostly a retrieval and adaptation problem, not a capacity one; results are on a single synthetic enterprise benchmark.",
-   "evidence": "Preprint · benchmark of 128 enterprise requests",
    "addedAt": "2026-12-02T12:28:13Z"
   },
   {
@@ -518,24 +281,261 @@
    "addedAt": "2026-12-02T12:28:13Z"
   },
   {
-   "id": "arxiv.org_abs_2611.40394",
+   "id": "arxiv.org_abs_2612.04421",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-04",
+   "title": "Persuading Metrics: How User Evaluation Data Shapes Professional Designers' Willingness to Reject Dark Patterns",
+   "authors": "Hauke Sandhaus, Doris Maria Rhomberg, Helen Nissenbaum",
+   "venue": "arXiv (cs.HC)",
+   "url": "https://arxiv.org/abs/2612.04421",
+   "ref": "arXiv:2612.04421",
+   "summary": "Showing UX professionals user-rating dashboards that measured felt manipulation nearly doubled how often they rejected dark-pattern designs, from 30.0% to 56.2%.",
+   "findings": [
+    "141 UX professionals reviewed social-media interfaces containing dark patterns, randomly given no data or dashboards built from 126 users' ratings.",
+    "Rejection rates: 30.0% with no data, 43.9% with a standard UEQ user-experience dashboard, 56.2% with persuasion-focused items added.",
+    "Across 1,403 written justifications, designers who saw the data reasoned more about manipulation and ethics."
+   ],
+   "takeaway": "Suggests that measuring manipulation in routine user testing gives designers leverage to push back on dark patterns, though decisions were made in a study task rather than on real products.",
+   "evidence": "Randomized experiment · 141 UX professionals",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.05758",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-04",
+   "title": "Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification",
+   "authors": "Christoph Trattner, Tobias Jovial Wessel, Yelyzaveta Lysova",
+   "venue": "arXiv (cs.HC)",
+   "url": "https://arxiv.org/abs/2612.05758",
+   "ref": "arXiv:2612.05758",
+   "summary": "Making people judge the evidence before seeing an AI's answer made them feel more ownership of their health-claim judgments, but did not make them more accurate about eight days later (67.2% vs 70.0%).",
+   "findings": [
+    "552 participants took part in session one; 474 returned for a follow-up about eight days later.",
+    "Later accuracy: 67.2% for evidence-first, 70.0% for answer-first, 68.4% for source-practice; evidence-first vs answer-first OR = 0.791 (95% CI 0.624–1.002, p = .052).",
+    "Evidence-first presentation did raise perceived ownership of judgments."
+   ],
+   "takeaway": "A caution for 'think first, then see the AI' designs: feeling more in charge did not translate into better learning, though the accuracy difference was borderline.",
+   "evidence": "Two-session online experiment · 552 adults",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.05076",
+   "field": "edu",
+   "kind": "Preprint",
+   "date": "2026-12-04",
+   "title": "Dynamic Prediction of Diagnostic Success for Formative Triage in AI-simulated Patient Encounters",
+   "authors": "Xinyu Li, Zijian Li, Mengyu Xia",
+   "venue": "arXiv (cs.HC)",
+   "url": "https://arxiv.org/abs/2612.05076",
+   "ref": "arXiv:2612.05076",
+   "summary": "Models that watch medical students' AI-simulated patient sessions could flag who was heading for a missed diagnosis, reaching AUCs up to 0.910 by 120 minutes.",
+   "findings": [
+    "Retrospective data: 5,338 records from 718 students on eight diagnostic cases at two Chinese medical schools, with predictions updated every five minutes.",
+    "AUC ranged 0.665–0.857 at 60 minutes and 0.746–0.910 at 120 minutes under student-grouped cross-validation.",
+    "Transfer to the other school was weaker: mean 120-minute AUCs of 0.831 and 0.733, depending on which cohort was used for training."
+   ],
+   "takeaway": "Points toward early, targeted help for struggling students in simulated clinical training, but accuracy dropped across schools and early predictions were modest.",
+   "evidence": "Retrospective prediction study · 718 students, 2 schools",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "www.mdpi.com_2076-328X_16_12_2316",
+   "field": "edu",
+   "kind": "Journal article",
+   "date": "2026-12-03",
+   "title": "Pre-Service Teachers' Awareness of Inclusive Education and Learning Experiences: A Mixed-Methods Study",
+   "authors": "Arzu Bilhan, Nilay Erdem Ayyıldız, Ayşe Ülkü Kan",
+   "venue": "Behavioral Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2316",
+   "summary": "A three-day inclusive-education program significantly raised pre-service teachers' self-reported awareness of inclusion, overall and on all five sub-dimensions.",
+   "findings": [
+    "27 pre-service teachers took a pre-test and post-test around a three-day program; gains were statistically significant (effect sizes not given in the abstract).",
+    "Interviews showed reflection on individual differences, educational rights, instructional adaptation and professional responsibility, plus worries about implementation.",
+    "The authors stress that self-reported awareness is not evidence of practical teaching skill."
+   ],
+   "takeaway": "A short program can shift how future teachers think about inclusion, but with no control group and 27 participants the evidence is preliminary.",
+   "evidence": "Single-group pre/post mixed methods · 27 pre-service teachers",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.04464",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-04",
+   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+   "authors": "Yingpeng Ma, Yifei Leng, Yixin Huang",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.04464",
+   "ref": "arXiv:2612.04464",
+   "summary": "In 56 simulated nine-hour company workdays, the best agent (Claude Fable 5.2) completed 69.6% of days, but 13 of 18 frontier models stayed below 20%.",
+   "findings": [
+    "Benchmark of 56 simulated full workdays in which agents act as coworkers inside a realistic company environment.",
+    "Claude Fable 5.2 solved 69.6% and Gemini 4 Carbon 55.4%.",
+    "13 of the 18 frontier models tested solved under 20%."
+   ],
+   "takeaway": "Shows a wide gap between the top agents and the rest on long, collaborative work, though results come from simulated companies rather than real workplaces.",
+   "evidence": "Preprint · benchmark of 18 models, 56 workdays",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.04866",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-04",
+   "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It",
+   "authors": "Yuze Gao, Yu Yuan",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.04866",
+   "ref": "arXiv:2612.04866",
+   "summary": "Small tool-using agents often notice that a tool result is corrupted and then act on it anyway; this happened in 11 of 12 model-by-dataset settings.",
+   "findings": [
+    "Analysis pooled 6,073 cases across 12 model-by-dataset cells.",
+    "In 11 of 12 cells, agents acted on results they had themselves flagged as corrupted.",
+    "The ignored corruption signal can still be read linearly from the models' internals (AUROC 0.939–0.957)."
+   ],
+   "takeaway": "Flagging a problem is not the same as acting on it, so agent safety checks should test behavior, not just self-reports; the finding is limited to small models.",
+   "evidence": "Preprint · 6,073 agent runs, 12 model-dataset cells",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.04372",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-04",
+   "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+   "authors": "Yunkun He, Hankun Jiang, Junliu Jiang",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.04372",
+   "ref": "arXiv:2612.04372",
+   "summary": "Formal proofs written by AI agents are roughly 20 times longer than human proofs of comparable theorems, and later human review shortens human proofs by only a few percent.",
+   "findings": [
+    "Compared 192 AI-agent theorems, 51 human-led projects and all 156,127 theorems in the Mathlib library.",
+    "AI proofs ran about 20 times longer than human proofs for statements of similar length.",
+    "Over several years, review shortened human proofs by only a few percent, so long AI proofs are unlikely to be compressed later on their own."
+   ],
+   "takeaway": "AI can add theorems fast but produces bulky, less reusable proofs, a maintenance cost for shared math libraries; the AI sample is small (192 theorems).",
+   "evidence": "Preprint · corpus analysis of 156,127 Mathlib theorems",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.04538",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-04",
+   "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+   "authors": "Abdalla Mohamed, Ahmed Abdelmoneim, Shahir Daya",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.04538",
+   "ref": "arXiv:2612.04538",
+   "summary": "No model reliably knew when a banking agent should hand off to a human: the best solved only 46.6% of scenario sets.",
+   "findings": [
+    "558 synthetic, regulation-grounded banking scenarios in 83 perturbation sets, averaged over three runs.",
+    "Best model: 46.6% of sets solved.",
+    "Top models failed in opposite ways: one missed 26.7% of actions that needed approval, another escalated 25.5% of actions that could proceed."
+   ],
+   "takeaway": "Deciding when to escalate is a weak spot for agents in regulated settings, though the scenarios are synthetic.",
+   "evidence": "Preprint · benchmark of 558 synthetic scenarios",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.03609",
    "field": "fin",
    "kind": "Preprint",
-   "date": "2026-12-01",
-   "title": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels",
-   "authors": "Sohom Mandal",
+   "date": "2026-12-03",
+   "title": "From Forecast Error to Trading Outcomes: A Chronological Decision-Layer Evaluation of Frozen Models in Hourly Bitcoin",
+   "authors": "Jan Wołyniak, Robert Ślepaczuk",
    "venue": "arXiv (q-fin)",
-   "url": "https://arxiv.org/abs/2611.40394",
-   "ref": "arXiv:2611.40394",
-   "summary": "Once look-ahead leakage is controlled, adding news sentiment changed stock-return forecast error by less than 0.6% and no model reliably beat a zero-return forecast.",
+   "url": "https://arxiv.org/abs/2612.03609",
+   "ref": "arXiv:2612.03609",
+   "summary": "Once realistic trading costs were charged, every model-selection procedure for hourly Bitcoin forecasts lost money (−47.03% to −6.84%), while simply holding Bitcoin returned 918.57%.",
    "findings": [
-    "Uses 4,843 headlines and daily prices for NVIDIA and JPMorgan over 476 out-of-sample days in 2019–2020; all sentiment p-values were above 0.6.",
-    "The only significant gain was for NVIDIA with linear models, concentrated in the 2020 crash; a long/short rule made money on NVIDIA but lost on JPMorgan.",
-    "A naive majority-class rule hit 74% accuracy on a three-class impact label but only 0.33 balanced accuracy, showing how headline accuracy can mislead."
+    "Evaluated 45 frozen forecast streams from seven model families over 2018–2025, covering 65,646 hourly return intervals.",
+    "At 10 basis points per unit change in exposure, all seven annually selected procedures ended with net losses between −47.03% and −6.84%.",
+    "Fully invested buy-and-hold returned 918.57% over the same period."
    ],
-   "takeaway": "A caution against sentiment-alpha claims, though with just two stocks and two years the null result is suggestive rather than definitive.",
-   "evidence": "Preprint · walk-forward test on 2 stocks, 476 days",
-   "addedAt": "2026-12-02T12:28:13Z"
+   "takeaway": "Good forecast error scores do not translate into trading profit after costs; the result covers one asset during a strong bull market.",
+   "evidence": "Preprint · backtest of 45 models, 65,646 hours",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.03200",
+   "field": "fin",
+   "kind": "Preprint",
+   "date": "2026-12-03",
+   "title": "Designing Information and Downstream Allocation: The Case of Amazon's Buy Box",
+   "authors": "Luhua Yang, Thibaut Horel, Munther A. Dahleh",
+   "venue": "arXiv (q-fin)",
+   "url": "https://arxiv.org/abs/2612.03200",
+   "ref": "arXiv:2612.03200",
+   "summary": "Amazon's Buy Box usually favored cheaper sellers, yet in 42% of matched product half-hours the featured seller charged more than the cheapest offer seen.",
+   "findings": [
+    "Uses six months of reconstructed Amazon offer histories.",
+    "Sellers pricing above rivals were less likely to win the featured Buy Box slot.",
+    "In 42% of matched product half-hours the featured seller was not the cheapest observed offer."
+   ],
+   "takeaway": "Shows that platform featuring weighs more than price, which matters for marketplace competition; the offer histories are reconstructed, not Amazon's internal data.",
+   "evidence": "Preprint · observational data, 6 months of offers",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.02530",
+   "field": "fin",
+   "kind": "Preprint",
+   "date": "2026-12-03",
+   "title": "Pattern Recognition of Battery Material Dynamics in Global Trade Data",
+   "authors": "Muhammad Sukri Bin Ramli",
+   "venue": "arXiv (q-fin)",
+   "url": "https://arxiv.org/abs/2612.02530",
+   "ref": "arXiv:2612.02530",
+   "summary": "Battery-cell trade became much more concentrated (HHI 0.2021 to 0.3873), and when 2025 tariffs reached 173.4%, cell imports from one major exporter fell by $4.55B (−27.7%).",
+   "findings": [
+    "Data: 157,608 annual bilateral trade flows (2017–2025) and 452,298 monthly customs records (2021–2025).",
+    "Clustering found four functional country roles (silhouette 0.6008) that held 88.73% out-of-sample into 2025.",
+    "Downstream cell concentration nearly doubled, and tariff-hit cell imports dropped $4.55B (−27.7%)."
+   ],
+   "takeaway": "Maps how tariffs are reshaping battery supply chains, though the tariff link is descriptive rather than causal.",
+   "evidence": "Preprint · trade data, 600k+ records",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "www.mdpi.com_2076-328X_16_12_2319",
+   "field": "psych",
+   "kind": "Journal article",
+   "date": "2026-12-04",
+   "title": "Childhood Trauma, Dissociative Experiences, and Sexual Quality of Life Among Postpartum Women: A Cross-Sectional Study",
+   "authors": "Endam Çetinkaya Ak, Sabriye Uçan Yamaç",
+   "venue": "Behavioral Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2319",
+   "summary": "Among 408 postpartum women, more childhood trauma was linked to somewhat lower sexual quality of life (ρ = −0.227), and dissociation did not explain the link.",
+   "findings": [
+    "408 women in Türkiye surveyed online at 10–12 weeks postpartum (Feb–Apr 2025).",
+    "Trauma scores correlated weakly with sexual quality of life (ρ = −0.227); the link held after adjustment (B = −0.180), with the model explaining 9.9% of variance.",
+    "The indirect path through dissociation was near zero (−0.0043, 95% CI −0.0170 to 0.0042)."
+   ],
+   "takeaway": "Childhood trauma may be worth asking about in postpartum care, but the effect is small and a one-time survey cannot show cause or order.",
+   "evidence": "Cross-sectional survey · 408 postpartum women",
+   "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "id": "www.mdpi.com_2076-328X_16_12_2317",
+   "field": "psych",
+   "kind": "Journal article",
+   "date": "2026-12-04",
+   "title": "Emotional Configurations and Willingness to Learn Wushu After Viewing Short Videos",
+   "authors": "Tao Fang, Han Li, Tao Yu",
+   "venue": "Behavioral Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2317",
+   "summary": "How viewers' emotions combined, not just each emotion alone, added a little to predicting whether students wanted to learn Wushu after short videos (R² from 0.232 to 0.255).",
+   "findings": [
+    "Secondary analysis of 519 student questionnaires after watching three Wushu videos.",
+    "Emotion interaction terms were jointly significant (χ²(3) = 16.29, p = 0.001) beyond main effects, flow and perceived usefulness.",
+    "Practical gain was small: prediction error fell by only 0.005 points on a 7-point scale, and one key term was unstable under resampling."
+   ],
+   "takeaway": "Emotional mix matters for video-driven motivation, but the added predictive value is minor and the analysis is exploratory.",
+   "evidence": "Exploratory secondary analysis · 519 students",
+   "addedAt": "2026-12-04T12:00:11Z"
   }
  ]
 }
