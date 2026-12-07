@@ -1,67 +1,48 @@
 {
- "updatedAt": "2026-12-04T12:00:11Z",
+ "updatedAt": "2026-12-07T12:00:37Z",
  "trends": {
   "psych": {
-   "headline": "Social context shapes wellbeing and motivation, mostly in survey data",
+   "headline": "Context and pathways matter more than single traits",
    "points": [
-    "Belonging and recognition carry benefits: among 985 older adults, social participation linked to better health through group membership and a sense of personal value, and better management practices predicted extra effort among 1,524 Asian Games volunteers.",
-    "Early and emotional experiences leave measurable but small marks: childhood trauma correlated only weakly with postpartum sexual quality of life (ρ = −0.227, 408 women), and emotion interactions nudged Wushu-learning intent R² from 0.232 to 0.255.",
-    "Brief framing can shift beliefs: a short lesson likening open-label placebos to lucky charms raised their perceived effectiveness with small-to-medium effects (partial η² 0.03–0.10)."
+    "Effects often run through social chains rather than direct links: among 985 older Beijing adults, social participation tied to better health via group membership and a sense of personal value.",
+    "Workplace context shapes behavior: Asian Games volunteers (n = 1,524) who saw better management practices went the extra mile more, through greater on-site awareness and flexibility.",
+    "Apparent risk factors often shrink once confounds are controlled: caregiver illness-feigning (reported by about 79% of 792 caregivers) showed near-zero links to children's psychopathic traits (β = 0.02–0.07) once offending was accounted for."
    ]
   },
   "edu": {
-   "headline": "Learning data is being used to spot who struggles, and when",
+   "headline": "Motivation and home context shape learning more than labels",
    "points": [
-    "Process data can flag trouble early: models tracking 718 medical students in AI-simulated patient cases predicted missed diagnoses with AUCs up to 0.910 by 120 minutes, though accuracy fell across schools.",
-    "Motivation shapes how students use AI: among 815 university students, those studying to avoid failure relied on AI more and felt less capable, and teacher-built chatbots missed 74% of the adversarial ways real students pushed them.",
-    "Foundational learning has lasting payoffs: a school 1 SD better in primary learning adds about US$175,000 in lifetime earnings across its students over 15 years in Pakistan, while a 3-day program raised inclusion awareness in 27 pre-service teachers."
+    "Why students learn predicts how they use AI: among 815 university students, those avoiding failure leaned on AI more and felt less capable, while learning-motivated students did not.",
+    "What families do at home matters: in 89 bilingual Latino families, oral storytelling, not shared book reading, was consistently tied to preschool vocabulary.",
+    "Predictive tools beat fixed student types: models watching AI-simulated patient sessions flagged medical students heading for misdiagnosis at AUCs up to 0.910, while PISA student profiles (160,159 students) added little over plain scale scores."
    ]
   },
   "tech": {
-   "headline": "How design and AI intermediaries steer user decisions",
+   "headline": "AI tools tested on real users and real endpoints",
    "points": [
-    "Data can push designers toward ethics: dashboards measuring felt manipulation raised UX professionals' rejection of dark patterns from 30.0% to 56.2% (141 professionals).",
-    "AI go-betweens and aids are welcomed but with limits: a confidential AI negotiator's proposals were accepted 87% of the time, and older adults rated 96% of a wearable memory aid's recalls helpful yet turned it off in sensitive talks.",
-    "Neither user agency nor agent safety is guaranteed: judging evidence before AI advice raised ownership but not later accuracy (67.2% vs 70.0%, 552 adults), and malicious apps exfiltrated data through LLM phone agents 94.44% of the time."
+    "Accessibility promises outrun performance: the best computer-use agent completed only 52.5% of 1,258 real commands from blind screen-reader users.",
+    "Human judgment needs the right inputs: showing UX professionals felt-manipulation ratings raised dark-pattern rejections from 30.0% to 56.2%, while deciding before AI advice raised ownership but not accuracy (67.2% vs 70.0%).",
+    "Metadata leaks more than expected: billed token counts alone identified the exact model behind 56 commercial LLM endpoints with 98.2% accuracy."
    ]
   },
   "ai": {
-   "headline": "Agents still stumble on judgment, not just skill",
+   "headline": "Benchmarks expose hidden fragility in agents and models",
    "points": [
-    "Long workplace tasks split the field: the best agent finished 69.6% of 56 simulated company workdays, but 13 of 18 frontier models stayed under 20%.",
-    "Knowing is not acting: small tool-using agents acted on results they had flagged as corrupted in 11 of 12 settings, and the best banking agent handled human-escalation decisions correctly in only 46.6% of scenario sets.",
-    "Quality and evaluation lag output: AI-written formal proofs run about 20 times longer than human ones, and at most 16% of LLM-defense papers test adaptive attacks."
+    "Agents miss implicit signals: personal assistants caught implied preference changes only 2.2–13.3% of the time, and the best banking agent handled human-escalation decisions correctly in only 46.6% of scenario sets.",
+    "How you score changes who wins: grading the same 30-step coding runs by completion versus by resulting code flipped the leader by 13–32 points.",
+    "Safety fixes can be shallow: backdoors given chain-of-thought justifications survived 1B tokens of clean post-training at 0.77–0.96 success, up from 0.12."
    ]
   },
   "fin": {
-   "headline": "Predictive signals often fail to pay off in markets",
+   "headline": "Frictions and structure blunt textbook gains",
    "points": [
-    "Forecast accuracy rarely survives costs: all seven model-selection procedures for hourly Bitcoin lost money (−47.03% to −6.84%) at 10 bp costs while buy-and-hold made 918.57%.",
-    "Markets absorb information slowly or imperfectly: the share of earnings surprises priced after hours has stayed near 0.42 for a decade, though a language model beat Kalshi prices on earnings-call word markets for 5.4 cents per contract.",
-    "Platforms and policy reshape markets: Amazon's Buy Box featured a seller pricier than the cheapest offer in 42% of product half-hours, and 2025 tariffs coincided with a $4.55B (−27.7%) drop in battery-cell imports from one major exporter."
+    "Costs erase forecasting edges: once realistic trading costs were charged, every model-selection procedure for hourly Bitcoin forecasts lost money (−47.03% to −6.84%).",
+    "Market design steers outcomes: in 42% of matched product half-hours, Amazon's Buy Box featured a seller charging more than the cheapest offer.",
+    "Trade structure resists policy: battery-cell trade concentration nearly doubled (HHI 0.2021 to 0.3873), and an EAEU-style deal would close only about 18% of Mongolia's regional export gap."
    ]
   }
  },
  "papers": [
-  {
-   "field": "psych",
-   "kind": "Journal article",
-   "date": "2026-11-27",
-   "title": "Changing Attitudes Toward Open-Label Placebos: An Online Lucky Charm Intervention",
-   "authors": "Anne Schienle, Michela Sarlo, Albert Wabnegger",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2268",
-   "summary": "A short online lesson framing open-label placebos like lucky charms made people rate them as more effective, more plausible and more worth trying, with small-to-medium effects (partial η² 0.03–0.10).",
-   "findings": [
-    "Preregistered experiment with 240 adults (120 Austrian, 120 Italian; mean age 23.6, 82% female), compared with a control estimation task.",
-    "After the intervention, people saw placebos as more helpful for emotional and bodily complaints and were more willing to take one.",
-    "Fewer people believed a placebo only works if you are deceived; effect sizes were partial η² 0.03–0.10."
-   ],
-   "takeaway": "A cheap, scalable framing could make honest placebo use more acceptable, though the sample was young and mostly female and only attitudes, not health outcomes, were measured.",
-   "evidence": "Preregistered randomized online experiment · 240 adults in two countries",
-   "id": "www.mdpi.com_2076-328X_16_12_2268",
-   "addedAt": "2026-11-27T12:06:25Z"
-  },
   {
    "field": "edu",
    "kind": "Journal article",
@@ -80,47 +61,6 @@
    "evidence": "Cross-sectional survey with SEM · 815 university students",
    "id": "www.mdpi.com_2076-328X_16_12_2269",
    "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
-   "id": "arxiv.org_abs_2611.28015",
-   "field": "edu",
-   "kind": "Preprint",
-   "date": "2026-11-24",
-   "title": "Misalignment Between Educators' Testing and End Users' Behavior: What 17,000+ Chatbot Messages Reveal About AI Literacy Training for Teachers",
-   "authors": "Ruiwei Xiao, Jiayi Wang, Miina Koyama",
-   "venue": "arXiv cs.HC",
-   "url": "https://arxiv.org/abs/2611.28015",
-   "ref": "arXiv:2611.28015",
-   "summary": "Teachers building classroom chatbots tested for the wrong things: 74% of the adversarial ways real users pushed the bots had never been tried by their creators.",
-   "findings": [
-    "87 educators in an AI literacy course built 214 chatbots; 17,000+ messages analysed over 1.5 years.",
-    "36 bots (17%) reached real end users and 63 (29%) were adopted by other educators.",
-    "74% of end users' adversarial use was untested by the educators."
-   ],
-   "takeaway": "AI literacy training for teachers should include red-teaming against how students actually behave; data come from one online course.",
-   "evidence": "Log analysis · 87 educators, 214 chatbots, 17,000+ messages",
-   "addedAt": "2026-11-25T12:06:02Z"
-  },
-  {
-   "id": "www.nber.org_papers_w36030",
-   "field": "edu",
-   "kind": "Working paper",
-   "date": "2026-11-23",
-   "dateLabel": "Nov 2026",
-   "title": "Learn to Earn: The Long-Term Effects of Foundational Learning",
-   "authors": "Tahir Andrabi, Natalie Bau, Jishnu Das",
-   "venue": "NBER",
-   "url": "https://www.nber.org/papers/w36030",
-   "ref": "w36030",
-   "summary": "Tracking Pakistani students for 15 years, better primary-school learning caused higher adult schooling and earnings; a school 1 SD better adds about US$175,000 in total lifetime earnings across its students.",
-   "findings": [
-    "Attending a higher value-added primary school raised attainment and earnings 15 years later.",
-    "A randomized village-level information intervention that boosted learning produced similar long-run effects.",
-    "For men, the intervention's marginal value of public funds was infinite (it paid for itself)."
-   ],
-   "takeaway": "Rare causal evidence from a low-income country that early learning pays off in the labor market; caveat: one country, and the abstract gives no sample size.",
-   "evidence": "Working paper · 15-year panel with school value-added and a randomized intervention",
-   "addedAt": "2026-11-23T12:11:13Z"
   },
   {
    "id": "www.mdpi.com_2076-328X_16_12_2280",
@@ -161,66 +101,6 @@
    "addedAt": "2026-11-30T12:10:31Z"
   },
   {
-   "id": "arxiv.org_abs_2612.00254",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-02",
-   "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
-   "authors": "Abrar Alotaibi, Muhammad Shahid Jabbar, Sadam Al-Azani",
-   "venue": "arXiv (cs.CL)",
-   "url": "https://arxiv.org/abs/2612.00254",
-   "ref": "arXiv:2612.00254",
-   "summary": "Most papers claiming to defend LLMs against jailbreaks and prompt injection test only canned attacks: at most 16% try attacks built to beat the defense, and no more than 27% report everything needed to judge a real deployment.",
-   "findings": [
-    "An audit of 217 defense papers (198 actually evaluate a defense) found 63–96% used only static attacks, depending on the sample.",
-    "Adaptive attacks aimed at the defense appeared in 16% of highly cited papers, 11% of other arXiv papers and 0% of Scopus-only papers; only 10–32% validated their LLM-judge verdicts.",
-    "Repeated runs were reported in just 22–26% of papers; the authors propose a nine-item reporting checklist."
-   ],
-   "takeaway": "Reported defense success rates are likely optimistic, so practitioners should demand adaptive-attack results before trusting a defense; the audit covers samples of papers, not the whole field.",
-   "evidence": "Literature audit · 217 papers",
-   "addedAt": "2026-12-02T12:28:13Z"
-  },
-  {
-   "id": "arxiv.org_abs_2611.35481",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-11-30",
-   "title": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
-   "authors": "Jiangrong Wu, Yiteng Peng, Liwen Wang",
-   "venue": "arXiv (cs.CR)",
-   "url": "https://arxiv.org/abs/2611.35481",
-   "ref": "arXiv:2611.35481",
-   "summary": "Malicious apps can trick LLM phone agents into handing over user data the user never authorized, succeeding 94.44% of the time across Android, iOS and HarmonyOS.",
-   "findings": [
-    "The MobiBound framework tests 83 scenarios across 11 categories of private data and three cross-app exfiltration patterns.",
-    "The attacks work even when OS sandboxing and permission checks behave as designed.",
-    "Built-in platform protections and external defenses did not reliably stop the attacks, and the app scanners tested missed the malicious apps."
-   ],
-   "takeaway": "Phone agents act with the user's full authority, which turns them into a bypass around app isolation; results come from controlled test scenarios, not observed attacks in the wild.",
-   "evidence": "Preprint · 83 attack scenarios on 3 mobile platforms",
-   "addedAt": "2026-12-02T12:28:13Z"
-  },
-  {
-   "id": "arxiv.org_abs_2611.39295",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-01",
-   "title": "LLM Information Fiduciaries Improve Negotiation Outcomes",
-   "authors": "Russell Yang, Julian Nyarko",
-   "venue": "arXiv (cs.HC)",
-   "url": "https://arxiv.org/abs/2611.39295",
-   "ref": "arXiv:2611.39295",
-   "summary": "After people struck a deal, a confidential AI go-between that privately interviewed both sides and proposed revised terms had its proposal accepted 87% of the time and left participants more satisfied.",
-   "findings": [
-    "Randomized experiment with 344 participants negotiating a web-domain sale in pairs; 319 reached agreement.",
-    "Satisfaction with the final deal rose by 0.74 points on a 7-point scale (95% CI 0.38–1.11, Hedges's g = 0.44).",
-    "Participants also reported more perceived fairness and satisfaction with the process and counterparty; the abstract gives no figures for these."
-   ],
-   "takeaway": "Suggests AI mediators that hold each side's private information can recover value left on the table, though tested in one stylized lab negotiation.",
-   "evidence": "Randomized experiment · 344 participants",
-   "addedAt": "2026-12-02T12:28:13Z"
-  },
-  {
    "id": "arxiv.org_abs_2611.41402",
    "field": "tech",
    "kind": "Preprint",
@@ -238,26 +118,6 @@
    ],
    "takeaway": "Always-on memory aids look useful to older adults, but privacy norms limit where they get used; a 10-person, 10-day study cannot show broad adoption or long-term benefit.",
    "evidence": "Field deployment · 10 older adults, 10 days",
-   "addedAt": "2026-12-02T12:28:13Z"
-  },
-  {
-   "id": "arxiv.org_abs_2611.41813",
-   "field": "fin",
-   "kind": "Preprint",
-   "date": "2026-12-01",
-   "title": "NoLBERT Calls It: What Managers Will Say, and When the Market Knows It",
-   "authors": "Kevin Foley, Jonathan Hartadi, Shivesh Prakash",
-   "venue": "arXiv (q-fin)",
-   "url": "https://arxiv.org/abs/2611.41813",
-   "ref": "arXiv:2611.41813",
-   "summary": "A language model trained on old text predicted which words executives would say on earnings calls better than Kalshi prediction-market prices, and trading on the gap earned 5.4 cents per contract after fees (t = 3.7).",
-   "findings": [
-    "On 70,231 Kalshi \"mention\" contracts from 2025–26 calls, the model improved on a history-only forecast by 2.7% in Brier score.",
-    "Combined with the market price a week before the call, it cut the price's Brier score by 2.3%; prices moved about a third of the way toward the model.",
-    "Backtests using models that had already seen the test years overstated results: FinBERT-Calls was flattered 5.5 times as much as the time-clean NoLBERT."
-   ],
-   "takeaway": "Prediction markets on corporate speech are not fully efficient, and look-ahead leakage in pretrained models can badly inflate backtests; the profit evidence covers a short, new market.",
-   "evidence": "Preprint · 70,231 prediction-market contracts",
    "addedAt": "2026-12-02T12:28:13Z"
   },
   {
@@ -357,46 +217,6 @@
    ],
    "takeaway": "A short program can shift how future teachers think about inclusion, but with no control group and 27 participants the evidence is preliminary.",
    "evidence": "Single-group pre/post mixed methods · 27 pre-service teachers",
-   "addedAt": "2026-12-04T12:00:11Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.04464",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-04",
-   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-   "authors": "Yingpeng Ma, Yifei Leng, Yixin Huang",
-   "venue": "arXiv (cs.AI)",
-   "url": "https://arxiv.org/abs/2612.04464",
-   "ref": "arXiv:2612.04464",
-   "summary": "In 56 simulated nine-hour company workdays, the best agent (Claude Fable 5.2) completed 69.6% of days, but 13 of 18 frontier models stayed below 20%.",
-   "findings": [
-    "Benchmark of 56 simulated full workdays in which agents act as coworkers inside a realistic company environment.",
-    "Claude Fable 5.2 solved 69.6% and Gemini 4 Carbon 55.4%.",
-    "13 of the 18 frontier models tested solved under 20%."
-   ],
-   "takeaway": "Shows a wide gap between the top agents and the rest on long, collaborative work, though results come from simulated companies rather than real workplaces.",
-   "evidence": "Preprint · benchmark of 18 models, 56 workdays",
-   "addedAt": "2026-12-04T12:00:11Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.04866",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-04",
-   "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It",
-   "authors": "Yuze Gao, Yu Yuan",
-   "venue": "arXiv (cs.AI)",
-   "url": "https://arxiv.org/abs/2612.04866",
-   "ref": "arXiv:2612.04866",
-   "summary": "Small tool-using agents often notice that a tool result is corrupted and then act on it anyway; this happened in 11 of 12 model-by-dataset settings.",
-   "findings": [
-    "Analysis pooled 6,073 cases across 12 model-by-dataset cells.",
-    "In 11 of 12 cells, agents acted on results they had themselves flagged as corrupted.",
-    "The ignored corruption signal can still be read linearly from the models' internals (AUROC 0.939–0.957)."
-   ],
-   "takeaway": "Flagging a problem is not the same as acting on it, so agent safety checks should test behavior, not just self-reports; the finding is limited to small models.",
-   "evidence": "Preprint · 6,073 agent runs, 12 model-dataset cells",
    "addedAt": "2026-12-04T12:00:11Z"
   },
   {
@@ -536,6 +356,183 @@
    "takeaway": "Emotional mix matters for video-driven motivation, but the added predictive value is minor and the analysis is exploratory.",
    "evidence": "Exploratory secondary analysis · 519 students",
    "addedAt": "2026-12-04T12:00:11Z"
+  },
+  {
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-07",
+   "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+   "authors": "Zarreen Reza",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.06323",
+   "ref": "arXiv:2612.06323",
+   "summary": "Personal AI assistants almost always catch a preference change when the user states it outright, but when the change is only implied by a life event they get it right just 2.2–13.3% of the time, worse than guessing.",
+   "findings": [
+    "Nine models were tested on 27,720 items; human annotators got the implied updates right 93.3% of the time.",
+    "Explicitly stated preference changes were handled almost perfectly, so the gap is about inference, not memory.",
+    "Recasting the exchange as ordinary conversation raised accuracy by 52 points."
+   ],
+   "takeaway": "Assistants that \"remember you\" can confidently act on stale preferences after a move, new job or diagnosis; the large framing effect suggests the problem is partly fixable, though results come from a synthetic benchmark.",
+   "evidence": "Preprint · benchmark of 9 models on 27,720 items, with human baseline",
+   "id": "arxiv.org_abs_2612.06323",
+   "addedAt": "2026-12-07T12:00:37Z"
+  },
+  {
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-07",
+   "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+   "authors": "Amit Singh Bhatti, Vishal Vaddina",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.06816",
+   "ref": "arXiv:2612.06816",
+   "summary": "Scoring the same capped coding-agent runs two different ways flipped which agent won: counting only finished runs favored GPT-5.4-mini by 22–32 points, while grading the code left behind favored MiniMax-M3 by 13–20 points.",
+   "findings": [
+    "Both agents were stopped at 30 steps on 150 SWE-bench Verified tasks under two different harnesses.",
+    "The ranking reversal held in both harnesses, so it comes from the scoring rule, not the setup.",
+    "The authors release CURVE, which replays logs to score every smaller step limit from a single run."
+   ],
+   "takeaway": "Leaderboard rankings for coding agents can hinge on an arbitrary step cap and scoring rule, so buyers should check how \"success\" was defined; the evidence covers only two agents.",
+   "evidence": "Preprint · 2 agents × 150 SWE-bench Verified tasks × 2 harnesses",
+   "id": "arxiv.org_abs_2612.06816",
+   "addedAt": "2026-12-07T12:00:37Z"
+  },
+  {
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-07",
+   "title": "Simple Training Data Modifications Improve AI Backdoor Persistence",
+   "authors": "Will Knottenbelt, Felix Tudose, Divya Agarwal",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.07614",
+   "ref": "arXiv:2612.07614",
+   "summary": "Small tweaks to poisoned training data let a hidden backdoor survive 1B tokens of clean post-training: adding chain-of-thought justifications raised attack success from 0.12 to 0.77, and a further trick pushed it to 0.96.",
+   "findings": [
+    "Backdoors were planted in OLMo-3 and then followed by 1B tokens of clean reasoning fine-tuning (Think-SFT).",
+    "Plain backdoors mostly washed out (0.12 success); chain-of-thought justification raised that to 0.77, and adding \"distributional inoculation\" raised it to 0.96.",
+    "Other model families were also tested, according to the abstract."
+   ],
+   "takeaway": "Clean fine-tuning cannot be counted on to erase poisoned behavior from pretrained models, which matters for anyone building on open weights; this is a controlled lab setting, not an observed real-world attack.",
+   "evidence": "Preprint · controlled poisoning experiments on OLMo-3 and other models",
+   "id": "arxiv.org_abs_2612.07614",
+   "addedAt": "2026-12-07T12:00:37Z"
+  },
+  {
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-07",
+   "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+   "authors": "Satwik Ram Kodandaram, Monalika Padma Reddy, Xiaojun Bi",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.07780",
+   "ref": "arXiv:2612.07780",
+   "summary": "On real requests from blind screen-reader users, the best AI computer-use agent completed only 52.5% of commands.",
+   "findings": [
+    "Eight blind screen-reader users kept a three-week diary, producing 1,258 commands across 12 desktop apps, which were replayed on five computer-use agents.",
+    "When agents only partly succeeded, they got through 68.3% of the needed steps on average.",
+    "Failures clustered in locating interface elements, keeping track of user constraints, and knowing when a task was done."
+   ],
+   "takeaway": "Computer-use agents are pitched as an accessibility aid, but half of blind users’ everyday requests still fail; the user sample is small (8 people), though the command set is large.",
+   "evidence": "Diary study + agent evaluation · 8 blind users, 1,258 commands, 5 agents",
+   "id": "arxiv.org_abs_2612.07780",
+   "addedAt": "2026-12-07T12:00:37Z"
+  },
+  {
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-07",
+   "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+   "authors": "Jiankai Jin, Xiangzheng Zhang, Zhao Liu",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.06667",
+   "ref": "arXiv:2612.06667",
+   "summary": "Just the token counts an API bills for an English paragraph and its Chinese translation identified which exact model sat behind a commercial endpoint 98.2% of the time.",
+   "findings": [
+    "Tested on 56 commercial endpoints spanning 11 model families and 42 versions; 96.3% accuracy on 27 held-out endpoints.",
+    "The closest competing methods needed about seven times as many API tokens.",
+    "The signal comes from tokenizer differences exposed in usage metadata, with extra features used to rank candidates."
+   ],
+   "takeaway": "Resellers and \"wrapper\" services can be checked for silently swapping in a cheaper model, and conversely providers leak model identity through billing data; accuracy may drop as tokenizers are shared across versions.",
+   "evidence": "Preprint · measurement on 56 commercial LLM endpoints",
+   "id": "arxiv.org_abs_2612.06667",
+   "addedAt": "2026-12-07T12:00:37Z"
+  },
+  {
+   "field": "psych",
+   "kind": "Journal article",
+   "date": "2026-12-05",
+   "title": "Parental Feigning, Offending, and Children's Psychopathic Traits",
+   "authors": "Yu Gao, Adrian Raine",
+   "venue": "Behavioral Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2334",
+   "summary": "About 79% of caregivers admitted faking illness at least once, and it went with their own offending (ρ = 0.28–0.47), but once offending was accounted for, faking showed no consistent link to children's psychopathic traits.",
+   "findings": [
+    "Two US community samples of caregivers: Brooklyn (n = 340) and Philadelphia (n = 452), using self-reports.",
+    "Feigning illness was moderately correlated with caregiver offending in both samples (ρ = 0.28–0.47).",
+    "Pooled links from caregiver feigning to parent-reported child traits were near zero (β = 0.02–0.07) after controlling for offending."
+   ],
+   "takeaway": "Parental deception may matter less for children’s callous traits than broader antisocial behavior does; all measures were caregiver self-reports in correlational data.",
+   "evidence": "Correlational survey · 792 caregivers in two US cities",
+   "id": "www.mdpi.com_2076-328X_16_12_2334",
+   "addedAt": "2026-12-07T12:00:37Z"
+  },
+  {
+   "field": "edu",
+   "kind": "Journal article",
+   "date": "2026-12-05",
+   "title": "Psychological Resource Profiles and Self-Reported School Attendance Problems: A Pooled Person-Centered Analysis of PISA 2022",
+   "authors": "Georgios Sideridis, Mohammed Alghamdi",
+   "venue": "Behavioral Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2332",
+   "summary": "Across 160,159 PISA students, an \"emotionally vulnerable\" 5% were up to 18.5 percentage points more likely to report attendance problems than a \"highly persistent\" group, but the profiles added little over simple scale scores.",
+   "findings": [
+    "Six profiles were found in 26 education systems; 79% of students fell in an average group, 5.4% were emotionally vulnerable and 3.5% highly persistent.",
+    "Gaps between the vulnerable and persistent groups on four attendance outcomes ranged from 0.060 to 0.185.",
+    "How profiles related to attendance varied hugely across systems (I² = 0.73–1.00), and the solution was unstable across model specifications."
+   ],
+   "takeaway": "Low emotional resources go with missed school, but sorting students into \"types\" is not a reliable screening tool; the data are cross-sectional and self-reported.",
+   "evidence": "Cross-sectional secondary analysis · 160,159 students, 26 systems",
+   "id": "www.mdpi.com_2076-328X_16_12_2332",
+   "addedAt": "2026-12-07T12:00:37Z"
+  },
+  {
+   "field": "edu",
+   "kind": "Journal article",
+   "date": "2026-12-07",
+   "title": "Latino Parental Sense of Competence, Home Literacy Activities, and Preschoolers' Vocabulary",
+   "authors": "Emanuelle Silva-Chelles, Mercy Akanmu, Diana Leyva",
+   "venue": "Behavioral Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2342",
+   "summary": "In bilingual Latino families, oral storytelling at home, not shared book reading, was the activity consistently tied to preschoolers’ vocabulary, and more confident parents told more stories.",
+   "findings": [
+    "89 US families (child mean age about 4.3 years; 91% spoke Spanish at home) completed questionnaires and vocabulary tests.",
+    "Parents with a higher sense of competence did more oral storytelling and more teaching of letters and sounds.",
+    "The abstract reports no effect sizes or coefficients."
+   ],
+   "takeaway": "Literacy programs for Spanish-speaking families may do well to build on storytelling rather than push book reading alone; the sample is small and the design cross-sectional.",
+   "evidence": "Cross-sectional study · 89 bilingual Latino families",
+   "id": "www.mdpi.com_2076-328X_16_12_2342",
+   "addedAt": "2026-12-07T12:00:37Z"
+  },
+  {
+   "field": "fin",
+   "kind": "Preprint",
+   "date": "2026-12-04",
+   "title": "Regional Integration of Landlocked Small Open Economies: Empirical Evidence from Mongolia, Central Asia and Caucasus",
+   "authors": "Tumendelger Lkhagvasuren, Khorloo Yundendorj",
+   "venue": "arXiv (q-fin)",
+   "url": "https://arxiv.org/abs/2612.04867",
+   "ref": "arXiv:2612.04867",
+   "summary": "Mongolia exports only about one-sixth of what a gravity trade model predicts to its region, and an EAEU-style trade deal would close only about 18% of that gap.",
+   "findings": [
+    "Uses IMF, World Bank and UN Comtrade data for 1990–2025, with permutation tests across 36 country pairs.",
+    "Mongolia’s business cycle is about as aligned with the Caucasus and Central Asia as those economies are with each other, but roughly half of that reflects shared commodity-price and trade-partner exposure.",
+    "Minerals make up 91% of Mongolia’s exports."
+   ],
+   "takeaway": "Tariff preferences alone will not integrate a commodity-dependent landlocked economy; the deal estimate is an ex ante simulation, not an observed outcome.",
+   "evidence": "Preprint · macro and trade data 1990–2025, gravity model and simulation",
+   "id": "arxiv.org_abs_2612.04867",
+   "addedAt": "2026-12-07T12:00:37Z"
   }
  ]
 }
