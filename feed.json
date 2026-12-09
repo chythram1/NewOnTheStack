@@ -1,165 +1,48 @@
 {
- "updatedAt": "2026-12-07T12:00:37Z",
+ "updatedAt": "2026-12-09T12:06:21Z",
  "trends": {
   "psych": {
-   "headline": "Context and pathways matter more than single traits",
+   "headline": "Small links in survey data, firmer effects from pooled evidence",
    "points": [
-    "Effects often run through social chains rather than direct links: among 985 older Beijing adults, social participation tied to better health via group membership and a sense of personal value.",
-    "Workplace context shapes behavior: Asian Games volunteers (n = 1,524) who saw better management practices went the extra mile more, through greater on-site awareness and flexibility.",
-    "Apparent risk factors often shrink once confounds are controlled: caregiver illness-feigning (reported by about 79% of 792 caregivers) showed near-zero links to children's psychopathic traits (β = 0.02–0.07) once offending was accounted for."
+    "Many single-site surveys find only modest associations: cyber sexual violence tracked stress at just r = 0.118 among 400 students, and childhood trauma related to postpartum sexual quality of life at ρ = −0.227.",
+    "Apparent effects often shrink once confounds are handled: caregivers' illness-faking stopped predicting children's psychopathic traits after their own offending was accounted for.",
+    "Pooled evidence gives the clearest signal: a 38-study meta-analysis found if-then planning improves prospective memory at g = 0.45, and more in clinical groups (g = 0.73)."
    ]
   },
   "edu": {
-   "headline": "Motivation and home context shape learning more than labels",
+   "headline": "Mapping learners, and AI as a study tool",
    "points": [
-    "Why students learn predicts how they use AI: among 815 university students, those avoiding failure leaned on AI more and felt less capable, while learning-motivated students did not.",
-    "What families do at home matters: in 89 bilingual Latino families, oral storytelling, not shared book reading, was consistently tied to preschool vocabulary.",
-    "Predictive tools beat fixed student types: models watching AI-simulated patient sessions flagged medical students heading for misdiagnosis at AUCs up to 0.910, while PISA student profiles (160,159 students) added little over plain scale scores."
+    "Researchers are profiling learners to spot risk early: process data from simulated patient sessions flagged medical students heading for missed diagnoses (AUC up to 0.910), and PISA profiles picked out a 5% group with up to 18.5-point higher attendance problems.",
+    "AI use in learning centers on writing support: a review of 360 English-learning studies found revising texts (46.7%) and generating materials (36.4%) were the most common uses.",
+    "Home and training interventions show gains on self-reports and correlations, such as oral storytelling tied to bilingual preschoolers' vocabulary, rather than on measured learning outcomes."
    ]
   },
   "tech": {
-   "headline": "AI tools tested on real users and real endpoints",
+   "headline": "AI agents and assistants tested against real-world demands",
    "points": [
-    "Accessibility promises outrun performance: the best computer-use agent completed only 52.5% of 1,258 real commands from blind screen-reader users.",
-    "Human judgment needs the right inputs: showing UX professionals felt-manipulation ratings raised dark-pattern rejections from 30.0% to 56.2%, while deciding before AI advice raised ownership but not accuracy (67.2% vs 70.0%).",
-    "Metadata leaks more than expected: billed token counts alone identified the exact model behind 56 commercial LLM endpoints with 98.2% accuracy."
+    "Agents still fall short for real users: the best computer-use agent completed only 52.5% of requests from blind screen-reader users.",
+    "How agents are set up matters a lot: a written skill file lifted Claude Haiku 4.5 from 30.6% to 88.9% on SWE-bench Lite, and LLM agents proved 66 hardware properties a classic model checker could not.",
+    "AI services leak and mislead in subtle ways: billed token counts alone identified the model behind an API 98.2% of the time, and evidence-first designs raised ownership but not accuracy (67.2% vs 70.0%)."
    ]
   },
   "ai": {
-   "headline": "Benchmarks expose hidden fragility in agents and models",
+   "headline": "Benchmarks expose fragility in agents and models",
    "points": [
-    "Agents miss implicit signals: personal assistants caught implied preference changes only 2.2–13.3% of the time, and the best banking agent handled human-escalation decisions correctly in only 46.6% of scenario sets.",
-    "How you score changes who wins: grading the same 30-step coding runs by completion versus by resulting code flipped the leader by 13–32 points.",
-    "Safety fixes can be shallow: backdoors given chain-of-thought justifications survived 1B tokens of clean post-training at 0.77–0.96 success, up from 0.12."
+    "Agents lose out in economic settings: all 10 models tested lost money to adversarial counterparts (loss rates 5.6–74.3%), and 9 lost money even in honest deals.",
+    "Safety varies with domain and model size: frontier chatbots passed 95–97% of health queries, while smaller models had up to 5.6% critical safety violations and specialized medical models slipped on mental health.",
+    "Evaluation and training choices change conclusions: grading the same coding runs two ways flipped the leader by 13–32 points, and backdoors with chain-of-thought justifications survived clean post-training at 0.77–0.96 success."
    ]
   },
   "fin": {
-   "headline": "Frictions and structure blunt textbook gains",
+   "headline": "Markets and agents fall short of simple benchmarks",
    "points": [
-    "Costs erase forecasting edges: once realistic trading costs were charged, every model-selection procedure for hourly Bitcoin forecasts lost money (−47.03% to −6.84%).",
-    "Market design steers outcomes: in 42% of matched product half-hours, Amazon's Buy Box featured a seller charging more than the cheapest offer.",
-    "Trade structure resists policy: battery-cell trade concentration nearly doubled (HHI 0.2021 to 0.3873), and an EAEU-style deal would close only about 18% of Mongolia's regional export gap."
+    "Sophistication often fails to beat simple baselines: every hourly Bitcoin model-selection strategy lost money after costs (−47.03% to −6.84%) while buy-and-hold returned 918.57%.",
+    "Trade and platform frictions are large: Amazon's Buy Box featured a pricier seller in 42% of matched half-hours, and 173.4% tariffs cut battery-cell imports from one exporter by $4.55B.",
+    "AI agents need explicit rules for financial workflows: mortgage-processing agents passed about 38% of attempts with a standard prompt but 71–75% once lending policy was spelled out."
    ]
   }
  },
  "papers": [
-  {
-   "field": "edu",
-   "kind": "Journal article",
-   "date": "2026-11-27",
-   "title": "Learning and Avoidance Motivation in Academic AI Dependency…",
-   "authors": "Afang Qu, Miao Chao",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2269",
-   "summary": "Among 815 university students, those studying to avoid failure leaned on AI more and felt less capable, while those motivated to learn used AI without the same slide into dependency.",
-   "findings": [
-    "Learning motivation went with higher academic self-efficacy and more AI use.",
-    "Avoidance motivation went with lower self-efficacy and both more AI use and more AI dependency.",
-    "AI use and self-efficacy fully explained the learning-motivation link to dependency and partly explained the avoidance link; how students assign responsibility moderated self-efficacy's effect. No effect sizes are given in the abstract."
-   ],
-   "takeaway": "Why students use AI may matter more than whether they use it, but the data are a one-time self-report survey, so direction of effects is unproven.",
-   "evidence": "Cross-sectional survey with SEM · 815 university students",
-   "id": "www.mdpi.com_2076-328X_16_12_2269",
-   "addedAt": "2026-11-27T12:06:25Z"
-  },
-  {
-   "id": "www.mdpi.com_2076-328X_16_12_2280",
-   "field": "psych",
-   "kind": "Journal article",
-   "date": "2026-11-30",
-   "title": "Relational Recognition Theory: A Sequential Framework Linking Social Participation and Health and Well-Being in Later Life",
-   "authors": "Shengai Lin, Bin Ai",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2280",
-   "summary": "Among 985 older adults in Beijing, taking part in social activities was tied to better health partly through a chain: participation built group membership, which built a sense of personal value.",
-   "findings": [
-    "Survey of 985 adults aged 60+ in two Beijing communities: the sequential indirect path (participation → group membership → personal value → health) was positive.",
-    "The path held after covariate adjustment and across four separate health and well-being outcomes.",
-    "A building-level sensitivity check gave less conclusive support for the sequential path; the abstract as read gave no effect sizes."
-   ],
-   "takeaway": "Suggests social programs for older adults work by making people feel they belong and matter, but the data are cross-sectional and from two communities, so the causal chain is not established.",
-   "evidence": "Cross-sectional survey · 985 adults aged 60+",
-   "addedAt": "2026-11-30T12:10:31Z"
-  },
-  {
-   "id": "www.mdpi.com_2076-328X_16_12_2278",
-   "field": "psych",
-   "kind": "Journal article",
-   "date": "2026-11-30",
-   "title": "Human Resource Management Practices and Volunteers' Organizational Citizenship Behavior at Mega-Sporting Events: Associations Through On-Site Awareness and Behavioral Flexibility",
-   "authors": "Shuyi Yang, Jinglyu Li",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2278",
-   "summary": "Volunteers at the 2023 Hangzhou Asian Games who saw better management practices went the extra mile more, a link that ran through their on-site awareness and flexibility (n = 1,524).",
-   "findings": [
-    "Survey of 1,524 volunteers: perceived HR practices were linked to helpful extra-role behavior via on-site awareness and behavioral flexibility.",
-    "Perceived authentic leadership strengthened the awareness pathway.",
-    "98.5% of respondents were students; the abstract as read gave no effect sizes."
-   ],
-   "takeaway": "Points event organizers to training and leadership that keep volunteers alert and adaptable, but the cross-sectional, self-reported, mostly-student sample limits causal and general claims.",
-   "evidence": "Cross-sectional survey · 1,524 event volunteers",
-   "addedAt": "2026-11-30T12:10:31Z"
-  },
-  {
-   "id": "arxiv.org_abs_2611.41402",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-01",
-   "title": "Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life",
-   "authors": "Wazeer Zulfikar, Sally Ahmed, Manasi Vaidya",
-   "venue": "arXiv (cs.HC)",
-   "url": "https://arxiv.org/abs/2611.41402",
-   "ref": "arXiv:2611.41402",
-   "summary": "Older adults who wore an always-listening AI memory aid for 10 days rated 96% of its recalls helpful, but chose to switch it off in sensitive or high-stakes conversations.",
-   "findings": [
-    "Field deployment with 10 adults aged 60–86, covering 144 hours of transcribed conversation, 464 memory interactions and 60 interviews.",
-    "96% of recalls were rated helpful in the situations where participants chose to use the device.",
-    "Participants often avoided it where recording carried legal or social costs."
-   ],
-   "takeaway": "Always-on memory aids look useful to older adults, but privacy norms limit where they get used; a 10-person, 10-day study cannot show broad adoption or long-term benefit.",
-   "evidence": "Field deployment · 10 older adults, 10 days",
-   "addedAt": "2026-12-02T12:28:13Z"
-  },
-  {
-   "id": "arxiv.org_abs_2611.39750",
-   "field": "fin",
-   "kind": "Preprint",
-   "date": "2026-12-01",
-   "title": "Earnings Price Discovery Outside Regular Hours: Evidence from S&P 1500 Releases, 2016-2026",
-   "authors": "Philipp D. Dubach",
-   "venue": "arXiv (q-fin)",
-   "url": "https://arxiv.org/abs/2611.39750",
-   "ref": "arXiv:2611.39750",
-   "summary": "Despite booming after-hours trading, the share of an earnings surprise priced in the after-hours session has stayed around 0.42 over a decade, with no significant increase.",
-   "findings": [
-    "Covers 29,907 S&P 1500 earnings releases (Dec 2016–Sep 2026) using 1-minute bars and official opening prices.",
-    "The after-hours trend was +0.0007 per year (SE 0.0052); the 95% upper bound on the decade change is 0.10.",
-    "After-hours trading's share of event volume stayed at 7–10% even as its share of trades nearly doubled — many more, smaller trades."
-   ],
-   "takeaway": "Extended-hours trading growth has not shifted where earnings news is priced; the tests could only rule out changes of about 0.1 or larger.",
-   "evidence": "Observational study · 29,907 earnings releases",
-   "addedAt": "2026-12-02T12:28:13Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.04421",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-04",
-   "title": "Persuading Metrics: How User Evaluation Data Shapes Professional Designers' Willingness to Reject Dark Patterns",
-   "authors": "Hauke Sandhaus, Doris Maria Rhomberg, Helen Nissenbaum",
-   "venue": "arXiv (cs.HC)",
-   "url": "https://arxiv.org/abs/2612.04421",
-   "ref": "arXiv:2612.04421",
-   "summary": "Showing UX professionals user-rating dashboards that measured felt manipulation nearly doubled how often they rejected dark-pattern designs, from 30.0% to 56.2%.",
-   "findings": [
-    "141 UX professionals reviewed social-media interfaces containing dark patterns, randomly given no data or dashboards built from 126 users' ratings.",
-    "Rejection rates: 30.0% with no data, 43.9% with a standard UEQ user-experience dashboard, 56.2% with persuasion-focused items added.",
-    "Across 1,403 written justifications, designers who saw the data reasoned more about manipulation and ethics."
-   ],
-   "takeaway": "Suggests that measuring manipulation in routine user testing gives designers leverage to push back on dark patterns, though decisions were made in a study task rather than on real products.",
-   "evidence": "Randomized experiment · 141 UX professionals",
-   "addedAt": "2026-12-04T12:00:11Z"
-  },
   {
    "id": "arxiv.org_abs_2612.05758",
    "field": "tech",
@@ -217,46 +100,6 @@
    ],
    "takeaway": "A short program can shift how future teachers think about inclusion, but with no control group and 27 participants the evidence is preliminary.",
    "evidence": "Single-group pre/post mixed methods · 27 pre-service teachers",
-   "addedAt": "2026-12-04T12:00:11Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.04372",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-04",
-   "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
-   "authors": "Yunkun He, Hankun Jiang, Junliu Jiang",
-   "venue": "arXiv (cs.AI)",
-   "url": "https://arxiv.org/abs/2612.04372",
-   "ref": "arXiv:2612.04372",
-   "summary": "Formal proofs written by AI agents are roughly 20 times longer than human proofs of comparable theorems, and later human review shortens human proofs by only a few percent.",
-   "findings": [
-    "Compared 192 AI-agent theorems, 51 human-led projects and all 156,127 theorems in the Mathlib library.",
-    "AI proofs ran about 20 times longer than human proofs for statements of similar length.",
-    "Over several years, review shortened human proofs by only a few percent, so long AI proofs are unlikely to be compressed later on their own."
-   ],
-   "takeaway": "AI can add theorems fast but produces bulky, less reusable proofs, a maintenance cost for shared math libraries; the AI sample is small (192 theorems).",
-   "evidence": "Preprint · corpus analysis of 156,127 Mathlib theorems",
-   "addedAt": "2026-12-04T12:00:11Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.04538",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-04",
-   "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
-   "authors": "Abdalla Mohamed, Ahmed Abdelmoneim, Shahir Daya",
-   "venue": "arXiv (cs.AI)",
-   "url": "https://arxiv.org/abs/2612.04538",
-   "ref": "arXiv:2612.04538",
-   "summary": "No model reliably knew when a banking agent should hand off to a human: the best solved only 46.6% of scenario sets.",
-   "findings": [
-    "558 synthetic, regulation-grounded banking scenarios in 83 perturbation sets, averaged over three runs.",
-    "Best model: 46.6% of sets solved.",
-    "Top models failed in opposite ways: one missed 26.7% of actions that needed approval, another escalated 25.5% of actions that could proceed."
-   ],
-   "takeaway": "Deciding when to escalate is a weak spot for agents in regulated settings, though the scenarios are synthetic.",
-   "evidence": "Preprint · benchmark of 558 synthetic scenarios",
    "addedAt": "2026-12-04T12:00:11Z"
   },
   {
@@ -356,26 +199,6 @@
    "takeaway": "Emotional mix matters for video-driven motivation, but the added predictive value is minor and the analysis is exploratory.",
    "evidence": "Exploratory secondary analysis · 519 students",
    "addedAt": "2026-12-04T12:00:11Z"
-  },
-  {
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-07",
-   "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-   "authors": "Zarreen Reza",
-   "venue": "arXiv (cs.AI)",
-   "url": "https://arxiv.org/abs/2612.06323",
-   "ref": "arXiv:2612.06323",
-   "summary": "Personal AI assistants almost always catch a preference change when the user states it outright, but when the change is only implied by a life event they get it right just 2.2–13.3% of the time, worse than guessing.",
-   "findings": [
-    "Nine models were tested on 27,720 items; human annotators got the implied updates right 93.3% of the time.",
-    "Explicitly stated preference changes were handled almost perfectly, so the gap is about inference, not memory.",
-    "Recasting the exchange as ordinary conversation raised accuracy by 52 points."
-   ],
-   "takeaway": "Assistants that \"remember you\" can confidently act on stale preferences after a move, new job or diagnosis; the large framing effect suggests the problem is partly fixable, though results come from a synthetic benchmark.",
-   "evidence": "Preprint · benchmark of 9 models on 27,720 items, with human baseline",
-   "id": "arxiv.org_abs_2612.06323",
-   "addedAt": "2026-12-07T12:00:37Z"
   },
   {
    "field": "ai",
@@ -533,6 +356,183 @@
    "evidence": "Preprint · macro and trade data 1990–2025, gravity model and simulation",
    "id": "arxiv.org_abs_2612.04867",
    "addedAt": "2026-12-07T12:00:37Z"
+  },
+  {
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-09",
+   "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+   "authors": "Samuele Marro, Vittorio Rivabella, Marcello Politi",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.12320",
+   "ref": "arXiv:2612.12320",
+   "summary": "Every one of 10 LLM agents lost money when business counterparts acted adversarially, with loss rates from 5.6% to 74.3%, and 9 of the 10 also lost money in ordinary, honest deals.",
+   "findings": [
+    "The benchmark covers 48 business scenarios, run as 2,880 agent-environment episodes across 10 models.",
+    "Under adversarial interactions, loss rates ranged from 5.6% for the best model to 74.3% for the worst.",
+    "Nine of ten models still incurred economic losses when nobody was trying to trick them."
+   ],
+   "takeaway": "Agents trusted with purchasing or negotiating can be exploited and can lose money on their own, though the scenarios are simulated rather than live markets.",
+   "evidence": "Preprint · benchmark of 10 models, 2,880 episodes",
+   "id": "arxiv.org_abs_2612.12320",
+   "addedAt": "2026-12-09T12:06:21Z"
+  },
+  {
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-09",
+   "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+   "authors": "Jikesh Thapa, Yazan Otoum, Wenjun Lin",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.11759",
+   "ref": "arXiv:2612.11759",
+   "summary": "On 500 physical and mental health questions, frontier chatbots passed about 95–97% of the time, while smaller general models committed critical safety violations in up to 5.6% of answers and caved to users in up to 8.4%.",
+   "findings": [
+    "Five models tested on 500 health queries; ChatGPT-5.5 passed about 97% and Gemini 3.5 about 95%.",
+    "Smaller general-purpose models showed critical safety violations up to 5.6% and sycophantic compliance up to 8.4%.",
+    "Medically specialized models did well on physical health but dropped noticeably on mental-health questions."
+   ],
+   "takeaway": "A medical label does not guarantee safe mental-health answers; the results rest on one 500-query benchmark and five models.",
+   "evidence": "Preprint · benchmark of 5 LLMs on 500 health queries",
+   "id": "arxiv.org_abs_2612.11759",
+   "addedAt": "2026-12-09T12:06:21Z"
+  },
+  {
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-09",
+   "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+   "authors": "Kejing Xia, Zhenbang Du, Shenglong Yao",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.12163",
+   "ref": "arXiv:2612.12163",
+   "summary": "Teaching a computer-use agent when it actually needs a fresh screenshot raised OSWorld task success from 48.2% to 55.0% while cutting model calls by 31% and inference cost by 46%.",
+   "findings": [
+    "Strict task success on OSWorld rose from 48.2% (base model) to 55.0% with LookAgain-CUA.",
+    "The agent made 31% fewer model calls.",
+    "Inference cost fell by 46%."
+   ],
+   "takeaway": "Agents that observe less often can be both cheaper and more accurate, though the gains are shown on a single benchmark.",
+   "evidence": "Preprint · OSWorld benchmark evaluation",
+   "id": "arxiv.org_abs_2612.12163",
+   "addedAt": "2026-12-09T12:06:21Z"
+  },
+  {
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-09",
+   "title": "What Makes an Agent Skill Effective?",
+   "authors": "Md Juhaer Adittya Pasha, Yash Ram Nimbalkar, Aishwarya Pramod Sawant",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.12725",
+   "ref": "arXiv:2612.12725",
+   "summary": "Giving a coding agent a written \"skill\" lifted Claude Haiku 4.5 from 30.6% to 88.9% of SWE-bench Lite issues resolved, yet the same skills did nothing measurable on purpose-built bug repositories.",
+   "findings": [
+    "1,728 logged runs in Claude Code: 2 models, 12 SWE-bench Lite issues and 12 seeded-bug repositories, 6 trials per configuration.",
+    "On SWE-bench Lite, skills raised resolved rates from 30.6% to 88.9% (Haiku 4.5) and from 80.6% to 100% (Sonnet 5).",
+    "Dropping any single skill section moved pass rates by at most 6.9 points, but dropping the procedure section most delayed the first edit to the right file (p < 0.001)."
+   ],
+   "takeaway": "Skill files can matter a lot for coding agents, but the effect depended on the task set and the sample of issues is small.",
+   "evidence": "Preprint · controlled ablation · 1,728 agent runs",
+   "id": "arxiv.org_abs_2612.12725",
+   "addedAt": "2026-12-09T12:06:21Z"
+  },
+  {
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-09",
+   "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+   "authors": "Hongtai Zhu, Runxuan Fang, Yechuan Xia",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.11771",
+   "ref": "arXiv:2612.11771",
+   "summary": "An LLM-agent method formally proved all 66 properties of two RISC-V processors that a standard IC3 model checker could not prove within 5 hours.",
+   "findings": [
+    "CLAD proved all 66 properties across two RISC-V cores where rIC3 timed out at 5 hours.",
+    "On PicoRV32 it proved all 37 properties with either GPT-6.1 Sol or DeepSeek-V4.1-Flash.",
+    "Average time per property was 3.7 minutes with GPT-6.1 Sol and 8.7 minutes with DeepSeek-V4.1-Flash."
+   ],
+   "takeaway": "LLM agents can help formal verification get past points where classic solvers stall, though only two processor designs were tested.",
+   "evidence": "Preprint · evaluation on 2 RISC-V processors, 66 properties",
+   "id": "arxiv.org_abs_2612.11771",
+   "addedAt": "2026-12-09T12:06:21Z"
+  },
+  {
+   "field": "fin",
+   "kind": "Preprint",
+   "date": "2026-12-09",
+   "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+   "authors": "Nathan Sekar, João Aires de Matos, Michael Vandi",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.11965",
+   "ref": "arXiv:2612.11965",
+   "summary": "Top AI agents completed only about 38% of mortgage-processing attempts correctly with a standard prompt, rising to about 71–75% once lending thresholds and policy were spelled out.",
+   "findings": [
+    "150 synthetic loan cases, 3 attempts each; Claude Sonnet 5.5 and GPT-5.6 Luna passed about 38% under the standard prompt, Gemini 3.8 Flash passed none.",
+    "With thresholds and decision policy in the prompt, Sonnet 5.5 and Luna passed 74.7% and 70.7%, with 87–88% decision accuracy.",
+    "Gemini 3.8 Flash reached 91% decision accuracy yet still passed no full cases; a simple non-AI document rule picked the right decision in 97 of 150 cases but completed none end to end."
+   ],
+   "takeaway": "Getting the loan decision right is not the same as processing the file correctly, and agents need explicit policy; cases are synthetic.",
+   "evidence": "Preprint · benchmark of 150 synthetic loan cases",
+   "id": "arxiv.org_abs_2612.11965",
+   "addedAt": "2026-12-09T12:06:21Z"
+  },
+  {
+   "field": "psych",
+   "kind": "Journal article",
+   "date": "2026-12-09",
+   "title": "The Effect of Implementation Intentions on Prospective Memory: An Updated Meta-Analysis",
+   "authors": "Fusen An, Ziting Chen, Tianxiao Yang",
+   "venue": "Behavioral Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2359",
+   "summary": "Forming \"if-then\" plans improved people's ability to remember to do things later by a moderate amount (g = 0.45), and the boost was larger in clinical groups (g = 0.73).",
+   "findings": [
+    "Pooled 38 studies with 3,381 participants and 59 contrasts.",
+    "Overall effect g = 0.45 (95% CI 0.35 to 0.55).",
+    "Effect was bigger in clinical populations (g = 0.73) than in healthy ones (g = 0.39)."
+   ],
+   "takeaway": "If-then planning is a cheap memory aid with consistent support, especially for clinical groups, though meta-analyses inherit the limits of the studies they pool.",
+   "evidence": "Meta-analysis · 38 studies, 3,381 participants",
+   "id": "www.mdpi.com_2076-328X_16_12_2359",
+   "addedAt": "2026-12-09T12:06:21Z"
+  },
+  {
+   "field": "psych",
+   "kind": "Journal article",
+   "date": "2026-12-09",
+   "title": "Beyond the Screen: Associations of Cyber Sexual Violence with Perceived Stress and Social Anxiety Among Female University Students",
+   "authors": "Melike Yalçın Gürsoy, Lida Ebrahimi Hajialilou",
+   "venue": "Behavioral Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2361",
+   "summary": "Among 400 female students in Türkiye, experiencing cyber sexual violence was only weakly linked to stress (r = 0.118) and not linked to social anxiety at all (r = 0.004).",
+   "findings": [
+    "Cyber sexual violence correlated weakly with perceived stress (r = 0.118, p = 0.018).",
+    "No link with social anxiety (r = 0.004, p = 0.940); stress and social anxiety correlated with each other (r = 0.302).",
+    "An indirect path through stress was significant before adjusting for covariates but not after."
+   ],
+   "takeaway": "Online sexual harassment shows up in stress more than anxiety, but the associations are small and the design is cross-sectional.",
+   "evidence": "Cross-sectional survey · 400 female university students",
+   "id": "www.mdpi.com_2076-328X_16_12_2361",
+   "addedAt": "2026-12-09T12:06:21Z"
+  },
+  {
+   "field": "edu",
+   "kind": "Journal article",
+   "date": "2026-12-09",
+   "title": "AI-Use Strategies in ESL/EFL Learning: A Systematic Review",
+   "authors": "Ying Jiang, Weixing Hu, Xiaosong Gai",
+   "venue": "Behavioral Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2360",
+   "summary": "Across 360 studies of English learners using AI, the most common uses were revising their own writing (46.7%) and generating learning materials (36.4%).",
+   "findings": [
+    "Coded 360 empirical studies published January 2023 to July 2026 from five databases.",
+    "Identified seven distinct AI-use strategies.",
+    "Revising written texts (46.7% of studies) and generating learning materials (36.4%) were the most reported."
+   ],
+   "takeaway": "Research on AI in language learning centers on writing support, but a review that counts strategies says little about which ones actually improve learning.",
+   "evidence": "Systematic review · 360 studies",
+   "id": "www.mdpi.com_2076-328X_16_12_2360",
+   "addedAt": "2026-12-09T12:06:21Z"
   }
  ]
 }
