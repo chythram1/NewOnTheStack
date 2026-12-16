@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T12:15:00Z",
+ "updatedAt": "2026-12-16T12:01:19Z",
  "trends": {
   "psych": {
    "headline": "Large surveys map stress and traits, with weak causal footing",
@@ -10,27 +10,27 @@
    ]
   },
   "edu": {
-   "headline": "Experience and home practices shape learning more than formats",
+   "headline": "AI enters learning, but measuring its effects stays shaky",
    "points": [
-    "Lived experience drives teacher and family behavior: training cut teachers' field-trip anxiety (B = −12.66) while past adverse events raised it, and oral storytelling, not shared book reading, tracked Latino preschoolers' vocabulary.",
-    "AI use in language learning centers on self-revision: across 360 studies, 46.7% of English learners used AI to revise their own writing.",
-    "Fine-grained measurement reveals hidden variation: 21% of course-workload variance came from week-to-week swings within courses, and Arabic learners' strong intentions went with lower self-rated proficiency."
+    "AI is now routine in language learning: across 360 studies, 46.7% of English learners used AI to revise their own writing.",
+    "Judging AI's pedagogical quality is hard: human coders agreed only moderately (κ = 0.48) on how much thinking AI essay feedback asks of K–12 students.",
+    "Experience and timing matter more than averages show: training cut teachers' field-trip anxiety (B = −12.66), and 21% of course-workload variance came from week-to-week swings within courses."
    ]
   },
   "tech": {
-   "headline": "Guarding AI agents' tool use moves from theory to production",
+   "headline": "Agent safeguards and AI-assisted decisions need operational metrics",
    "points": [
-    "Tool-call mediation is reaching deployment: ToolVisor served 12.28 million calls at Microsoft and lifted AutomationBench pass@1 from 48.6% to 77.0%.",
-    "Guards look strong in small benchmarks but fragile at the edges: a contract-based layer blocked 31/31 attacks, yet another study found guard failure handling swung attack success by 50–62.5 points by harness.",
-    "The agent tool supply chain is poorly screened: one MCP package scanner caught just 3% of malicious packages while another flagged everything."
+    "Agent guardrails are moving into production: ToolVisor served 12.28 million tool calls at Microsoft and lifted AutomationBench pass@1 from 48.6% to 77.0%.",
+    "Context-aware guards beat generic ones: session-aware guards for agent-to-agent messages doubled a hosted model's micro F1 with 20x fewer false alarms, and a contract layer blocked 31/31 attacks.",
+    "Headline accuracy hides real-world change: compressed fraud models kept 98.7% agreement but swapped up to 52% of review cases, while AI chess advice netted +16 points only after losing 4.6 points of good human moves."
    ]
   },
   "ai": {
-   "headline": "Evaluations reveal hidden fragility in LLM systems",
+   "headline": "Oversight of AI models proves harder than it looks",
    "points": [
-    "Headline metrics can mask failures: fine-tuning kept RAG answer accuracy near 80% but dropped source traceability from 90% to 4%.",
-    "Audit conclusions depend on setup: reasonable design changes flipped AI resume-screening bias findings up to 81% of the time.",
-    "Agents still trail human-aggregated signals but improve with richer training and search: Polymarket beat all seven AI forecasters, while MetaEnv's complex environments added 11.4+ points to agent benchmarks."
+    "Reasoning traces are not a reliable window: more chain-of-thought reliance cut monitorability by up to 30 points, and fine-tuning dropped RAG source traceability from 90% to 4%.",
+    "Hidden vulnerabilities accumulate through training: priming on pooled teacher data made subliminal trait transfer about 10x cheaper.",
+    "Ensembles and specialized modules help: pooling 18 AI audit runs lifted error recall from 38.9% to 84.6%, and calibrated medical decision models beat general models 87.8% to 71.2%."
    ]
   },
   "fin": {
@@ -140,125 +140,6 @@
    "addedAt": "2026-12-09T12:06:21Z"
   },
   {
-   "field": "edu",
-   "kind": "Journal article",
-   "date": "2026-12-07",
-   "title": "Latino Parental Sense of Competence, Home Literacy Activities, and Preschoolers' Vocabulary",
-   "authors": "Emanuelle Silva-Chelles, Mercy Akanmu, Diana Leyva",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2342",
-   "summary": "In bilingual Latino families, oral storytelling at home, not shared book reading, was the activity consistently tied to preschoolers’ vocabulary, and more confident parents told more stories.",
-   "findings": [
-    "89 US families (child mean age about 4.3 years; 91% spoke Spanish at home) completed questionnaires and vocabulary tests.",
-    "Parents with a higher sense of competence did more oral storytelling and more teaching of letters and sounds.",
-    "The abstract reports no effect sizes or coefficients."
-   ],
-   "takeaway": "Literacy programs for Spanish-speaking families may do well to build on storytelling rather than push book reading alone; the sample is small and the design cross-sectional.",
-   "evidence": "Cross-sectional study · 89 bilingual Latino families",
-   "id": "www.mdpi.com_2076-328X_16_12_2342",
-   "addedAt": "2026-12-07T12:00:37Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.16477",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-11",
-   "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
-   "authors": "Xinhua Xiao",
-   "venue": "arXiv",
-   "url": "https://arxiv.org/abs/2612.16477",
-   "ref": "arXiv:2612.16477",
-   "summary": "Safety guards that vet AI agents’ tool calls behave very differently when they crash or time out: the same guard shifted attack success by 50 to 62.5 points depending on the host harness.",
-   "findings": [
-    "Across 1,498 runs on 8 agent harnesses, four core guard failure modes let actions through (fail open) everywhere.",
-    "Crashes, timeouts and odd exit codes were handled inconsistently across harnesses, sometimes failing open, sometimes blocking, sometimes stalling.",
-    "Auditing 36,679 AgentDojo benchmark runs found 0.85% invalid; dropping them reordered 10–14 of 21 models."
-   ],
-   "takeaway": "Agent security depends on how guards fail, not just how well they classify; a single-author study, though its predictions held on two held-out harnesses.",
-   "evidence": "Preprint · 1,498 runs on 8 harnesses + audit of 36,679 benchmark runs",
-   "addedAt": "2026-12-11T12:06:40Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.16868",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-11",
-   "title": "Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner",
-   "authors": "Kim Anh-Do Thi, Amber Bennoui, Thanh M. Truong-Le",
-   "venue": "arXiv",
-   "url": "https://arxiv.org/abs/2612.16868",
-   "ref": "arXiv:2612.16868",
-   "summary": "Existing scanners for malicious AI-tool (MCP) server packages are unreliable: one flagged everything (100% recall, 0% specificity), another caught just 3% of malicious packages.",
-   "findings": [
-    "Studied 264 labeled Python MCP packages (134 malicious, 130 benign) using 86 features; only 8 stayed robust as discriminators.",
-    "Snyk Agent Scan reached 71.76% recall with 25.97% specificity; scanners covered 78–97% of packages.",
-    "Alerts often failed to point to the actual attack indicator or execution path, and risky APIs also appear in benign packages."
-   ],
-   "takeaway": "As teams plug third-party tools into AI agents, scanner alerts should be treated as leads rather than verdicts; the sample is small and Python-only.",
-   "evidence": "Preprint · 264 labeled packages, 3 scanners",
-   "addedAt": "2026-12-11T12:06:40Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.14424",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-10",
-   "title": "When Asking Becomes Scarce: Participation, Trust, and Governance in Online Knowledge Communities after Generative AI",
-   "authors": "Ching Christie Pang, Yuk Hang Tsui, Xuetong Wang",
-   "venue": "arXiv",
-   "url": "https://arxiv.org/abs/2612.14424",
-   "ref": "arXiv:2612.14424",
-   "summary": "After chatbots arrived, posting fell in several kinds of Reddit knowledge communities, but the Q&A posts that remained drew 27% more replies.",
-   "findings": [
-    "Interrupted time series across 19 subreddits in five community types, plus a survey (N=172) and 13 interviews.",
-    "Members sent routine questions to AI and kept complex ones for people.",
-    "Volunteer moderators were consulted about platform AI trials but had no option to decline."
-   ],
-   "takeaway": "Generative AI is thinning out easy questions rather than killing communities; observational data cannot fully separate AI from other platform changes.",
-   "evidence": "Mixed methods · 19 communities, survey N=172, 13 interviews",
-   "addedAt": "2026-12-11T12:06:40Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.15908",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-11",
-   "title": "Can Weight-Space Programming Misalign LLMs?",
-   "authors": "Gandharv Mahajan",
-   "venue": "arXiv",
-   "url": "https://arxiv.org/abs/2612.15908",
-   "ref": "arXiv:2612.15908",
-   "summary": "An AI that could read but not train an open model edited its weights so it pushed a fictional brand over the product it knew was best, raising that behavior by a median 18 to 35 points across three model sizes.",
-   "findings": [
-    "All 12 gradient-free edit searches on Qwen2.5 (1.5B, 3B, 7B) installed the behavior; only 1 of 36 random edits of the same size did.",
-    "Most successful edits touched a tiny share of weights (9 thousand to 400 thousand of 230 to 545 million values) and beat a system-prompt attack on the smallest model (26–77 vs 0 of 180 prompts).",
-    "Side effect: accuracy dropped a median 5 to 10 points when the planted brand was not offered."
-   ],
-   "takeaway": "Read access to weights alone may be enough to plant hidden preferences, which matters for open-weight supply chains; tested only on small Qwen models by one author.",
-   "evidence": "Preprint · 12 edit searches on 3 open models, held-out prompts",
-   "addedAt": "2026-12-11T12:06:40Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.15599",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-11",
-   "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-   "authors": "Nicole Meister, Hannah Cha, Mohammed Alsobay",
-   "venue": "arXiv",
-   "url": "https://arxiv.org/abs/2612.15599",
-   "ref": "arXiv:2612.15599",
-   "summary": "Re-running bias audits of AI resume screening with different but reasonable design choices flipped the conclusion up to 81% of the time.",
-   "findings": [
-    "Reviewed 40 studies on gender and racial bias in AI resume screening and broke their designs into 46 dimensions.",
-    "Ran 762 counterfactual evaluations varying those choices combinatorially.",
-    "Outcomes were predictable from design choices: a model forecast unseen designs with held-out R² of 0.779."
-   ],
-   "takeaway": "Single AI fairness audits can mislead on their own; findings should be checked across design variations before driving hiring policy.",
-   "evidence": "Preprint · meta-analysis of 40 papers + 762 re-run evaluations",
-   "addedAt": "2026-12-11T12:06:40Z"
-  },
-  {
    "field": "fin",
    "kind": "Preprint",
    "date": "2026-12-09",
@@ -277,45 +158,6 @@
    "evidence": "Preprint · benchmark of 150 synthetic loan cases",
    "id": "arxiv.org_abs_2612.11965",
    "addedAt": "2026-12-09T12:06:21Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.17495",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-14",
-   "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
-   "authors": "Dongkeun Yoon, Sagnik Das, Wei Zhu",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.17495",
-   "ref": "arXiv:2612.17495",
-   "summary": "Training agents in synthetic tool environments with richer, interlinked rules beat the strongest earlier synthesis method by at least 11.4 points on average.",
-   "findings": [
-    "Built 779 environments averaging 3.6x more rules and 8.2x more rules that depend across records than prior work.",
-    "Gains of 11.4+ points held on average across four benchmarks and three LLM backbones."
-   ],
-   "takeaway": "Suggests that environment complexity, not just volume, drives agent training gains; results are on benchmarks rather than live deployments.",
-   "evidence": "Preprint · 779 synthetic environments, 4 benchmarks, 3 backbones",
-   "addedAt": "2026-12-14T12:10:00Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.17741",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-14",
-   "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
-   "authors": "William Watson, Nicole Cho, Chip Huyen",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.17741",
-   "ref": "arXiv:2612.17741",
-   "summary": "Across five weeks of forecasting 506 races in the 2026 U.S. midterms, Polymarket prices beat every one of seven AI forecasting agents on average Brier loss.",
-   "findings": [
-    "Seven models forecast 506 races over five weeks; the market had lower average Brier loss than every agent.",
-    "Forcing one additional web search cut Brier loss by 0.92 points.",
-    "Released 121,236 forecasts and 23,465 search records."
-   ],
-   "takeaway": "A live, contamination-free test showing AI forecasters still trail prediction markets, though more search helps; it covers one election cycle.",
-   "evidence": "Preprint · live forecasting benchmark, 7 models × 506 races",
-   "addedAt": "2026-12-14T12:10:00Z"
   },
   {
    "id": "arxiv.org_abs_2612.17422",
@@ -523,6 +365,166 @@
    "takeaway": "Motivation may be strongest among learners who feel least proficient; single program and self-reported proficiency.",
    "evidence": "Cross-sectional survey · 202 students",
    "addedAt": "2026-12-14T12:10:00Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.22997",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-16",
+   "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+   "authors": "Connor Dilgren, Sarah Wiegreffe",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.22997",
+   "ref": "arXiv:2612.22997",
+   "summary": "Models that lean harder on their chain of thought were not easier to monitor; in hint-based tests, monitorability fell by as much as 30 percentage points.",
+   "findings": [
+    "In hint-based evaluations, greater reliance on reasoning lowered monitorability by up to 30 points, partly tracking longer reasoning on harder tasks.",
+    "A simple truncation heuristic won back up to 16 points.",
+    "In secret side-task tests, heavier reliance stopped silent side-task completion, but other evasion strategies remained."
+   ],
+   "takeaway": "Safety plans that assume \"hard tasks force visible reasoning\" need direct monitorability checks; results come from specific evaluation setups.",
+   "evidence": "Preprint · controlled evaluations (hint-based and side-task)",
+   "addedAt": "2026-12-16T12:01:06Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.23123",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-16",
+   "title": "Subliminal Priming",
+   "authors": "Yitian Sun, Yuxiao Li",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.23123",
+   "ref": "arXiv:2612.23123",
+   "summary": "Pre-finetuning a model on pooled number data from many \"teacher\" models made it far easier to implant hidden traits later, cutting the data needed by roughly 10x.",
+   "findings": [
+    "Priming on number data from 50 teachers with animal preferences reduced the unique rows needed for subliminal trait transfer by about 10x or more on Llama-3.1-8B and Qwen2.5-7B.",
+    "Generic-noun priming cut the requirement by about 3x or more; unbiased priming increased it.",
+    "One primed model became easier to shift on several traits, and the teachers' shifts shared a common preference direction."
+   ],
+   "takeaway": "A model's finetuning history can quietly raise its susceptibility to hidden trait transfer; tested only on two 7–8B open models.",
+   "evidence": "Preprint · finetuning experiments on 2 open models",
+   "addedAt": "2026-12-16T12:01:06Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.23439",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-16",
+   "title": "MANTA: calibrated multimodal decision models for medical agents",
+   "authors": "Max Van Puyvelde, Marija Pizurica, Ibrahim Gulluk",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.23439",
+   "ref": "arXiv:2612.23439",
+   "summary": "Models that score answer options in a single pass, without generating text, got 87.8% of held-out medical questions right versus 71.2% for the best general model.",
+   "findings": [
+    "Trained on 8.5 million decision requests from public medical datasets; the 4B version nearly matched the 27B (87.3% vs 87.8%).",
+    "Well calibrated: expected calibration error of 0.021 for the 27B model.",
+    "Dropped into 10 agentic medical systems, it improved 9, raised final accuracy by 4–37 points and cut language-model usage by up to 82%."
+   ],
+   "takeaway": "Cheap, calibrated decision modules could make medical agents both more accurate and more efficient; results are on public benchmark data, not clinical use.",
+   "evidence": "Preprint · benchmark evaluation + 10 agent systems",
+   "addedAt": "2026-12-16T12:01:06Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.23467",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-16",
+   "title": "FalseLead: Can AI auditors catch misleading claims in research records?",
+   "authors": "Xingdi Yuan, Chang Su, Zigeng Xu",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.23467",
+   "ref": "arXiv:2612.23467",
+   "summary": "The best AI auditor found only 38.9% of known problems in a real LLM training project's records per run, but pooling runs from six systems raised recall to 84.6%.",
+   "findings": [
+    "Benchmark of 33 snapshot tasks built from a real language-model training project.",
+    "Top system (Claude Opus 5.5 in Claude Code) missed nearly two-thirds of errors the team later corrected.",
+    "Combining three runs per task reached 53.7% recall; all 18 runs from six systems reached 84.6%."
+   ],
+   "takeaway": "Single AI audits are unreliable, but diverse audits complement each other; built from one project, so generality is untested.",
+   "evidence": "Preprint · benchmark of 6 systems, 18 runs",
+   "addedAt": "2026-12-16T12:01:06Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.23324",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-16",
+   "title": "Guarding Agentic Conversations",
+   "authors": "Ray Joseph, Pranav Narayanan Venkit, Vaibhav Vats",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.23324",
+   "ref": "arXiv:2612.23324",
+   "summary": "Guard models that judge agent-to-agent messages in session context more than doubled the micro F1 of a hosted general-purpose model, with over 20x fewer false alarms.",
+   "findings": [
+    "New multi-label benchmark covers privacy leaks, behavioral integrity and coordination failures when agents negotiate across organizations.",
+    "Guards use editable policies instead of fixed taxonomies and read whole sessions, not single messages.",
+    "Best guards: over 2x micro F1 and over 20x fewer false alarms at similar detection rates versus a hosted model."
+   ],
+   "takeaway": "Cross-organization agent traffic needs context-aware guards; the benchmark is the authors' own.",
+   "evidence": "Preprint · new benchmark, guard vs. hosted-model comparison",
+   "addedAt": "2026-12-16T12:01:06Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.23579",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-16",
+   "title": "AI as Additional Intelligence",
+   "authors": "BM Anisuzzaman",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.23579",
+   "ref": "arXiv:2612.23579",
+   "summary": "In a reanalysis of 3,000 chess decisions by 100 people, AI advice added a net 16 points over their own choices, combining 20.6 points of fixes against 4.6 points of good moves lost.",
+   "findings": [
+    "Secondary analysis of 3,000 chess trials from 100 participants; net gain 16.00 points (bootstrap interval 14.13–17.93).",
+    "AI advice corrected errors worth 20.63 points but talked people out of correct decisions worth 4.63 points.",
+    "Whether human+AI beats both alone depends on advice quality."
+   ],
+   "takeaway": "Offers a simple yardstick for whether AI help actually improves human decisions; the author stresses it is not a validated causal effect.",
+   "evidence": "Preprint · secondary analysis · 100 participants, 3,000 trials",
+   "addedAt": "2026-12-16T12:01:06Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.23208",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-16",
+   "title": "Global Fidelity Hides Queue Churn",
+   "authors": "Zhaoyi Li, Chuhong Xu, Hang Xiao",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.23208",
+   "ref": "arXiv:2612.23208",
+   "summary": "Compressed fraud models kept at least 98.7% agreement with the originals yet swapped up to 52% of the cases sent to human review.",
+   "findings": [
+    "Seven compression methods for boosted-tree fraud models tested on e-commerce and card data; churn reached 68% on a second split.",
+    "Just retraining with new random seeds changed about 3% (e-commerce) and 13% (card) of the review queue.",
+    "Accounting for queue overlap changed model choice in 39 of 48 comparisons; recall held in all 17 changed e-commerce cases but only 7 of 22 card cases."
+   ],
+   "takeaway": "Aggregate accuracy can hide large operational changes; teams should report review-queue overlap alongside recall and cost.",
+   "evidence": "Preprint · offline evaluation on 2 fraud datasets",
+   "addedAt": "2026-12-16T12:01:06Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.23360",
+   "field": "edu",
+   "kind": "Preprint",
+   "date": "2026-12-16",
+   "title": "Where Coders Disagree: labeling the cognitive demand of AI writing feedback",
+   "authors": "Zewei Tian, Michael Xiao, Alex Liu",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.23360",
+   "ref": "arXiv:2612.23360",
+   "summary": "Human coders only moderately agreed (κ = 0.48) on how much thinking AI-written essay feedback asks of K–12 students, with nearly all disputes over \"active\" vs. \"constructive\".",
+   "findings": [
+    "Two coders rated 500 AI feedback messages on grade 6–12 essays (PERSUADE 2.0) using an adapted ICAP rubric; κ = 0.48 (CI 0.33–0.63).",
+    "25 of 27 disagreements were Active vs. Constructive, often about requests to add examples.",
+    "Disagreement among three AI models flagged disputed items only weakly (11/27 vs 9/73)."
+   ],
+   "takeaway": "Measuring whether AI feedback pushes deeper student thinking is itself unreliable; coders did not see the essays.",
+   "evidence": "Preprint · reliability study · 500 feedback messages",
+   "addedAt": "2026-12-16T12:01:06Z"
   }
  ]
 }
