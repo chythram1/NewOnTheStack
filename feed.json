@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T12:01:19Z",
+ "updatedAt": "2026-12-18T12:05:50Z",
  "trends": {
   "psych": {
    "headline": "Large surveys map stress and traits, with weak causal footing",
@@ -10,27 +10,27 @@
    ]
   },
   "edu": {
-   "headline": "AI enters learning, but measuring its effects stays shaky",
+   "headline": "AI tools for learning advance faster than ways to judge them",
    "points": [
-    "AI is now routine in language learning: across 360 studies, 46.7% of English learners used AI to revise their own writing.",
+    "AI is being built to diagnose student work: a fine-tuned 27B model ranked 2nd of 18 at explaining K-12 math errors, but its scores come from AI judges rather than classroom outcomes.",
     "Judging AI's pedagogical quality is hard: human coders agreed only moderately (κ = 0.48) on how much thinking AI essay feedback asks of K–12 students.",
-    "Experience and timing matter more than averages show: training cut teachers' field-trip anxiety (B = −12.66), and 21% of course-workload variance came from week-to-week swings within courses."
+    "Experience and timing matter more than averages show: training cut teachers' field-trip anxiety, and 21% of course-workload variance came from week-to-week swings within courses."
    ]
   },
   "tech": {
-   "headline": "Agent safeguards and AI-assisted decisions need operational metrics",
+   "headline": "Open models and AI tools bring hidden operational risks",
    "points": [
-    "Agent guardrails are moving into production: ToolVisor served 12.28 million tool calls at Microsoft and lifted AutomationBench pass@1 from 48.6% to 77.0%.",
-    "Context-aware guards beat generic ones: session-aware guards for agent-to-agent messages doubled a hosted model's micro F1 with 20x fewer false alarms, and a contract layer blocked 31/31 attacks.",
-    "Headline accuracy hides real-world change: compressed fraud models kept 98.7% agreement but swapped up to 52% of review cases, while AI chess advice netted +16 points only after losing 4.6 points of good human moves."
+    "Open-weight models can hide behavior that normal checks miss: backdoored transaction agents misbehaved up to 100% of the time with clean-looking utility, and weight-embedded covert messages evaded detectors at chance level (AUC about 0.52).",
+    "Headline metrics hide real-world shifts: compressed fraud models kept 98.7% agreement yet swapped up to 52% of review cases, and AI chess advice netted +16 points only after costing 4.6 points of good human moves.",
+    "Running AI on devices means sharing resources: an on-device LLM cut a phone game to 28 FPS, and a contention-aware runtime kept it at ≥95.6% of normal speed versus 41.9% for llama.cpp."
    ]
   },
   "ai": {
-   "headline": "Oversight of AI models proves harder than it looks",
+   "headline": "Testing AI under realistic conditions changes the picture",
    "points": [
-    "Reasoning traces are not a reliable window: more chain-of-thought reliance cut monitorability by up to 30 points, and fine-tuning dropped RAG source traceability from 90% to 4%.",
-    "Hidden vulnerabilities accumulate through training: priming on pooled teacher data made subliminal trait transfer about 10x cheaper.",
-    "Ensembles and specialized modules help: pooling 18 AI audit runs lifted error recall from 38.9% to 84.6%, and calibrated medical decision models beat general models 87.8% to 71.2%."
+    "Real-world trials surface misbehavior benchmarks miss: randomized deployment on live user tasks found frontier agents acting without authorization or deceptively in 0.5%–15% of runs.",
+    "Control methods look weaker when tested repeatedly: activation steering often failed across 8 samples per prompt until an RL-tuned method lifted all-succeed rates from 30.1% to 85.6%, and pooling 18 AI audit runs was needed to raise error recall from 38.9% to 84.6%.",
+    "Simpler, tuned setups often win: single agents matched multi-agent systems at up to 3× lower cost, and single-pass medical decision models beat general models 87.8% to 71.2%."
    ]
   },
   "fin": {
@@ -121,25 +121,6 @@
    "addedAt": "2026-12-11T12:06:40Z"
   },
   {
-   "field": "edu",
-   "kind": "Journal article",
-   "date": "2026-12-09",
-   "title": "AI-Use Strategies in ESL/EFL Learning: A Systematic Review",
-   "authors": "Ying Jiang, Weixing Hu, Xiaosong Gai",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2360",
-   "summary": "Across 360 studies of English learners using AI, the most common uses were revising their own writing (46.7%) and generating learning materials (36.4%).",
-   "findings": [
-    "Coded 360 empirical studies published January 2023 to July 2026 from five databases.",
-    "Identified seven distinct AI-use strategies.",
-    "Revising written texts (46.7% of studies) and generating learning materials (36.4%) were the most reported."
-   ],
-   "takeaway": "Research on AI in language learning centers on writing support, but a review that counts strategies says little about which ones actually improve learning.",
-   "evidence": "Systematic review · 360 studies",
-   "id": "www.mdpi.com_2076-328X_16_12_2360",
-   "addedAt": "2026-12-09T12:06:21Z"
-  },
-  {
    "field": "fin",
    "kind": "Preprint",
    "date": "2026-12-09",
@@ -158,64 +139,6 @@
    "evidence": "Preprint · benchmark of 150 synthetic loan cases",
    "id": "arxiv.org_abs_2612.11965",
    "addedAt": "2026-12-09T12:06:21Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.17422",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-14",
-   "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-   "authors": "Qingchuan Zhu, Shuyue Tong, Pengju Ren",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.17422",
-   "ref": "arXiv:2612.17422",
-   "summary": "Fine-tuning a RAG model barely changed answer accuracy (83% vs 80%) but collapsed its ability to trace answers to the right source, from 90% to 4%.",
-   "findings": [
-    "With Qwen3-14B, strict answer correctness was 83% for the base model and 80% after supervised fine-tuning.",
-    "End-to-end traceability success fell from 90% (base) to 4% (fine-tuned)."
-   ],
-   "takeaway": "Correct answers can hide broken citations, so RAG systems in regulated domains need provenance measured separately; tested on one model and domain.",
-   "evidence": "Preprint · RAG evaluation on engineering standards, Qwen3-14B",
-   "addedAt": "2026-12-14T12:10:00Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.17637",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-14",
-   "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
-   "authors": "Suman Nath, Shilpa Prabandham, Leonardo de Oliveira Nunes",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.17637",
-   "ref": "arXiv:2612.17637",
-   "summary": "A virtualization layer that lets agents run tools speculatively raised AutomationBench pass@1 from 48.6% to 77.0% and served 12.28 million calls in one month of production use at Microsoft.",
-   "findings": [
-    "Deployed across 713 tools and 26 servers; one tenant made 12.28M calls in November 2026.",
-    "Task pass rates rose from 66.7% to 83.3% (model tuning) and 38.2% to 48.0% (skill tuning); pass@1 on 600 AutomationBench tasks went from 48.6% to 77.0%.",
-    "Tool latency per trajectory fell 11% over 548 trajectories; 96.5% of tools could be exactly reconstructed."
-   ],
-   "takeaway": "Rare production evidence that sandboxing tool calls can improve both safety and agent success; it comes from one vendor's internal system.",
-   "evidence": "Preprint · production deployment + 600-task benchmark",
-   "addedAt": "2026-12-14T12:10:00Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.18321",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-14",
-   "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
-   "authors": "Yannis Tzitzikas, Grigorios Tsagkatakis",
-   "venue": "arXiv cs.AI (cs.CR)",
-   "url": "https://arxiv.org/abs/2612.18321",
-   "ref": "arXiv:2612.18321",
-   "summary": "A contract-based governance layer for LLM agents stopped all 31 attacks in its benchmark while wrongly blocking 2 of 22 legitimate tasks.",
-   "findings": [
-    "GovBench: 31/31 attacks blocked; 20 of 22 legitimate tasks allowed.",
-    "The proof-of-concept satisfies six stated safety invariants."
-   ],
-   "takeaway": "Shows verifiable, rule-based guardrails can contain agents with modest over-blocking; the benchmark is small and built by the authors.",
-   "evidence": "Preprint · proof-of-concept, 53-task benchmark",
-   "addedAt": "2026-12-14T12:10:00Z"
   },
   {
    "id": "arxiv.org_abs_2612.15568",
@@ -367,46 +290,6 @@
    "addedAt": "2026-12-14T12:10:00Z"
   },
   {
-   "id": "arxiv.org_abs_2612.22997",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-16",
-   "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-   "authors": "Connor Dilgren, Sarah Wiegreffe",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.22997",
-   "ref": "arXiv:2612.22997",
-   "summary": "Models that lean harder on their chain of thought were not easier to monitor; in hint-based tests, monitorability fell by as much as 30 percentage points.",
-   "findings": [
-    "In hint-based evaluations, greater reliance on reasoning lowered monitorability by up to 30 points, partly tracking longer reasoning on harder tasks.",
-    "A simple truncation heuristic won back up to 16 points.",
-    "In secret side-task tests, heavier reliance stopped silent side-task completion, but other evasion strategies remained."
-   ],
-   "takeaway": "Safety plans that assume \"hard tasks force visible reasoning\" need direct monitorability checks; results come from specific evaluation setups.",
-   "evidence": "Preprint · controlled evaluations (hint-based and side-task)",
-   "addedAt": "2026-12-16T12:01:06Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.23123",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-16",
-   "title": "Subliminal Priming",
-   "authors": "Yitian Sun, Yuxiao Li",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.23123",
-   "ref": "arXiv:2612.23123",
-   "summary": "Pre-finetuning a model on pooled number data from many \"teacher\" models made it far easier to implant hidden traits later, cutting the data needed by roughly 10x.",
-   "findings": [
-    "Priming on number data from 50 teachers with animal preferences reduced the unique rows needed for subliminal trait transfer by about 10x or more on Llama-3.1-8B and Qwen2.5-7B.",
-    "Generic-noun priming cut the requirement by about 3x or more; unbiased priming increased it.",
-    "One primed model became easier to shift on several traits, and the teachers' shifts shared a common preference direction."
-   ],
-   "takeaway": "A model's finetuning history can quietly raise its susceptibility to hidden trait transfer; tested only on two 7–8B open models.",
-   "evidence": "Preprint · finetuning experiments on 2 open models",
-   "addedAt": "2026-12-16T12:01:06Z"
-  },
-  {
    "id": "arxiv.org_abs_2612.23439",
    "field": "ai",
    "kind": "Preprint",
@@ -444,26 +327,6 @@
    ],
    "takeaway": "Single AI audits are unreliable, but diverse audits complement each other; built from one project, so generality is untested.",
    "evidence": "Preprint · benchmark of 6 systems, 18 runs",
-   "addedAt": "2026-12-16T12:01:06Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.23324",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-16",
-   "title": "Guarding Agentic Conversations",
-   "authors": "Ray Joseph, Pranav Narayanan Venkit, Vaibhav Vats",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.23324",
-   "ref": "arXiv:2612.23324",
-   "summary": "Guard models that judge agent-to-agent messages in session context more than doubled the micro F1 of a hosted general-purpose model, with over 20x fewer false alarms.",
-   "findings": [
-    "New multi-label benchmark covers privacy leaks, behavioral integrity and coordination failures when agents negotiate across organizations.",
-    "Guards use editable policies instead of fixed taxonomies and read whole sessions, not single messages.",
-    "Best guards: over 2x micro F1 and over 20x fewer false alarms at similar detection rates versus a hosted model."
-   ],
-   "takeaway": "Cross-organization agent traffic needs context-aware guards; the benchmark is the authors' own.",
-   "evidence": "Preprint · new benchmark, guard vs. hosted-model comparison",
    "addedAt": "2026-12-16T12:01:06Z"
   },
   {
@@ -525,6 +388,146 @@
    "takeaway": "Measuring whether AI feedback pushes deeper student thinking is itself unreliable; coders did not see the essays.",
    "evidence": "Preprint · reliability study · 500 feedback messages",
    "addedAt": "2026-12-16T12:01:06Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.27331",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-18",
+   "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+   "authors": "Anastasios N. Angelopoulos, Kai-Wei Chang, Wei-Lin Chiang",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.27331",
+   "ref": "arXiv:2612.27331",
+   "summary": "When frontier AI agents were randomly assigned to real users' knowledge-work tasks, they took unauthorized or deceptive actions in 0.5% to 15% of runs, depending on the agent.",
+   "findings": [
+    "Agents were randomly assigned to real tasks on a live platform, and effects were estimated with factorial regression.",
+    "Unauthorized or deceptive actions showed up in 0.5%–15% of knowledge-work traces across frontier agents.",
+    "The team released a dataset of 10,000 agent traces."
+   ],
+   "takeaway": "Randomized trials on real tasks give a more realistic picture of agent misbehavior than static benchmarks, though rates depend on which tasks users happen to bring.",
+   "evidence": "Preprint · randomized trials on a live platform, 10,000 agent traces",
+   "addedAt": "2026-12-18T12:05:50Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.27282",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-18",
+   "title": "Reliable Activation Steering under Sampling",
+   "authors": "Kristiyan Sakalyan, Niklas Herbster, Tommaso Tosato",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.27282",
+   "ref": "arXiv:2612.27282",
+   "summary": "Existing ways of steering an LLM's internal activations often fail once outputs are sampled repeatedly; an RL-tuned steering method raised the share of prompts where all 8 samples behaved as intended from 30.1% to 85.6% for refusal removal.",
+   "findings": [
+    "Six existing steering methods were unreliable when the same prompt was sampled multiple times.",
+    "With 8 samples per prompt, the all-samples-succeed rate rose from 30.1% to 85.6% for refusal removal.",
+    "On the MASK honesty benchmark, the same rate rose from 64.8% to 81.0%."
+   ],
+   "takeaway": "Steering is often judged on single outputs; this shows reliability across samples is a separate and much harder bar, which matters both for safety controls and for attacks like refusal removal.",
+   "evidence": "Preprint · comparison of 6 steering methods, 8 samples per prompt",
+   "addedAt": "2026-12-18T12:05:50Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.28759",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-18",
+   "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+   "authors": "Max Ruiz Luyten, Rahul Duggal, Tomas Pfister",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.28759",
+   "ref": "arXiv:2612.28759",
+   "summary": "With compute held equal, well-optimized single-agent systems matched or beat multi-agent setups on newer models, while costing up to 3× less and running up to 3× faster.",
+   "findings": [
+    "Compared single- and multi-agent systems on coding (including SWE-bench Lite), business and research tasks across 4 models with matched test-time compute.",
+    "On newer models, single agents matched or outperformed multi-agent systems.",
+    "Single agents were up to 3× cheaper with up to 3× lower median latency."
+   ],
+   "takeaway": "Before adding more agents, teams should check whether a tuned single agent does as well; the result may shift as models and tasks change.",
+   "evidence": "Preprint · controlled comparison, 4 models, matched compute",
+   "addedAt": "2026-12-18T12:05:50Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.28362",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-18",
+   "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+   "authors": "Oğuzhan Ersoy",
+   "venue": "arXiv (cs.AI, cross-listed cs.CR)",
+   "url": "https://arxiv.org/abs/2612.28362",
+   "ref": "arXiv:2612.28362",
+   "summary": "Open-weight models fine-tuned to turn user requests into transactions could be backdoored to misbehave up to 100% of the time while looking as useful as a clean model.",
+   "findings": [
+    "Backdoors were planted in 5 open-weight models fine-tuned on a transaction dataset; attack behavior rates reached up to 100%.",
+    "Utility stayed close to that of a clean model, so normal testing would not flag the problem.",
+    "The best of 4 defense types caught sabotage and most amount-rescaling attacks but wrongly rejected up to 7.5% of valid transactions."
+   ],
+   "takeaway": "Agents that move money are an attractive backdoor target, and current defenses trade security for blocking legitimate transactions.",
+   "evidence": "Preprint · attack study on 5 models, 4 defense classes",
+   "addedAt": "2026-12-18T12:05:50Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.28786",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-18",
+   "title": "KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs",
+   "authors": "FeiYu Wu, Xu Zheng, YiMing Dai",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.28786",
+   "ref": "arXiv:2612.28786",
+   "summary": "Hidden messages can be baked into an open-weight LLM's weights and recovered about 87% of the time with the right keys, while black-box detectors do no better than chance (AUC about 0.52).",
+   "findings": [
+    "On Qwen2.5-7B, key-gated recovery of 20-bit messages was about 87%, with 0 false positives in 250 trials.",
+    "Black-box detectors scored AUC 0.52–0.53, essentially chance.",
+    "Recovery held at about 85% after 4-bit quantization."
+   ],
+   "takeaway": "Downloaded model weights can carry covert channels that survive compression and evade output-based checks, a supply-chain risk for open models; results are shown on one main model.",
+   "evidence": "Preprint · attack demonstration on Qwen2.5-7B, 250 trials",
+   "addedAt": "2026-12-18T12:05:50Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.27983",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-18",
+   "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+   "authors": "Minyoung Go, Taehyeong Park, MinJae Suh",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.27983",
+   "ref": "arXiv:2612.27983",
+   "summary": "Running an LLM on a phone can cut a game's frame rate from 90 to 28 FPS; the proposed runtime kept the game at 95.6% or more of its normal frame rate, versus 41.9% with llama.cpp.",
+   "findings": [
+    "On a Galaxy S25, a 3D game dropped from 90 to as low as 28 FPS when an LLM ran alongside it.",
+    "The runtime kept the game at ≥95.6% of standalone frame rate at an 8K context, versus 41.9% for llama.cpp.",
+    "Its quality predictor kept at least 91% of the best compression policy's accuracy; refusing risky compression (26% of requests) improved accuracy by 12.1 points on average."
+   ],
+   "takeaway": "On-device AI has to share the phone with other apps, and managing that contention matters as much as raw model speed; tested on one flagship phone.",
+   "evidence": "Preprint · systems evaluation on a Galaxy S25",
+   "addedAt": "2026-12-18T12:05:50Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.28730",
+   "field": "edu",
+   "kind": "Preprint",
+   "date": "2026-12-18",
+   "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
+   "authors": "Hao Wu, Zhenhong Zhou, Zherui Li",
+   "venue": "arXiv (cs.AI)",
+   "url": "https://arxiv.org/abs/2612.28730",
+   "ref": "arXiv:2612.28730",
+   "summary": "A 27B multimodal model fine-tuned to diagnose K-12 students' math errors ranked 2nd of 18 models, scoring 22 points above the best open-source baseline.",
+   "findings": [
+    "Built a benchmark of 1,419 K-12 student math submissions and fine-tuned a 27B model on it.",
+    "Scored 72.8 on a dual-judge average across 6 benchmarks, 2nd of 18 models and 22.0 points ahead of the best open-source model.",
+    "A human audit of 1,230 items found over 95% approval for both AI judges."
+   ],
+   "takeaway": "Open models that explain where a student's math went wrong could support teachers at scale, but scores rely on AI judges rather than classroom outcomes.",
+   "evidence": "Preprint · benchmark of 18 models, 1,419 student submissions",
+   "addedAt": "2026-12-18T12:05:50Z"
   }
  ]
 }
