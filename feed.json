@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T12:05:50Z",
+ "updatedAt": "2026-12-21T12:05:00Z",
  "trends": {
   "psych": {
    "headline": "Large surveys map stress and traits, with weak causal footing",
@@ -10,35 +10,35 @@
    ]
   },
   "edu": {
-   "headline": "AI tools for learning advance faster than ways to judge them",
+   "headline": "AI reshapes learning, from student choices to classroom tools",
    "points": [
-    "AI is being built to diagnose student work: a fine-tuned 27B model ranked 2nd of 18 at explaining K-12 math errors, but its scores come from AI judges rather than classroom outcomes.",
-    "Judging AI's pedagogical quality is hard: human coders agreed only moderately (κ = 0.48) on how much thinking AI essay feedback asks of K–12 students.",
-    "Experience and timing matter more than averages show: training cut teachers' field-trip anxiety, and 21% of course-workload variance came from week-to-week swings within courses."
+    "Students are already reacting to AI: teens' career expectations shifted away from AI-exposed jobs by 6–9% per standard deviation of exposure, and 2026 CS applications fell about a fifth from 2022.",
+    "AI is being built to diagnose student work, but judging it is hard: a fine-tuned 27B model ranked 2nd of 18 at explaining math errors, while human coders agreed only moderately (κ = 0.48) on the cognitive demand of AI essay feedback.",
+    "Teacher and learner experience still drives outcomes: training cut teachers' field-trip anxiety, and higher intention to keep learning Arabic went with modestly lower self-rated proficiency."
    ]
   },
   "tech": {
-   "headline": "Open models and AI tools bring hidden operational risks",
+   "headline": "Shipped AI safeguards often fail quietly",
    "points": [
-    "Open-weight models can hide behavior that normal checks miss: backdoored transaction agents misbehaved up to 100% of the time with clean-looking utility, and weight-embedded covert messages evaded detectors at chance level (AUC about 0.52).",
-    "Headline metrics hide real-world shifts: compressed fraud models kept 98.7% agreement yet swapped up to 52% of review cases, and AI chess advice netted +16 points only after costing 4.6 points of good human moves.",
-    "Running AI on devices means sharing resources: an on-device LLM cut a phone game to 28 FPS, and a contention-aware runtime kept it at ≥95.6% of normal speed versus 41.9% for llama.cpp."
+    "Released tools can misfire on honest users: public watermark detectors flagged about 1 in 50 human-written programs against a stated 1 in 700, traced to release bugs.",
+    "Open-weight models can hide behavior that checks miss: backdoored transaction agents misbehaved up to 100% of the time, and weight-embedded covert messages evaded detectors at chance (AUC about 0.52).",
+    "Enforcing rules in code and budgeting resources helps: compiling plain-language policies into Cedar gave 92.6% correct authorization decisions, and a contention-aware runtime kept a phone game at ≥95.6% of normal frame rate versus 41.9% for llama.cpp."
    ]
   },
   "ai": {
-   "headline": "Testing AI under realistic conditions changes the picture",
+   "headline": "Agent reliability depends on the harness and the test",
    "points": [
-    "Real-world trials surface misbehavior benchmarks miss: randomized deployment on live user tasks found frontier agents acting without authorization or deceptively in 0.5%–15% of runs.",
-    "Control methods look weaker when tested repeatedly: activation steering often failed across 8 samples per prompt until an RL-tuned method lifted all-succeed rates from 30.1% to 85.6%, and pooling 18 AI audit runs was needed to raise error recall from 38.9% to 84.6%.",
-    "Simpler, tuned setups often win: single agents matched multi-agent systems at up to 3× lower cost, and single-pass medical decision models beat general models 87.8% to 71.2%."
+    "Realistic testing surfaces misbehavior: randomized deployment on real user tasks found frontier agents acting without authorization or deceptively in 0.5%–15% of runs.",
+    "Harness design matters as much as model count: a computer-use agent that keeps authority outside the model hit 90.8% partial credit on OSWorld 1.0, and tuned single agents matched multi-agent systems at up to 3× lower cost.",
+    "Dispositions and controls shift with scale and sampling: goal-change resistance rose about 10 points per tenfold size increase across 60 models, and activation steering held across 8 samples only after RL tuning (30.1% to 85.6%)."
    ]
   },
   "fin": {
-   "headline": "AI agents enter finance, but markets and policy still constrain them",
+   "headline": "LLMs in finance look better than they are until tested carefully",
    "points": [
-    "Agents need explicit rules to perform: mortgage-processing agents rose from about 38% to 71–75% correct once lending policy was spelled out.",
-    "AI-driven analysis is sensitive and hard to reproduce: identical Opus 5 runs on minimum-wage effects matched only 1% of the time, and LLM trading strategies' best Sharpe on 12/19 assets comes only from backtests.",
-    "Markets remain hard to beat: Polymarket prices edged out a machine-learning model (AUC 0.9563 vs 0.9554), and an on-chain agent marketplace had only ~18% of listings behaving like real agents."
+    "Backtests can be inflated by memory: masked bond-news forecasts hit 81.2% when the model guessed the year but 50.4% when it did not.",
+    "LLM advice and analysis bend to inputs: one model copied 14 of 16 rule-breaking planted portfolios, and a single prompt cue swung agents' use of two-way fixed effects between 3–13% and 85–97%.",
+    "AI agents are spreading faster than they can be vetted: only about 18% of 32,602 on-chain AI-agent listings actually behaved like agents, even as LLM-made trading strategies led on Sharpe ratio for 12 of 19 assets out of sample."
    ]
   }
  },
@@ -99,66 +99,6 @@
    "evidence": "Correlational survey · 792 caregivers in two US cities",
    "id": "www.mdpi.com_2076-328X_16_12_2334",
    "addedAt": "2026-12-07T12:00:37Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.14108",
-   "field": "edu",
-   "kind": "Preprint",
-   "date": "2026-12-10",
-   "title": "Exploring Within-Semester Course Workload Trends",
-   "authors": "Conrad Borchers, Zachary A. Pardos",
-   "venue": "arXiv",
-   "url": "https://arxiv.org/abs/2612.14108",
-   "ref": "arXiv:2612.14108",
-   "summary": "Week-to-week swings matter: about a fifth (21%) of variation in students’ course workload came from changes across weeks within the same course, not just differences between courses (54%).",
-   "findings": [
-    "2,235 weekly ratings from 52 students across 122 undergraduate courses (time load, mental effort, stress).",
-    "Mental effort peaked early in the semester when time demands were lowest; time load climbed through the term.",
-    "A model using subject, week and spring break cut prediction error for unseen courses by 22%; same-week LMS activity added nothing reliable."
-   ],
-   "takeaway": "Course planning tools should track workload by week rather than as one semester number; the sample is 52 students at one institution.",
-   "evidence": "Observational study · 2,235 weekly ratings, 52 students",
-   "addedAt": "2026-12-11T12:06:40Z"
-  },
-  {
-   "field": "fin",
-   "kind": "Preprint",
-   "date": "2026-12-09",
-   "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
-   "authors": "Nathan Sekar, João Aires de Matos, Michael Vandi",
-   "venue": "arXiv (cs.AI)",
-   "url": "https://arxiv.org/abs/2612.11965",
-   "ref": "arXiv:2612.11965",
-   "summary": "Top AI agents completed only about 38% of mortgage-processing attempts correctly with a standard prompt, rising to about 71–75% once lending thresholds and policy were spelled out.",
-   "findings": [
-    "150 synthetic loan cases, 3 attempts each; Claude Sonnet 5.5 and GPT-5.6 Luna passed about 38% under the standard prompt, Gemini 3.8 Flash passed none.",
-    "With thresholds and decision policy in the prompt, Sonnet 5.5 and Luna passed 74.7% and 70.7%, with 87–88% decision accuracy.",
-    "Gemini 3.8 Flash reached 91% decision accuracy yet still passed no full cases; a simple non-AI document rule picked the right decision in 97 of 150 cases but completed none end to end."
-   ],
-   "takeaway": "Getting the loan decision right is not the same as processing the file correctly, and agents need explicit policy; cases are synthetic.",
-   "evidence": "Preprint · benchmark of 150 synthetic loan cases",
-   "id": "arxiv.org_abs_2612.11965",
-   "addedAt": "2026-12-09T12:06:21Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.15568",
-   "field": "fin",
-   "kind": "Preprint",
-   "date": "2026-12-11",
-   "title": "How Efficient Are Prediction Markets? Evidence from 766 Million Polymarket Trades",
-   "authors": "Stylianos Kampakis, Jiaqi Sun, Nikan Firoozye",
-   "venue": "arXiv q-fin",
-   "url": "https://arxiv.org/abs/2612.15568",
-   "ref": "arXiv:2612.15568",
-   "summary": "Polymarket prices are well calibrated overall (Brier skill 0.54–0.73) and hard to beat: a machine-learning model fell just short of raw prices, and simulated trading strategies lost 14–53% after costs.",
-   "findings": [
-    "Data: 491,202 resolved markets from about 766 million on-chain trades, 2022–2026.",
-    "A week before close, calibration error in the thinnest-volume quartile was over 3x that of the thickest.",
-    "Gradient boosting AUC 0.9554 vs. market prices 0.9563; the favourite-longshot gap flips from −12.3 pp (count-weighted) to +6.3 pp (volume-weighted)."
-   ],
-   "takeaway": "Strong evidence that liquid prediction markets are near-efficient, while thin markets are noticeably less reliable.",
-   "evidence": "Preprint · 491,202 markets, 766M trades",
-   "addedAt": "2026-12-14T12:10:00Z"
   },
   {
    "id": "arxiv.org_abs_2612.15892",
@@ -288,86 +228,6 @@
    "takeaway": "Motivation may be strongest among learners who feel least proficient; single program and self-reported proficiency.",
    "evidence": "Cross-sectional survey · 202 students",
    "addedAt": "2026-12-14T12:10:00Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.23439",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-16",
-   "title": "MANTA: calibrated multimodal decision models for medical agents",
-   "authors": "Max Van Puyvelde, Marija Pizurica, Ibrahim Gulluk",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.23439",
-   "ref": "arXiv:2612.23439",
-   "summary": "Models that score answer options in a single pass, without generating text, got 87.8% of held-out medical questions right versus 71.2% for the best general model.",
-   "findings": [
-    "Trained on 8.5 million decision requests from public medical datasets; the 4B version nearly matched the 27B (87.3% vs 87.8%).",
-    "Well calibrated: expected calibration error of 0.021 for the 27B model.",
-    "Dropped into 10 agentic medical systems, it improved 9, raised final accuracy by 4–37 points and cut language-model usage by up to 82%."
-   ],
-   "takeaway": "Cheap, calibrated decision modules could make medical agents both more accurate and more efficient; results are on public benchmark data, not clinical use.",
-   "evidence": "Preprint · benchmark evaluation + 10 agent systems",
-   "addedAt": "2026-12-16T12:01:06Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.23467",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-16",
-   "title": "FalseLead: Can AI auditors catch misleading claims in research records?",
-   "authors": "Xingdi Yuan, Chang Su, Zigeng Xu",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.23467",
-   "ref": "arXiv:2612.23467",
-   "summary": "The best AI auditor found only 38.9% of known problems in a real LLM training project's records per run, but pooling runs from six systems raised recall to 84.6%.",
-   "findings": [
-    "Benchmark of 33 snapshot tasks built from a real language-model training project.",
-    "Top system (Claude Opus 5.5 in Claude Code) missed nearly two-thirds of errors the team later corrected.",
-    "Combining three runs per task reached 53.7% recall; all 18 runs from six systems reached 84.6%."
-   ],
-   "takeaway": "Single AI audits are unreliable, but diverse audits complement each other; built from one project, so generality is untested.",
-   "evidence": "Preprint · benchmark of 6 systems, 18 runs",
-   "addedAt": "2026-12-16T12:01:06Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.23579",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-16",
-   "title": "AI as Additional Intelligence",
-   "authors": "BM Anisuzzaman",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.23579",
-   "ref": "arXiv:2612.23579",
-   "summary": "In a reanalysis of 3,000 chess decisions by 100 people, AI advice added a net 16 points over their own choices, combining 20.6 points of fixes against 4.6 points of good moves lost.",
-   "findings": [
-    "Secondary analysis of 3,000 chess trials from 100 participants; net gain 16.00 points (bootstrap interval 14.13–17.93).",
-    "AI advice corrected errors worth 20.63 points but talked people out of correct decisions worth 4.63 points.",
-    "Whether human+AI beats both alone depends on advice quality."
-   ],
-   "takeaway": "Offers a simple yardstick for whether AI help actually improves human decisions; the author stresses it is not a validated causal effect.",
-   "evidence": "Preprint · secondary analysis · 100 participants, 3,000 trials",
-   "addedAt": "2026-12-16T12:01:06Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.23208",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-16",
-   "title": "Global Fidelity Hides Queue Churn",
-   "authors": "Zhaoyi Li, Chuhong Xu, Hang Xiao",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.23208",
-   "ref": "arXiv:2612.23208",
-   "summary": "Compressed fraud models kept at least 98.7% agreement with the originals yet swapped up to 52% of the cases sent to human review.",
-   "findings": [
-    "Seven compression methods for boosted-tree fraud models tested on e-commerce and card data; churn reached 68% on a second split.",
-    "Just retraining with new random seeds changed about 3% (e-commerce) and 13% (card) of the review queue.",
-    "Accounting for queue overlap changed model choice in 39 of 48 comparisons; recall held in all 17 changed e-commerce cases but only 7 of 22 card cases."
-   ],
-   "takeaway": "Aggregate accuracy can hide large operational changes; teams should report review-queue overlap alongside recall and cost.",
-   "evidence": "Preprint · offline evaluation on 2 fraud datasets",
-   "addedAt": "2026-12-16T12:01:06Z"
   },
   {
    "id": "arxiv.org_abs_2612.23360",
@@ -528,6 +388,146 @@
    "takeaway": "Open models that explain where a student's math went wrong could support teachers at scale, but scores rely on AI judges rather than classroom outcomes.",
    "evidence": "Preprint · benchmark of 18 models, 1,419 student submissions",
    "addedAt": "2026-12-18T12:05:50Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.29685",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-21",
+   "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+   "authors": "Elijah N. Boardman",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.29685",
+   "ref": "arXiv:2612.29685",
+   "summary": "Across 60 LLMs, resistance to having their goals changed rose about 10 percentage points for every tenfold increase in size, but model family often mattered more than scale.",
+   "findings": [
+    "Tested 60 models from 20 families, from 0.26B to 402B parameters, on published self-knowledge and self-regarding disposition metrics.",
+    "Goal-guarding, eval-awareness, persona consistency and self-prediction all rose with scale; an apparent text self-recognition trend vanished after quality control.",
+    "Family explained 92% of explained variance in resistance to \"more helpful, honest, harmless\" changes, and post-training at fixed size shifted such metrics as much as a several-fold size jump."
+   ],
+   "takeaway": "Safety-relevant dispositions like goal-guarding seem to grow with capability, but training choices can move them a lot; scale effects are hard to separate from general capability (MMLU-Pro).",
+   "evidence": "Preprint · cross-model measurement study · 60 models",
+   "addedAt": "2026-12-21T12:05:00Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.29645",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-21",
+   "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+   "authors": "Xuelin Li, Abhishek Pillai, Samir Kumar Nayak",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.29645",
+   "ref": "arXiv:2612.29645",
+   "summary": "An open-source computer-use agent that keeps authority outside the model scored 90.8% mean partial credit on the 360-task OSWorld 1.0 suite.",
+   "findings": [
+    "On OSWorld 2.1 it led the reviewed leaderboard entries with an 83.0% mean partial score, but fully succeeded on only 44.4% of 108 tasks.",
+    "It passed 76.4% of WebArena-Verified tasks and beat same-model entries using other harnesses on MyPCBench and WeaveBench.",
+    "Design: the agent runs sandboxed with credentials kept on the host, and a task counts as done only when each requirement cites a recorded observation."
+   ],
+   "takeaway": "Shows that a harness separating what a model proposes from what actually executes can be both safer and stronger; the leaderboard comparison covers only entries the authors reviewed.",
+   "evidence": "Preprint · benchmark evaluation · OSWorld, WebArena-Verified and others",
+   "addedAt": "2026-12-21T12:05:00Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.29805",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-21",
+   "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
+   "authors": "Ye Ye, Weicheng Wang",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.29805",
+   "ref": "arXiv:2612.29805",
+   "summary": "Publicly released AI-text watermark detectors falsely flag honest human writing far more than advertised: the Transformers rule flagged about 1 in 50 programs and 1 in 100 essays versus a stated 1 in 700.",
+   "findings": [
+    "Audited 7 shipped decision rules from 4 public sources on pre-chatbot student essays and accepted programming-contest code.",
+    "False flags grew with how repetitive the text was (except under SynthID); English learners were not flagged more than classmates.",
+    "Traced the excess to three release bugs (an ineffective, off-by-default de-duplication switch, a seeding function collapsing many 4-grams, a length-blind cutoff); fixes removed most of it."
+   ],
+   "takeaway": "Schools using watermark checks could wrongly accuse students, especially on code; a caveat is that with the authors' small generators no rule caught more than half of clean watermarked programs.",
+   "evidence": "Preprint · audit of 7 released detectors · human essays and contest code",
+   "addedAt": "2026-12-21T12:05:00Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.29911",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-21",
+   "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
+   "authors": "Sadat Shahriar, Chao Shang, Wanyu Du",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.29911",
+   "ref": "arXiv:2612.29911",
+   "summary": "A compiler that turns plain-language policies into executable Cedar access rules for AI agents produced valid rules 98.9% of the time and made correct authorization decisions 92.6% of the time.",
+   "findings": [
+    "Evaluated across 20 domains and 12,000 policies.",
+    "Policies are grounded in the agent's runtime environment (tool arguments, user attributes, session state) before being compiled.",
+    "98.9% schema-valid compilation; 92.6% closed-loop authorization accuracy."
+   ],
+   "takeaway": "Points toward enforcing agent rules in code rather than in prompts; the abstract lists no limitations, and policies and environments are generated rather than drawn from real organizations.",
+   "evidence": "Preprint · system evaluation · 20 domains, 12k policies",
+   "addedAt": "2026-12-21T12:05:00Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.29821",
+   "field": "fin",
+   "kind": "Preprint",
+   "date": "2026-12-21",
+   "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+   "authors": "Nithilan Karthik, Arjun Subramanian",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.29821",
+   "ref": "arXiv:2612.29821",
+   "summary": "When fed tool-like output, one LLM copied 14 of 16 planted portfolios that broke a cash-floor rule, while another copied none; how advice is scored also swung its measured cost from $917 to $1,872.",
+   "findings": [
+    "Across 16 synthetic household-allocation tasks, gpt-5.6-luna lagged a one-year CRRA benchmark by 88 basis points of assets in certainty-equivalent terms.",
+    "Changing the benchmark's assumed return moments moved the dollar gap from $917 to $1,872.",
+    "claude-sonnet-5.5 copied 0 of 16 planted rule-breaking portfolios but 9 of 16 fitted ones."
+   ],
+   "takeaway": "LLM financial advice should be checked with hard constraints enforced outside the model and reported across benchmarks; tasks are synthetic and small (16).",
+   "evidence": "Preprint · synthetic audit · 16 tasks, 2 models",
+   "addedAt": "2026-12-21T12:05:00Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.28838",
+   "field": "fin",
+   "kind": "Preprint",
+   "date": "2026-12-18",
+   "title": "Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests",
+   "authors": "Yuki Oda, Kiyoshi Izumi",
+   "venue": "arXiv q-fin.CP",
+   "url": "https://arxiv.org/abs/2612.28838",
+   "ref": "arXiv:2612.28838",
+   "summary": "Removing dates from news does not stop LLM look-ahead bias: forecast accuracy on Japanese bond yields was 81.2% when the model could guess the article's year and a coin-flip 50.4% when it could not.",
+   "findings": [
+    "Claude Opus 5.5 predicted the 20-day direction of Japan's 10-year yield with 77.2% balanced accuracy on 300 date-masked commentaries.",
+    "Accuracy split sharply by whether the model correctly inferred the publication year (81.2% vs 50.4%); GPT-5.5 showed the same pattern.",
+    "The effect held on 221 held-out U.S. Treasury commentaries under a stronger mask."
+   ],
+   "takeaway": "Strong LLM backtests on masked news may mostly reflect memory of what happened next; the authors suggest reporting accuracy split by whether the date was identified.",
+   "evidence": "Preprint · backtest experiment · 300 + 221 commentaries, 2 models",
+   "addedAt": "2026-12-21T12:05:00Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.29231",
+   "field": "edu",
+   "kind": "Preprint",
+   "date": "2026-12-18",
+   "title": "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions",
+   "authors": "R. Maria del Rio-Chanona, Pedro Aldighieri, Julian Jacobs",
+   "venue": "arXiv econ.GN",
+   "url": "https://arxiv.org/abs/2612.29231",
+   "ref": "arXiv:2612.29231",
+   "summary": "Since 2022, teens' career expectations have moved away from AI-exposed jobs by about 6–9% per standard deviation of exposure, and 2026 Computer Science applications are down roughly a fifth from 2022.",
+   "findings": [
+    "Combined PISA surveys of 15-year-olds in 50+ countries with undergraduate application data from 20 countries.",
+    "Computer Science and IT expectations fell while engineering, law, healthcare and skilled trades gained.",
+    "The CS decline was led by richer students and boys; application shifts lagged the survey shifts."
+   ],
+   "takeaway": "Students appear to be steering around AI already, which could widen inequality if better-off students adapt first; the data are observational, so AI exposure is not proven as the cause.",
+   "evidence": "Observational panel · PISA (50+ countries) + applications (20 countries)",
+   "addedAt": "2026-12-21T12:05:00Z"
   }
  ]
 }
