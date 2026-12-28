@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:03:16Z",
+ "updatedAt": "2026-12-28T12:14:48Z",
  "trends": {
   "psych": {
    "headline": "Large observational samples, small new intervention studies",
@@ -10,11 +10,11 @@
    ]
   },
   "edu": {
-   "headline": "AI reshapes learning, from student choices to classroom tools",
+   "headline": "AI reshapes how students learn, think and choose",
    "points": [
     "Students are already reacting to AI: teens' career expectations shifted away from AI-exposed jobs by 6–9% per standard deviation of exposure, and 2026 CS applications fell about a fifth from 2022.",
-    "AI is being built to diagnose student work, but judging it is hard: a fine-tuned 27B model ranked 2nd of 18 at explaining math errors, while human coders agreed only moderately (κ = 0.48) on the cognitive demand of AI essay feedback.",
-    "Teacher and learner experience still drives outcomes: training cut teachers' field-trip anxiety, and higher intention to keep learning Arabic went with modestly lower self-rated proficiency."
+    "Reliance on AI is becoming a social condition, not just a habit: interviews with 20 university students found peer norms and competition made skipping GenAI costly even as use eroded skills.",
+    "Designers are trying to make AI build thinking rather than replace it, though evaluating it is hard: an AI debate agent increased critical-thinking moves in a 41-person study, a fine-tuned 27B model ranked 2nd of 18 at explaining math errors, and human coders agreed only moderately (κ = 0.48) on the cognitive demand of AI essay feedback."
    ]
   },
   "tech": {
@@ -196,42 +196,6 @@
    "takeaway": "Measuring whether AI feedback pushes deeper student thinking is itself unreliable; coders did not see the essays.",
    "evidence": "Preprint · reliability study · 500 feedback messages",
    "addedAt": "2026-12-16T12:01:06Z"
-  },
-  {
-   "id": "www.mdpi.com_2076-328X_16_12_2390",
-   "field": "edu",
-   "kind": "Journal article",
-   "date": "2026-12-13",
-   "title": "Beliefs, Intention to Continue Learning Arabic, and Self-Rated Proficiency in an Intensive University Preparation Program",
-   "authors": "Munassir Alhamami, Hasan Faya Alalmay",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2390",
-   "summary": "International students' intention to keep studying Arabic was very high, about half gave the top rating on every intention item, but higher intention went with modestly lower self-rated proficiency.",
-   "findings": [
-    "Survey of 202 of 240 students in a Saudi university prep program.",
-    "Beliefs and intentions overlapped heavily; the abstract gives no effect size for the proficiency link."
-   ],
-   "takeaway": "Motivation may be strongest among learners who feel least proficient; single program and self-reported proficiency.",
-   "evidence": "Cross-sectional survey · 202 students",
-   "addedAt": "2026-12-14T12:10:00Z"
-  },
-  {
-   "id": "www.mdpi.com_2076-328X_16_12_2389",
-   "field": "edu",
-   "kind": "Journal article",
-   "date": "2026-12-12",
-   "title": "Teachers' Anxiety About Organising Trips to Out-of-School Learning Environments: Cross-Sectional Associations with Personal, Professional, Experiential, and School-Context Characteristics",
-   "authors": "Havva Demirel, Fatih Çatıkkaş, Süleyman Gönülateş",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2389",
-   "summary": "Teachers' past experience mattered most for anxiety about organizing field trips: training lowered it while prior bad incidents raised it, with the model explaining about 37% of variance.",
-   "findings": [
-    "366 teachers in Türkiye; adjusted R² = 0.369, with experience factors adding ΔR² = 0.219.",
-    "Training or seminar participation B = −12.66; previous adverse events B = 10.30."
-   ],
-   "takeaway": "Suggests training could make teachers more willing to run out-of-school learning; convenience sample and cross-sectional design.",
-   "evidence": "Cross-sectional survey · 366 teachers",
-   "addedAt": "2026-12-14T12:10:00Z"
   },
   {
    "id": "arxiv.org_abs_2612.40769",
@@ -529,6 +493,46 @@
    "takeaway": "LLM financial advice should be checked with hard constraints enforced outside the model and reported across benchmarks; tasks are synthetic and small (16).",
    "evidence": "Preprint · synthetic audit · 16 tasks, 2 models",
    "addedAt": "2026-12-21T12:05:00Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.39477",
+   "field": "edu",
+   "kind": "Preprint",
+   "date": "2026-12-23",
+   "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
+   "authors": "Chenyang Wang, Filippo Forte, Léane Wettstein",
+   "venue": "arXiv cs.HC",
+   "url": "https://arxiv.org/abs/2612.39477",
+   "ref": "arXiv:2612.39477",
+   "summary": "Adding an AI debate agent (ArgueSpark) to peer argumentation exercises led groups to produce more evaluative critical-thinking moves and to take up more opposing views in their written arguments than peer-only groups, in a controlled study of 41 people.",
+   "findings": [
+    "Controlled comparison of ArgueSpark-supported groups vs. peer-only groups, N = 41 participants.",
+    "With the agent, groups made more evaluative critical-thinking acts and more challenging, disagreeing and asserting moves.",
+    "Participants' written arguments took up opposing perspectives more often; the abstract gives no effect sizes."
+   ],
+   "takeaway": "Suggests AI can be designed to provoke disagreement rather than hand over answers, but the sample is small and the abstract reports direction only, not effect sizes.",
+   "evidence": "Preprint · controlled study, 41 participants",
+   "addedAt": "2026-12-28T12:14:48Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.38248",
+   "field": "edu",
+   "kind": "Preprint",
+   "date": "2026-12-23",
+   "title": "More Than Addiction: A Sociotechnical Account of Student Dependency on GenAI",
+   "authors": "Lingqing Wang, Yuhan Hou, Ashok Goel",
+   "venue": "arXiv cs.HC",
+   "url": "https://arxiv.org/abs/2612.38248",
+   "ref": "arXiv:2612.38248",
+   "summary": "Interviews with 20 university students suggest dependence on generative AI is driven less by individual habit than by peer norms and competition that make opting out costly, while steady use wears down skills and creates fresh reasons to keep using it.",
+   "findings": [
+    "20 university students who regularly use GenAI for learning were interviewed.",
+    "Social norms and competitive pressure made not using GenAI feel costly; ongoing use appeared to erode skills and generate new needs.",
+    "Students also reported benefits, plus hidden work verifying and fixing outputs and trading privacy for personalization. The abstract gives no numeric results."
+   ],
+   "takeaway": "Argues that measures of 'AI dependency' should account for the social setting, not just individual overuse; it is a small qualitative study, so prevalence cannot be inferred.",
+   "evidence": "Preprint · qualitative interviews, 20 students",
+   "addedAt": "2026-12-28T12:14:48Z"
   }
  ]
 }
