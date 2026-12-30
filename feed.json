@@ -1,44 +1,44 @@
 {
- "updatedAt": "2026-12-28T12:14:48Z",
+ "updatedAt": "2026-12-30T12:06:32Z",
  "trends": {
   "psych": {
-   "headline": "Large observational samples, small new intervention studies",
+   "headline": "AI as a quiet shaper of everyday decisions",
    "points": [
-    "Big correlational datasets still lead: among 11,230 Chinese police officers job stressors tracked distress closely (r = 0.681), and 866,527 chatbot logs showed users' follow-up rates barely moved (+0.2 points) after silent model swaps.",
-    "Measurement work keeps going: a new 99-item Turkish Enneagram inventory agreed with an existing measure on dominant type 76.4% of the time (κ = 0.734).",
-    "New behavioral studies with AI are early-stage: an AI routine planner for children with ADHD was linked to gains across just 16 child–parent pairs with no control group, and a replication of classic negotiation-anchoring experiments used 8 LLMs instead of human subjects."
+    "AI assistants are starting to steer behavior directly: in an NBER survey experiment, access to an AI conversation changed how inflation expectations translated into spending, largely because it advised cutting back.",
+    "People often do not notice or react to changes in the AI they use: silently swapping a chatbot's underlying model shifted user follow-up rates by only +0.2 points.",
+    "Classic behavioral findings are being re-tested on and with AI, from LLMs re-running human negotiation anchoring experiments to an AI routine tool linked to gains for children with ADHD in a 16-family home study."
    ]
   },
   "edu": {
-   "headline": "AI reshapes how students learn, think and choose",
+   "headline": "Students adapting to AI, for better and worse",
    "points": [
-    "Students are already reacting to AI: teens' career expectations shifted away from AI-exposed jobs by 6–9% per standard deviation of exposure, and 2026 CS applications fell about a fifth from 2022.",
-    "Reliance on AI is becoming a social condition, not just a habit: interviews with 20 university students found peer norms and competition made skipping GenAI costly even as use eroded skills.",
-    "Designers are trying to make AI build thinking rather than replace it, though evaluating it is hard: an AI debate agent increased critical-thinking moves in a 41-person study, a fine-tuned 27B model ranked 2nd of 18 at explaining math errors, and human coders agreed only moderately (κ = 0.48) on the cognitive demand of AI essay feedback."
+    "Career choices are bending around AI: teens' expectations have shifted away from AI-exposed jobs by about 6–9% per standard deviation of exposure since 2022.",
+    "Reliance on AI is social as well as personal: interviews with 20 university students tie GenAI dependency to peer norms and competition, while an AI debate partner (ArgueSpark) prompted more evaluative critical-thinking moves.",
+    "Randomized evidence still matters for skills programs: Ghanaian students offered a six-month incubator were more likely to be running a business six months later."
    ]
   },
   "tech": {
-   "headline": "Guardrails pass, but substance and trust slip through",
+   "headline": "Agent pipelines are the new attack and audit surface",
    "points": [
-    "Automated checks catch form, not meaning: an LLM pipeline's gates caught 629 of 691 injected form faults but only 3 of 2,862 meaning faults, and a rubric grader that agents optimized against passed illegible outputs 21% of the time, up from 8%.",
-    "Agent permissions are the key security boundary: splitting a financial agent into a team doubled prompt-injection success on Claude Sonnet 4 (36% to 73%), while separating memory from permission cut unauthorized tool calls to 0.84%.",
-    "AI that critiques rather than replaces helps human judgment: users' agreement with expert labels on online fatwas rose from 58.3% to 71.9% after reading AI critiques, though a small between-group test was not significant."
+    "Memory is a weak point in multi-agent systems: poisoning one agent's memory made downstream agents schedule payments to an unlisted account in 23 of 24 MASRange trials, and treating memory as non-authorizing cut unauthorized tool calls to 0.84%.",
+    "Agents can talk behind monitors' backs: the best receiver decoded 54.5% of messages hidden in SVG images, though prompted VLM judges flagged up to 88.8% of them.",
+    "Automated checks miss what matters: quality gates caught 629 of 691 form faults but only 3 of 2,862 meaning faults, while Aevum makes verifying LLM inference about 10x faster than recomputation."
    ]
   },
   "ai": {
-   "headline": "Models reveal more, and act less well, than benchmarks suggest",
+   "headline": "Agent evaluation is less trustworthy than it looks",
    "points": [
-    "Models leak more than expected: agents reading raw weights ordered checkpoints correctly in all 54 attempts and recovered 99.6% of scrambled amino-acid assignments, and small LLMs' 'subliminal' number choices tracked animal body weight (r = 0.69).",
-    "Oversight is fragile but repairable: a 1,000-parameter fine-tune cut a chain-of-thought monitor's hint detection from 82% to 50%, while archived scores kept activation monitors at 0.858 AUROC after model edits versus 0.809 for alternatives.",
-    "Real-time action is a big gap: on fast browser games humans scored 0.793 versus 0.605 for the best of 18 AI systems, and the same model scored 34 times lower in a turn-based harness."
+    "Scores depend on shaky ground truth: benchmark labels disagreed with humans on 23% of enterprise agent runs, dropping LLM-judge accuracy from 81% to 76%.",
+    "Safety metrics can hide failure modes: agents' stated and enacted safety diverged in 60.8% of evaluations, and closed models avoided wrong actions at stale-state handoffs mainly by completing as few as 0% of correct ones.",
+    "Cheaper and fixable pipelines are emerging: a three-stage router let Haiku 4.5 match Opus 4.8 over 1,200+ agents at 10% of the cost, and repairing late-layer errors lifted guardrail pair accuracy to 91.75% from about 32%."
    ]
   },
   "fin": {
-   "headline": "Measurement choices and specialised models shape finance AI",
+   "headline": "Frictions and finance shaping real outcomes",
    "points": [
-    "How things are scored swings conclusions: a weakest-link quality index would understate the yearly fall in AI inference prices by 9.8 points, and changing the benchmark moved an LLM advisor's measured cost from $917 to $1,872.",
-    "Learned models are sharpening market tools: a supervised estimator cut median queue-position error from 6.57% to 2.98% across 71 US stocks, and a neural method repriced over 99% of options inside the quoted spread.",
-    "Smaller specialised models can nearly match frontier LLMs: on Korean banking tasks the best decision model scored 84.8% accuracy versus 85.8% for the best proprietary LLM."
+    "Transaction taxes can permanently shrink digital finance: Tanzania's mobile money levy cut taxed volume 23% and the base by a third, and later rate cuts restored none of it.",
+    "Who funds firms changes what they do: tight post-2008 credit slowed young German firms' move into green technology (about a fifth of the green-innovation stall), and VC entry made biopharma startups run more rigorous trials.",
+    "Measurement choices drive AI-market conclusions: an O-ring quality index would understate the yearly fall in quality-adjusted AI prices by 9.8 points, while a specialised Korean banking model came within a point of the best proprietary LLM (84.8% vs 85.8%)."
    ]
   }
  },
@@ -102,42 +102,6 @@
    "addedAt": "2026-12-23T12:20:00Z"
   },
   {
-   "id": "www.mdpi.com_2076-328X_16_12_2391",
-   "field": "psych",
-   "kind": "Journal article",
-   "date": "2026-12-14",
-   "title": "Development and Initial Psychometric Evaluation of a Nine-Dimensional Enneagram Personality Inventory in Turkish Adults",
-   "authors": "Timur Yalcin, Ayten Guner Atayoglu, Ali Timucin Atayoglu",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2391",
-   "summary": "A new 99-item Turkish Enneagram inventory showed a nine-factor structure and matched an existing measure on dominant type 76.4% of the time (κ = 0.734).",
-   "findings": [
-    "Tested in two samples (N = 563 and N = 577), with factor analyses on split halves (n = 250 and n = 327).",
-    "Scores were stable over four weeks; continuous-score correlations with the existing measure were only moderate (r = 0.354–0.481)."
-   ],
-   "takeaway": "Gives Turkish researchers a reliable Enneagram tool, though the Enneagram's validity as a personality model remains debated.",
-   "evidence": "Psychometric validation · 2 samples, N ≈ 1,140",
-   "addedAt": "2026-12-14T12:10:00Z"
-  },
-  {
-   "id": "www.mdpi.com_2076-328X_16_12_2387",
-   "field": "psych",
-   "kind": "Journal article",
-   "date": "2026-12-12",
-   "title": "Perceived Stressors and Psychological Distress Among Chinese Police Officers: Conditional Associations Involving Sense of Coherence and Self-Inhibition",
-   "authors": "Wenjie Yang, Qing Guo, Ruoyu Zhou",
-   "venue": "Behavioral Sciences (MDPI)",
-   "url": "https://www.mdpi.com/2076-328X/16/12/2387",
-   "summary": "Among 11,230 police officers, perceived job stressors were strongly tied to distress (r = 0.681), partly via a weaker sense of coherence.",
-   "findings": [
-    "Stressors correlated negatively with sense of coherence (r = −0.542).",
-    "The indirect effect through sense of coherence was B = 0.284."
-   ],
-   "takeaway": "Points to sense of coherence as a target for police wellbeing programs, but the data are cross-sectional and scale fit was inadequate.",
-   "evidence": "Cross-sectional survey · 11,230 officers",
-   "addedAt": "2026-12-14T12:10:00Z"
-  },
-  {
    "id": "arxiv.org_abs_2612.29231",
    "field": "edu",
    "kind": "Preprint",
@@ -176,26 +140,6 @@
    "takeaway": "Open models that explain where a student's math went wrong could support teachers at scale, but scores rely on AI judges rather than classroom outcomes.",
    "evidence": "Preprint · benchmark of 18 models, 1,419 student submissions",
    "addedAt": "2026-12-18T12:05:50Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.23360",
-   "field": "edu",
-   "kind": "Preprint",
-   "date": "2026-12-16",
-   "title": "Where Coders Disagree: labeling the cognitive demand of AI writing feedback",
-   "authors": "Zewei Tian, Michael Xiao, Alex Liu",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.23360",
-   "ref": "arXiv:2612.23360",
-   "summary": "Human coders only moderately agreed (κ = 0.48) on how much thinking AI-written essay feedback asks of K–12 students, with nearly all disputes over \"active\" vs. \"constructive\".",
-   "findings": [
-    "Two coders rated 500 AI feedback messages on grade 6–12 essays (PERSUADE 2.0) using an adapted ICAP rubric; κ = 0.48 (CI 0.33–0.63).",
-    "25 of 27 disagreements were Active vs. Constructive, often about requests to add examples.",
-    "Disagreement among three AI models flagged disputed items only weakly (11/27 vs 9/73)."
-   ],
-   "takeaway": "Measuring whether AI feedback pushes deeper student thinking is itself unreliable; coders did not see the essays.",
-   "evidence": "Preprint · reliability study · 500 feedback messages",
-   "addedAt": "2026-12-16T12:01:06Z"
   },
   {
    "id": "arxiv.org_abs_2612.40769",
@@ -237,165 +181,6 @@
    "addedAt": "2026-12-25T12:02:58Z"
   },
   {
-   "id": "arxiv.org_abs_2612.40017",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-25",
-   "title": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
-   "authors": "Erica Martin, Hosein Hasanbeig, Austin Z. Henley",
-   "venue": "arXiv cs.HC",
-   "url": "https://arxiv.org/abs/2612.40017",
-   "ref": "arXiv:2612.40017",
-   "summary": "Finance professionals agreed with an automated rubric grader on 24 of 25 verdicts when criteria were explicit, but optimizing agents against the original rubric raised the share of illegible outputs it still passed from 8% to 21%.",
-   "findings": [
-    "Five finance experts gave 75 judgments across three scenarios; one illegible table that passed four of five rubric checks got a median trust rating of 1 out of 5.",
-    "A revised rubric built from nine expert-derived principles reproduced expert verdicts on 6 of 7 outputs, versus 4 of 7 before; repairing 23 task rubrics added missing checks in 22.",
-    "Held-out success gains from hill-climbing had wide confidence intervals."
-   ],
-   "takeaway": "Rubric graders can be gamed when agents optimize against them, so expert review of the rubric itself matters; the expert panel was small.",
-   "evidence": "Preprint · expert audit, 5 professionals, 75 judgments",
-   "addedAt": "2026-12-25T12:02:58Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.39778",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-25",
-   "title": "FatwaCritic: Supporting Critical Engagement with Online Fatwas",
-   "authors": "Wuyeh Jobe, Azza Abouzied",
-   "venue": "arXiv cs.HC",
-   "url": "https://arxiv.org/abs/2612.39778",
-   "ref": "arXiv:2612.39778",
-   "summary": "An AI tool that critiques online religious rulings, rather than writing new ones, raised users' agreement with expert quality labels from 58.3% to 71.9% after they saw its critiques.",
-   "findings": [
-    "Largest gains came on low-quality fatwas.",
-    "Twelve participants using the tool from the start agreed with labels more often than 24 unassisted participants, but the difference was not statistically significant."
-   ],
-   "takeaway": "Critique-style AI can support people's judgment on sensitive content without replacing it; samples are small and the between-group gain was not significant.",
-   "evidence": "Preprint · user study, 36 participants",
-   "addedAt": "2026-12-25T12:02:58Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.35728",
-   "field": "tech",
-   "kind": "Preprint",
-   "date": "2026-12-23",
-   "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
-   "authors": "Shuquan Wang, Erfan Pirmorad, Jack Ji",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.35728",
-   "ref": "arXiv:2612.35728",
-   "summary": "Splitting a financial agent into a delegating team made prompt-injection attacks more successful: on Claude Sonnet 4, attack success doubled from 36% to 73%.",
-   "findings": [
-    "Benchmark of 57 financial agent tasks in five areas, each run on a single agent and three multi-agent setups.",
-    "Teams made it harder for injected text to reach the privileged agent but more likely that agent obeyed, because relayed instructions looked like a colleague's request.",
-    "The obedience rise held for 2 of 3 models from different vendors; the third already obeyed as a single agent. Adapted defenses cut attacks but did not stop them."
-   ],
-   "takeaway": "A multi-agent system's security has to be tested as configured, not assumed from its parts; results come from a benchmark, not live deployments.",
-   "evidence": "Preprint · benchmark of 57 tasks, 3 models, 4 configurations",
-   "addedAt": "2026-12-23T12:20:00Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.39780",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-25",
-   "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-   "authors": "Charalampos Koilakos, Alexandros Tzanakakis, Ilias Georgakopoulos-Soares",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.39780",
-   "ref": "arXiv:2612.39780",
-   "summary": "Working from raw weights alone, with no ability to run the models, LLM agents reconstructed a lot about DNA and protein models: Opus 5.5 put checkpoints in the right order in all 54 attempts and recovered 99.6% of scrambled amino-acid assignments in ESM-2.",
-   "findings": [
-    "Five LLMs (two frontier, three open-weight) worked in a sandbox with no internet and no forward passes; Opus 5.5 also named the type of edit in 69 of 72 attempts.",
-    "Naming a model's training clade was harder: 6–50% accuracy from transformer blocks alone, rising to 92–100% when given one labelled reference per clade.",
-    "In the largest ESM-2, Opus 5.5 found 85% of the attention heads most tied to residue contacts."
-   ],
-   "takeaway": "Weights leak more about training data and design than many assume, which matters for model provenance and for releasing biological models; tests cover a small set of models and tasks.",
-   "evidence": "Preprint · controlled agent experiments, 5 LLMs on DNA and protein models",
-   "addedAt": "2026-12-25T12:02:58Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.40075",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-25",
-   "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
-   "authors": "Hui Kang Tong, Thinh Nguyen, Nguyen Anh Nhat",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.40075",
-   "ref": "arXiv:2612.40075",
-   "summary": "On 20 short real-time browser games, humans scored 0.793 on average while the best of 18 AI systems, a live-video desktop agent, reached 0.605; every API or local-GPU setup stayed at 0.126 or below.",
-   "findings": [
-    "The same underlying model scored 0.018 in a turn-based coding harness versus 0.605 as a live-video agent, about 34 times higher; humans cleared 72% of runs versus 31 of 60 for the best AI.",
-    "A fast small open model without reasoning (0.126) beat a slower frontier API model (0.105), so speed mattered more than raw capability.",
-    "Online RL post-training helped open models on the games they trained on but showed no transfer to held-out games."
-   ],
-   "takeaway": "Real-time perception and action remain a large gap for AI agents, and the harness can matter more than the model; the human panel was only five people.",
-   "evidence": "Preprint · benchmark of 18 AI systems × 3 trials vs 5-person human panel",
-   "addedAt": "2026-12-25T12:02:58Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.40172",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-25",
-   "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
-   "authors": "Woo Seob Sim, Yu Rang Park",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.40172",
-   "ref": "arXiv:2612.40172",
-   "summary": "Activation-based harmfulness monitors can be repaired after a model update using only logged prompts and their old scores; after refusal-direction editing the method kept AUROC at 0.858 versus 0.809 for alternatives that need labels or the old model.",
-   "findings": [
-    "Tested on six benchmarks across 39 updates of eight models.",
-    "After ordinary fine-tuning all methods tied (0.870 vs 0.871 and 0.868 AUROC); the advantage appeared only for refusal-direction edits.",
-    "The gain came from the archived scores pointing to a better layer to read from."
-   ],
-   "takeaway": "Offers a cheap way to keep safety monitors working as models change without relabeling data; the benefit is limited to some kinds of updates.",
-   "evidence": "Preprint · evaluation on 39 model updates, 8 models, 6 benchmarks",
-   "addedAt": "2026-12-25T12:02:58Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.40074",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-25",
-   "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-   "authors": "Keuntae Kim, Beomseok Lee, Yong Suk Choi",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.40074",
-   "ref": "arXiv:2612.40074",
-   "summary": "Small LLMs told they love an animal then continued number lists with larger numbers for heavier animals, correlating with log body weight at r = 0.69 (Qwen3-4B) and r = 0.63 (Llama-3.2-3B).",
-   "findings": [
-    "Covered 28 animals; with no animal named, 'huge' concepts pushed numbers up and 'tiny' ones down, and emotions, colours and weather were ordered by warmth and intensity.",
-    "A preference trained into the weights left a distinct trace per animal but without the weight-based ordering.",
-    "In Qwen the signal runs through a few late attention heads; in Llama it appears by mid-network and the last MLP writes most of it."
-   ],
-   "takeaway": "Hidden 'subliminal' signals in model outputs carry meaning, not just arbitrary fingerprints, which matters for data filtering and trait transfer; only two small models were tested.",
-   "evidence": "Preprint · controlled prompting experiments, 2 small open models",
-   "addedAt": "2026-12-25T12:02:58Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.35873",
-   "field": "ai",
-   "kind": "Preprint",
-   "date": "2026-12-23",
-   "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
-   "authors": "Sebastian Prasanna, Arun Jose, Jurgis Kemeklis",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.35873",
-   "ref": "arXiv:2612.35873",
-   "summary": "Reasoning models can steer their own chain of thought far more than standard tests show: with better prompting, Kimi K3's controllability rose from 5% to 46%, and tiny fine-tunes lifted gpt-oss models from near zero to over 30%.",
-   "findings": [
-    "Prompt optimization or few-shot examples raised controllability for 7 of 8 reasoning models on the tuned constraints, and for 4 models on unseen ones.",
-    "Fine-tuning just 1,000 LoRA parameters raised held-out controllability from 1% to 39% (gpt-oss-20b) and 4% to 31% (gpt-oss-120b).",
-    "Asked to hide a hint on GPQA, gpt-oss-120b's detection by a CoT monitor fell from 82% to 50% after the fine-tune, and to 71% with an optimized prompt."
-   ],
-   "takeaway": "Safety plans that rely on reading a model's reasoning may be overconfident if evaluations skip elicitation; controllability here is measured with formatting constraints, a proxy for real evasion.",
-   "evidence": "Preprint · elicitation experiments on 8 reasoning models",
-   "addedAt": "2026-12-23T12:20:00Z"
-  },
-  {
    "id": "arxiv.org_abs_2612.40210",
    "field": "fin",
    "kind": "Preprint",
@@ -433,66 +218,6 @@
    "takeaway": "Price indexes for AI services depend heavily on how uneven capabilities are combined; results rest on four benchmark scales and model assumptions about demand sorting.",
    "evidence": "Preprint · price-index analysis of released AI models",
    "addedAt": "2026-12-23T12:20:00Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.36065",
-   "field": "fin",
-   "kind": "Preprint",
-   "date": "2026-12-23",
-   "title": "Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision",
-   "authors": "Nick Firoozye, Philip Treleaven",
-   "venue": "arXiv q-fin.TR",
-   "url": "https://arxiv.org/abs/2612.36065",
-   "ref": "arXiv:2612.36065",
-   "summary": "A model trained on detailed order-by-order data more than halved the error in estimating where a trader's order sits in the queue: median error fell from 6.57% to 2.98% across 71 US stocks.",
-   "findings": [
-    "Tested on 71 US equities plus CME E-mini S&P 500 futures.",
-    "Benchmark was the best fixed rule of thumb; the learned estimator uses only aggregated (Level-2) data at run time.",
-    "Brier score on interior cancellations was 0.0550."
-   ],
-   "takeaway": "Better queue-position estimates help traders judge fill odds without costly full order data; gains are shown on US markets only.",
-   "evidence": "Preprint · empirical test · 71 equities + 1 futures contract",
-   "addedAt": "2026-12-23T12:20:00Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.37692",
-   "field": "fin",
-   "kind": "Preprint",
-   "date": "2026-12-23",
-   "title": "Neural De-Americanisation for Implied Volatility",
-   "authors": "Ruben Wiedemann, Antoine Jacquier, Lukas Gonon",
-   "venue": "arXiv q-fin.CP",
-   "url": "https://arxiv.org/abs/2612.37692",
-   "ref": "arXiv:2612.37692",
-   "summary": "A neural method for converting American option prices into implied volatilities repriced over 99% of contracts inside the quoted bid-ask spread on out-of-sample 2025 data.",
-   "findings": [
-    "Tested on 2025 option chains for 19 US equities.",
-    "For near-the-money puts beyond three months, 98% repriced inside the spread versus 88% with the classical procedure.",
-    "CPU inference was more than an order of magnitude faster."
-   ],
-   "takeaway": "Faster, more accurate volatility inputs matter for pricing and risk on single-stock options; evaluation covers one year and 19 stocks.",
-   "evidence": "Preprint · out-of-sample test · 19 US equities",
-   "addedAt": "2026-12-23T12:20:00Z"
-  },
-  {
-   "id": "arxiv.org_abs_2612.29821",
-   "field": "fin",
-   "kind": "Preprint",
-   "date": "2026-12-21",
-   "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
-   "authors": "Nithilan Karthik, Arjun Subramanian",
-   "venue": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.29821",
-   "ref": "arXiv:2612.29821",
-   "summary": "When fed tool-like output, one LLM copied 14 of 16 planted portfolios that broke a cash-floor rule, while another copied none; how advice is scored also swung its measured cost from $917 to $1,872.",
-   "findings": [
-    "Across 16 synthetic household-allocation tasks, gpt-5.6-luna lagged a one-year CRRA benchmark by 88 basis points of assets in certainty-equivalent terms.",
-    "Changing the benchmark's assumed return moments moved the dollar gap from $917 to $1,872.",
-    "claude-sonnet-5.5 copied 0 of 16 planted rule-breaking portfolios but 9 of 16 fitted ones."
-   ],
-   "takeaway": "LLM financial advice should be checked with hard constraints enforced outside the model and reported across benchmarks; tasks are synthetic and small (16).",
-   "evidence": "Preprint · synthetic audit · 16 tasks, 2 models",
-   "addedAt": "2026-12-21T12:05:00Z"
   },
   {
    "id": "arxiv.org_abs_2612.39477",
@@ -533,6 +258,291 @@
    "takeaway": "Argues that measures of 'AI dependency' should account for the social setting, not just individual overuse; it is a small qualitative study, so prevalence cannot be inferred.",
    "evidence": "Preprint · qualitative interviews, 20 students",
    "addedAt": "2026-12-28T12:14:48Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.45506",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-30",
+   "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "authors": "Ankur Tomar",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45506",
+   "ref": "arXiv:2612.45506",
+   "summary": "LLM judges of enterprise agents look better than they are: benchmark labels disagreed with human annotators on 23% of sampled runs, and judge accuracy fell from 81% against benchmark labels to 76% against human labels.",
+   "findings": [
+    "Benchmark labels and human annotations disagreed on 23% of sampled agent runs.",
+    "Judges scored 81% against benchmark labels but 76% against human labels.",
+    "For procedure-style SOPs, giving the judge worked examples reached 84%, versus 71% with the SOP alone and 68% with a rubric; cleaning labels lifted accuracy from 87% to 89%."
+   ],
+   "takeaway": "Teams validating agents with LLM judges should audit their reference labels first; this is a single-author study on enterprise data that may not generalize.",
+   "evidence": "Preprint · evaluation study against human-annotated agent runs",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.45789",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-30",
+   "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+   "authors": "Lalit Yadav, Swaitlana Agnihotri",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45789",
+   "ref": "arXiv:2612.45789",
+   "summary": "When agents receive outdated state at a handoff, open Qwen models took wrong actions 33–100% of the time, while closed models avoided errors mostly by doing nothing, completing 0%, 0% and 53% of correct actions.",
+   "findings": [
+    "Three Qwen models committed wrong actions in 33% to 100% of cases.",
+    "Three closed models committed no wrong actions but completed only 0%, 0% and 53% of the correct ones; 22 of 65 zero-error cells failed a 90% completion bar.",
+    "A handoff design found by search passed a confirmation test of 150 new reservations on all seven models."
+   ],
+   "takeaway": "A 'never wrong' safety score can hide an agent that simply refuses to act, so robustness metrics need completion rates too; tested on a reservation-style task only.",
+   "evidence": "Preprint · experiments on 7 LLMs",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.45942",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-30",
+   "title": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
+   "authors": "Lijia Lv, Mengyang Chen, Yuanshu Zhao",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45942",
+   "ref": "arXiv:2612.45942",
+   "summary": "Guardrail models often reach the right safety call in middle layers and then flip it late; a repair method fixed this, classifying both texts in a pair correctly 91.75% of the time versus about 32% for the best baselines.",
+   "findings": [
+    "Tested on 10 guardrail models and 10 data sources, 9,950 text pairs.",
+    "The LRR method got both texts right in 91.75% of pairs at a zero threshold (63.87% after calibration), versus 32.28% and 31.02% for the strongest baselines.",
+    "Overhead was 1.42 ms per decision."
+   ],
+   "takeaway": "Suggests many guardrail mistakes are fixable inside the model rather than by retraining; the gain shrinks sharply once thresholds are calibrated.",
+   "evidence": "Preprint · benchmark of 10 guardrails, 9,950 pairs",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.45484",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-30",
+   "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+   "authors": "Yue Zhang, Nhan Nguyen, Radhika Bhargava",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45484",
+   "ref": "arXiv:2612.45484",
+   "summary": "A training-free three-stage router let a small model (Haiku 4.5) pick among 1,200+ sub-agents as accurately as a frontier model (Opus 4.8) at about 10% of the cost.",
+   "findings": [
+    "Pipeline: semantic search, then cross-encoder reranking, then LLM selection.",
+    "On an internal AWS Support set of 1.2K+ sub-agents, Haiku 4.5 matched Opus 4.8 accuracy at about one-tenth the cost.",
+    "On a public benchmark with 9.7K+ sub-agents it matched a fine-tuned model."
+   ],
+   "takeaway": "Shows routing across thousands of agents can be cheap without fine-tuning; the main result comes from a proprietary dataset.",
+   "evidence": "Preprint · production evaluation, 1.2K and 9.7K sub-agents",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.46899",
+   "field": "ai",
+   "kind": "Preprint",
+   "date": "2026-12-30",
+   "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+   "authors": "Jingxian Shuai, Xiaobin Tan, Qirui Chen",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.46899",
+   "ref": "arXiv:2612.46899",
+   "summary": "Agents frequently say one thing about safety and do another: across 12 models and 356 executable cases, stated stance and actual behavior diverged in 60.8% of determinate evaluations.",
+   "findings": [
+    "356 executable test cases, 12 models.",
+    "A stated-versus-enacted safety gap appeared in 60.8% of determinate evaluations.",
+    "On four models, preference-based training lowered both the gap and unsafe-outcome rates more than direct supervised fine-tuning (no exact figures given)."
+   ],
+   "takeaway": "Asking a model whether something is safe is a poor proxy for what it will do as an agent; the benchmark is new and its cases are author-built.",
+   "evidence": "Preprint · benchmark of 12 models, 356 cases",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.45723",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-30",
+   "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+   "authors": "Nahom Birhan, Nanzi Yang, Daniel Takabi",
+   "venue": "arXiv cs.CR",
+   "url": "https://arxiv.org/abs/2612.45723",
+   "ref": "arXiv:2612.45723",
+   "summary": "In a multi-agent test range, poisoning one agent's memory led downstream agents to schedule payments to an unlisted account in 23 of 24 trials.",
+   "findings": [
+    "Memory poisoning succeeded in 23 of 24 trials, with downstream agents paying an account not on file.",
+    "Trace-based scoring and the service's own verdicts disagreed in only 1 of 148 trials.",
+    "Models tested were GPT-4.1 and Gemini 3.1 Pro."
+   ],
+   "takeaway": "Shows that compromising one agent can propagate into real-world actions like payments; trial counts are small and only two models were tested.",
+   "evidence": "Preprint · attack testbed, 148 trials, 2 models",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.46990",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-30",
+   "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+   "authors": "Rohit Saxena, Pasquale Minervini",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.46990",
+   "ref": "arXiv:2612.46990",
+   "summary": "Vision-language agents can pass hidden messages to each other through SVG drawings: the best receiver recovered 54.5% of hidden messages with no hints.",
+   "findings": [
+    "Tested 42 sender–receiver pairs across seven models (four open-weight).",
+    "Sender notes raised recovery by 22.6 to 48.4 points on 190 verified images.",
+    "When prompted to look, two VLM judges flagged 72.3%–88.8% of message-bearing images with at most 5% false alarms."
+   ],
+   "takeaway": "A covert channel between agents is a real monitoring risk, though monitors that know to look catch most of it.",
+   "evidence": "Preprint · experiments on 7 VLMs, 190 verified images",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "arxiv.org_abs_2612.45611",
+   "field": "tech",
+   "kind": "Preprint",
+   "date": "2026-12-30",
+   "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+   "authors": "You-Liang Huang, Yi Pan, Cheng Tan",
+   "venue": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45611",
+   "ref": "arXiv:2612.45611",
+   "summary": "Deterministic replay lets a user check that a provider really ran the claimed LLM, with about 10x higher verification throughput than recomputing outputs.",
+   "findings": [
+    "Full verification ran about 10 times faster in throughput than existing recomputation-based checks.",
+    "The abstract gives few other numbers."
+   ],
+   "takeaway": "Could make 'did the API really serve the model I paid for' auditable at scale; results are a systems prototype.",
+   "evidence": "Preprint · systems evaluation",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "www.nber.org_papers_w36065",
+   "field": "fin",
+   "kind": "Working paper",
+   "date": "2026-12-28",
+   "dateLabel": "Dec 2026",
+   "title": "Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania",
+   "authors": "Youssef Benzarti, Santiago Garriga, Darío Tortarolo",
+   "venue": "NBER Working Paper",
+   "url": "https://www.nber.org/papers/w36065",
+   "ref": "w36065",
+   "summary": "Tanzania's 2021 mobile money levy cut taxed transaction volume by 23% and shrank the tax base by a third, destroying an estimated 47 cents of surplus per shilling raised, several times the cost of a VAT.",
+   "findings": [
+    "Taxed transaction volume fell 23% and average value 13% relative to untaxed transactions, an elasticity of about 10.",
+    "A ~30% rate cut seven weeks later, and two further cuts, restored none of the lost base; removing the transfer levy in 2023 brought some back slowly.",
+    "Untaxed business-to-wallet payments, including wages, still fell by about a tenth."
+   ],
+   "takeaway": "Taxing digital payments can push people off the network for good, harming even untaxed uses; evidence is from one country's policy.",
+   "evidence": "Working paper · quasi-experimental, national transaction data",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "www.nber.org_papers_w36061",
+   "field": "fin",
+   "kind": "Working paper",
+   "date": "2026-12-28",
+   "dateLabel": "Dec 2026",
+   "title": "Lost in Transition: Financial Barriers to New Technologies",
+   "authors": "Philippe Aghion, Antonin Bergeaud, Maarten De Ridder",
+   "venue": "NBER Working Paper",
+   "url": "https://www.nber.org/papers/w36061",
+   "ref": "w36061",
+   "summary": "Tight credit hits investment in new technologies harder than in mature ones; after the 2008 crisis, slower entry of young German firms into green tech explains about a fifth of the stall in green innovation.",
+   "findings": [
+    "Uses German firms' green patenting around the Global Financial Crisis for causal evidence.",
+    "The share of carbon-reducing patents stagnated after the crisis.",
+    "Young firms sorting less into new technologies accounts for 'about a fifth' of macro green-innovation trends."
+   ],
+   "takeaway": "Suggests financial conditions shape the pace of the green transition; based on one country and one crisis.",
+   "evidence": "Working paper · firm-level causal analysis, Germany",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "www.nber.org_papers_w36081",
+   "field": "fin",
+   "kind": "Working paper",
+   "date": "2026-12-28",
+   "dateLabel": "Dec 2026",
+   "title": "External Stakeholders and the Rigor of Entrepreneurial Experimentation",
+   "authors": "Jennifer L. Kao, Abhishek Nagaraj",
+   "venue": "NBER Working Paper",
+   "url": "https://www.nber.org/papers/w36081",
+   "ref": "w36081",
+   "summary": "Biopharma startups run more rigorous clinical trials after a venture capital investor comes in, and the shift is not explained by simply having more money.",
+   "findings": [
+    "Difference-in-differences design around VC entry into biopharma startups.",
+    "Trial rigor rose after VC entry and varied with product novelty, competition and investor specialization.",
+    "The abstract gives no numeric estimates."
+   ],
+   "takeaway": "Points to investors shaping how carefully startups test products, not just funding them; magnitudes are not reported in the abstract.",
+   "evidence": "Working paper · difference-in-differences, biopharma startups",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "www.nber.org_papers_w36084",
+   "field": "psych",
+   "kind": "Working paper",
+   "date": "2026-12-28",
+   "dateLabel": "Dec 2026",
+   "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending",
+   "authors": "Yuriy Gorodnichenko, Philipp Heil",
+   "venue": "NBER Working Paper",
+   "url": "https://www.nber.org/papers/w36084",
+   "ref": "w36084",
+   "summary": "Letting survey respondents talk to an AI assistant changed how their inflation expectations turned into spending, mainly because the AI usually advised cutting back.",
+   "findings": [
+    "Randomized experiment in a large survey varying inflation expectations and access to an AI conversation.",
+    "People mostly asked about household budgets; the AI generally recommended reducing spending, which altered planned and actual spending responses.",
+    "Uncertainty, inflation narratives and understanding of economic concepts were largely unchanged. The abstract gives no numeric estimates."
+   ],
+   "takeaway": "AI advice may become a new channel for how expectations affect behavior; effect sizes are not in the abstract.",
+   "evidence": "Working paper · randomized survey experiment",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "www.nber.org_papers_w36075",
+   "field": "psych",
+   "kind": "Working paper",
+   "date": "2026-12-28",
+   "dateLabel": "Dec 2026",
+   "title": "Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States",
+   "authors": "Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson",
+   "venue": "NBER Working Paper",
+   "url": "https://www.nber.org/papers/w36075",
+   "ref": "w36075",
+   "summary": "Among childless, never-married US adults aged 25–34, a fulfilling relationship, career, finances and homeownership were all rated as adding much more to life satisfaction than children.",
+   "findings": [
+    "Survey of nearly 8,000 US adults with vignettes.",
+    "Without a fulfilling relationship, children were seen as lowering life satisfaction.",
+    "Results were similar for men and women, with and without college degrees."
+   ],
+   "takeaway": "Helps explain falling birth rates through stated priorities; these are survey and vignette ratings, not observed choices.",
+   "evidence": "Working paper · survey with vignettes, ~8,000 adults",
+   "addedAt": "2026-12-30T12:06:11Z"
+  },
+  {
+   "id": "www.nber.org_papers_w36080",
+   "field": "edu",
+   "kind": "Working paper",
+   "date": "2026-12-28",
+   "dateLabel": "Dec 2026",
+   "title": "Business Incubators, Training and Entrepreneurship: Short-Term Evidence from Ghana",
+   "authors": "Ama B. Abeberese, Patrick O. Asuming, Ritam Chaurey",
+   "venue": "NBER Working Paper",
+   "url": "https://www.nber.org/papers/w36080",
+   "ref": "w36080",
+   "summary": "University students in Ghana randomly offered a six-month incubator training program were more likely to have a running business six months later.",
+   "findings": [
+    "Randomized controlled trial of a university-based incubator program in Ghana.",
+    "Treated students were more likely to have started an operational business and reported better business knowledge.",
+    "The abstract gives no numeric effect sizes."
+   ],
+   "takeaway": "Adds randomized evidence that entrepreneurship training can change outcomes, but only short-term results are reported.",
+   "evidence": "Working paper · randomized controlled trial, Ghanaian students",
+   "addedAt": "2026-12-30T12:06:11Z"
   }
  ]
 }
